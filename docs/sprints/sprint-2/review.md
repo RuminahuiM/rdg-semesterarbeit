@@ -1,43 +1,87 @@
 # Sprint 2: Review
 
-**Datum:** folgt  
+**Datum:** 14.12.2026 (Entwurf vom 12.12.2026)  
 **Sprint-Zeitraum:** 12.11.2026 bis 14.12.2026  
 **Release:** MLP  
 **Board:** [Milestone Sprint 2](https://github.com/RuminahuiM/rdg-semesterarbeit/milestone/2)
 
-!!! info "Folgt am Ende von Sprint 2"
+!!! warning "Entwurf"
+    Stand 12.12.2026. Offene Punkte (Release, erster Lauf des Agenten, Zeiten) trage ich bis zum Review am 14.12. nach.
+
+!!! note "Unterbruch"
+    Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01 eingetreten). Die offenen Stories habe ich am 11. und 12.12. umgesetzt. Die Anpassungen stehen im [Planning, Abschnitt 8](planning.md#8-anpassungen-nach-dem-planning).
 
 ## 1. Erreichung des Sprint-Ziels
 
-**Sprint-Ziel:** Automatisches Deployment in die Testumgebung und Release mit Freigabe (Z2), erste KI-Pipeline mit Sicherheitsregeln (Z4)
+**Sprint-Ziel:** Jede Änderung auf `main` landet automatisch und geprüft in der Testumgebung, ein Release gibt es nur nach meiner Freigabe, und ein erstes Issue wird vom eingeschränkten KI-Agenten als Pull Request gelöst.
 
 - [ ] Vollständig erreicht
-- [ ] Teilweise erreicht
+- [x] Teilweise erreicht (Stand 12.12.)
 - [ ] Nicht erreicht
+
+| Teil des Ziels | Stand 12.12. | Nachweis |
+| --- | --- | --- |
+| Automatisch und geprüft in die Testumgebung | erreicht | T-03, T-09, T-10 im [Testprotokoll](../../nachweise/testprotokoll.md) |
+| Release nur nach Freigabe | Workflow und Release-Notes fertig, erstes Release `v0.1.0` steht aus | T-04 offen |
+| Erstes Issue durch den eingeschränkten Agenten | Sicherheitsrahmen umgesetzt, Test-Issue [RDG #34](https://github.com/RuminahuiM/rdg/issues/34) vorbereitet, Token und erster Lauf stehen aus | AI-1 offen |
 
 ## 2. Stories und Akzeptanzkriterien
 
 | Story | Ergebnis | Nachweis |
 | --- | --- | --- |
+| [PM-8](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/31) Sprint 2 Planning | Ziel, 18 Stories, Kapazität, Umsetzungsplan, Risiken | [Planning](planning.md) |
+| [DEP-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/19) Test-Tenant und Azure-Abo | Tenant "Ruminahui", Azure-Abo mit Budget-Alarm, 15 Testbenutzer | [Projektdokumentation 10.3](../../projektdokumentation.md#103-deployment-und-release-z2) |
+| [DEP-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/20) Installation (aufgeteilt) | Stufe 1, erstes vollständiges Deployment, Fehler im Install Guide behoben | RDG-PRs [#21](https://github.com/RuminahuiM/rdg/pull/21), [#22](https://github.com/RuminahuiM/rdg/pull/22), [#24](https://github.com/RuminahuiM/rdg/pull/24) |
+| [DEP-3](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/21) Login per OIDC | Stufe 1 mit GitHub-OIDC, Login ohne Secret, fremder Branch abgewiesen | RDG-PRs [#25](https://github.com/RuminahuiM/rdg/pull/25), [#29](https://github.com/RuminahuiM/rdg/pull/29), T-10 |
+| [DEP-4](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/22) Deploy-Workflow | `deploy-test` nach grüner CI auf `main`, Abbruch bei Replace oder Delete | RDG-PRs [#25](https://github.com/RuminahuiM/rdg/pull/25), [#31](https://github.com/RuminahuiM/rdg/pull/31), [#32](https://github.com/RuminahuiM/rdg/pull/32), T-03, T-09 |
+| [DEP-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/24) Settings in der GitHub-Umgebung | Variablen der Umgebung `test`, Settings-Datei zur Laufzeit | RDG-PR [#25](https://github.com/RuminahuiM/rdg/pull/25) |
+| [SEC-3](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/27) Regelwerk für den Agenten | `CLAUDE.md` mit Arbeitsweise, Verboten und Definition of Done | RDG-PR [#27](https://github.com/RuminahuiM/rdg/pull/27) |
+| [CI-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/49) Sicherheitsfunktionen | CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts; erster Scan gesichtet (F-009) | RDG-PRs [#26](https://github.com/RuminahuiM/rdg/pull/26), [#28](https://github.com/RuminahuiM/rdg/pull/28) |
 
 ## 3. Nicht abgeschlossene Stories
 
 | Story | Anteil fertig | Was passiert damit |
 | --- | --- | --- |
+| [DEP-5](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/23) Release mit Freigabe | Workflow, Umgebung `release`, Release-Notes fertig; Tag und Freigabe fehlen | Tag `v0.1.0` bis 14.12. (T-04) |
+| [SEC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/25) Auslöser des Agenten | Prüfung mit Tests umgesetzt; T-06 braucht ein Issue einer anderen Person | T-06 sobald ein Issue einer anderen Person vorliegt |
+| [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Rechte, Werkzeuge, Limits umgesetzt; T-08 braucht einen Lauf des Agenten | T-08 mit dem ersten Lauf |
+| [AI-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/48) Agent über das Claude-Abo | Workflow, ADR 0004; Token fehlt | Token setzen, Lauf mit AI-1 |
+| [AI-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/28) Durchstich | Test-Issue vorbereitet | Label setzen, sobald das Token gesetzt ist |
+| [PM-14](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/52) Protokoll Besprechung 1 | Protokoll und Action Items, Teams-Post fehlt | Teams-Post |
+| [PM-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/32), [PM-10](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/33) | Vorbereitung Besprechung 2, dieser Entwurf | 14.12. |
+| [DOC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/30) Kapitel 1 bis 3 (should) | nicht begonnen | Sprint 3 |
+| [DOC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/29) RDG-Doku unter /rdg (could) | nicht begonnen | Sprint 3 oder gestrichen |
+| Neu: [DEP-7](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/53) Installation abschliessen | aus DEP-2 herausgelöst | Sprint 3 |
 
 ## 4. Demo
+
+| Schritt | Was | Beleg |
+| --- | --- | --- |
+| 1 | Merge auf `main`, danach `deploy-test` komplett grün | [Lauf 49004245790](https://github.com/RuminahuiM/rdg/actions/runs/49004245790) |
+| 2 | Abbruch, weil der Plan eine Rollenzuweisung ersetzt | [Lauf 49000572552](https://github.com/RuminahuiM/rdg/actions/runs/49000572552) |
+| 3 | Fremder Branch wird von der Umgebung abgewiesen | [Lauf 49002366478](https://github.com/RuminahuiM/rdg/actions/runs/49002366478) |
+| 4 | Release wartet auf die Freigabe | folgt (T-04) |
 
 ## 5. Risk Review
 
 | Risiko | Was ist passiert / neue Bewertung | Reaktion |
 | --- | --- | --- |
+| R-S01 Zu wenig Zeit | Eingetreten: keine Arbeit vom 14.11. bis 10.12., Score 9 | Rest am 11. und 12.12., Stufe 2 nach Sprint 3, Sprint 3 wird gekürzt |
+| R-E01 Testumgebung | Deployment über die Pipeline läuft, Stufe 2 offen | DEP-7 |
+| R-T02 Prompt Injection, Rechte | Rahmen umgesetzt (Gate, Werkzeuge, Pfade, Limits) | Test SEC-4 in Sprint 3 |
+| R-E02 Kosten der KI | Betrieb über das Claude-Abo entschieden (ADR 0004) | Verbrauch beim ersten Lauf notieren |
 
 ## 6. Velocity und Zeit
 
-| Geplante SP | Erledigte SP | Geschätzte Stunden | Tatsächliche Stunden |
+| Geplante SP | Erledigte SP (Stand 12.12.) | Geschätzte Stunden | Tatsächliche Stunden |
 | --- | --- | --- | --- |
+| 52 (54, davon 2 SP als DEP-7 nach Sprint 3) | 25 | folgt | folgt (aus dem Daily Journal) |
 
 ## 7. Erkenntnisse für den Backlog
+
+- Die ersten echten Läufe einer Pipeline finden Fehler, die kein Test vorher zeigt (Tabelle 29). Für neue Workflows Zeit für zwei bis drei Korrekturrunden einplanen.
+- Abhängigkeiten werden nicht aktualisiert, solange Renovate nicht installiert ist (F-009).
+- Der Azure-DevOps-Weg hat dieselbe Lücke wie der erste GitHub-Lauf ([RDG #30](https://github.com/RuminahuiM/rdg/issues/30)).
 
 ## 8. Kommunikation
 
