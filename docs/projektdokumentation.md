@@ -320,6 +320,7 @@ Risiken werden nach Wahrscheinlichkeit und Auswirkung (je 1 bis 3) bewertet, der
 | Risiko | Was passiert ist | Reaktion |
 | --- | --- | --- |
 | R-T03 Pipelines brauchen mehr Arbeit | Die CI war seit dem Import rot, 4 von 6 Jobs, beim Engine-Job mit vier unabhängigen Ursachen (siehe 10.2) | Ein Pull Request pro Job, Diagnose direkt auf dem Runner. Alle Jobs grün am 11.11.2026, drei Tage früher als geplant |
+| R-S01 Zu wenig Zeit | In Sprint 2 habe ich vom 14.11. bis 10.12. nicht am Projekt gearbeitet, länger als die eingeplanten Ferien. Die Termine aus dem Umsetzungsplan vom 15.11. bis 09.12. sind ausgefallen | Offene Stories am 11. und 12.12. umgesetzt, Stufe 2 der Installation als DEP-7 nach Sprint 3 verschoben, Umfang von Sprint 3 wird vor dem Feature-Freeze gekürzt. Auswertung im Review und in der Retro von Sprint 2 |
 
 *Tabelle 22: Eingetretene Risiken*
 

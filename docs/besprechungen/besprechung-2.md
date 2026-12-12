@@ -2,25 +2,68 @@
 
 **Datum:** 14.12.2026  
 **Kontext:** Ende Sprint 2  
-**Teilnehmende:** Dodoe Rumiñahui Mannale, Experte Projektmanagement, Experte DevOps
+**Teilnehmende:** Dodoe Rumiñahui Mannale, Corrado Parisi (Experte Projektmanagement), Thanam Pangri (Experte DevOps)
 
-!!! info "Vorbereitung folgt vor dem Termin, Protokoll danach"
+!!! info "Vorbereitung vom 12.12.2026, Protokoll nach dem Termin (PM-9)"
 
 ## 1. Vorbereitung
 
 ### 1.1 Was ist seit der letzten Besprechung erledigt?
 
+Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01, im [Planning](../sprints/sprint-2/planning.md#8-anpassungen-nach-dem-planning) festgehalten). Umgesetzt habe ich den Rest am 11. und 12.12.
+
+- **Z2, automatisches Deployment:** Nach jedem Merge auf `main` baut `deploy-test` das Paket und deployt es mit Smoke-Test in die Testumgebung (T-03). Anmeldung per OIDC ohne Secret, Settings als Variablen der GitHub-Umgebung. Ein Plan, der Ressourcen ersetzt oder löscht, stoppt vor dem Apply (T-09); ein fremder Branch wird abgewiesen (T-10).
+- **Drei echte Fehler** aus den ersten Läufen direkt behoben ([Tabelle 29](../projektdokumentation.md#103-deployment-und-release-z2)).
+- **Release mit Freigabe:** Workflow fertig, Release-Notes für `v0.1.0` gemergt.
+- **Z4, Sicherheitsrahmen:** Agent nur auf Label `auto-maintain` an meinen eigenen Issues (Prüfung mit Pester-Tests), eingeschränkte Werkzeuge und Pfade, Limits pro Lauf, Regeln in `CLAUDE.md`, ADR 0004 zum Betrieb über das Claude-Abo.
+- **Sicherheitsfunktionen:** CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts (erster Scan: 44 Alerts, die 4 im Laufzeitcode behoben).
+- **Feedback aus Besprechung 1:** vier neue Diagramme in Kapitel 10, Protokoll nachgetragen.
+
 ### 1.2 Was läuft gerade?
+
+- Erstes Release `v0.1.0` mit Freigabe (T-04)
+- Token für den Agenten und erster Durchstich mit einem Test-Issue (AI-9, AI-1)
+- Tests T-06 (Issue einer anderen Person) und T-08 (Push des Agenten auf `main`)
+- Stufe 2 der Installation, Anmeldung und Testgruppen als neue Story DEP-7 in Sprint 3
 
 ### 1.3 Fragen an den Fachexperten
 
+1. Können wir die technische Umsetzung gemeinsam anschauen (Action Item aus Besprechung 1, [PM-15](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/55))? Heute kurz, oder lieber in einem eigenen Termin?
+2. Ist der Betrieb des Agenten über mein Claude-Abo statt über die API für die Arbeit in Ordnung ([ADR 0004](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0004-ai-agent-authentication.md))?
+3. Der Schutz vor Replace oder Delete stoppt das Deployment, freigegeben wird mit einem Start von Hand (`allow-replace`). Reicht das, oder würden Sie dafür eine Freigabe über eine GitHub-Umgebung erwarten?
+4. Für T-06 braucht es ein Issue von einer anderen Person. Würden Sie ein Test-Issue im RDG-Repository eröffnen?
+
 ### 1.4 Fragen an den Experten Projektmanagement
+
+1. **Unterbruch in Sprint 2:** Ich halte ihn offen in Planning, Risk Register (R-S01 eingetreten), Review und Retro fest. Passt das so?
+2. **Sprint 3 vor dem Feature-Freeze am 09.01.:** Mein Vorschlag ist, die optionalen Stories (AI-6, AI-7, AI-10, SEC-5) zuerst zu streichen und die KI-Auswertung (AI-2 bis AI-5, SEC-4) zu priorisieren. Einverstanden?
+3. **Offen aus Besprechung 1:** Abgabeform (Link oder eine Datei) und Definition of Done ohne Peer Review.
 
 ### 1.5 Wichtige Entscheidungen zur Diskussion
 
+- DEP-2 aufgeteilt, Stufe 2 und Anmeldung als DEP-7 in Sprint 3
+- Eigene Rechte aus der Installation von Hand bleiben als Notzugang (Projektdokumentation 10.3)
+- Anmeldung im Deploy-Skript statt mit `azure/login`, weil die GitHub-Tokens nur Minuten gelten
+- Release-Notes als Datei vor dem Tag, Veröffentlichung erst nach der Freigabe
+
 ### 1.6 Aktuelle Risiken
 
+| Risiko | Score | Stand |
+| --- | --- | --- |
+| R-S01 Zu wenig Zeit | 9 | eingetreten in Sprint 2, Sprint 3 wird gekürzt |
+| R-S02 Zu wenig Zeit für Doku und Auswertung | 6 | aktiv, die KI-Auswertung liegt ganz in Sprint 3 |
+| R-K01 Der KI-Teil ist schwieriger als gedacht | 6 | aktiv, der erste Lauf des Agenten steht noch aus |
+| R-T02 Prompt Injection, zu viele Rechte | 6 | Rahmen umgesetzt (10.5), Test SEC-4 in Sprint 3 |
+
 ### 1.7 Demo-Plan (ca. 5 Minuten)
+
+| Schritt | Was ich zeige | Dauer |
+| --- | --- | --- |
+| 1 | Projektdokumentation: Abbildungen 5 und 6, Tabelle 29 | 1 min |
+| 2 | Actions: grüner `deploy-test` nach einem Merge, gestoppter Lauf bei Replace | 1.5 min |
+| 3 | Release `v0.1.0`: wartet auf die Freigabe, oder schon veröffentlicht | 1 min |
+| 4 | `auto-maintain.yml` und `CLAUDE.md`: wer den Agenten starten kann, was er darf | 1 min |
+| 5 | Board: Stand Sprint 2, Ausblick Sprint 3 | 0.5 min |
 
 ## 2. Feedback Fachexperte
 
