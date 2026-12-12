@@ -671,7 +671,7 @@ Eine Schwierigkeit: Die Tokens von GitHub gelten nur wenige Minuten, ein Deploym
 *Tabelle 27: Workflows für Deployment und Release*
 
 ```mermaid
-flowchart LR
+flowchart TD
     M[Merge auf main] --> CI{CI grün?}
     CI -->|nein| X[kein Deployment]
     CI -->|ja| B[build.yml<br/>Paket einmal bauen]
