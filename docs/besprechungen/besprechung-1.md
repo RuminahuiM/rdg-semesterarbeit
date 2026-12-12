@@ -4,7 +4,8 @@
 **Kontext:** nach Sprint 1 (abgeschlossen am 12.11.), zu Beginn von Sprint 2  
 **Teilnehmende:** Dodoe Rumiñahui Mannale, Corrado Parisi (Experte Projektmanagement), Thanam Pangri (Experte DevOps)
 
-!!! info "Vorbereitung vom 12.11.2026, Protokoll folgt nach dem Termin (PM-14)"
+!!! info "Vorbereitung vom 12.11.2026, Protokoll vom 12.12.2026 (PM-14)"
+    Das Protokoll habe ich erst am 12.12. nachgetragen, nach meiner Abwesenheit. Es hält die Kernaussagen fest, nicht den Verlauf des Gesprächs.
 
 **Schwerpunkt:** Ich möchte vor allem die Dokumentation besprechen: Struktur, Vollständigkeit und Abgabeform.
 
@@ -59,17 +60,24 @@ Sprint 2 hat am 12.11. begonnen (bis 14.12.): Test-Tenant, automatisches Deploym
 | 3 | RDG-Repository: CI grün auf `main`, blockierter Pull Request #17 | 1.5 min |
 | 4 | Gesamtdokument als PDF | 0.5 min |
 
-## 2. Feedback Fachexperte
+## 2. Feedback
 
-## 3. Feedback Experte Projektmanagement
+- **Dokumentation:** Die Doku ist gut.
+- **Darstellung:** Ich soll mehr visuell darstellen, also Abläufe und Ergebnisse mit Grafiken statt nur mit Text und Tabellen zeigen.
+- **Technische Umsetzung:** Die Umsetzung soll ich noch mit dem technisch zuständigen Experten (Thanam Pangri) gemeinsam anschauen.
 
-## 4. Action Items
+Antworten auf die übrigen vorbereiteten Fragen (Abgabeform, Definition of Done ohne Peer Review, Betrieb des Agenten über das Claude-Abo) sind nicht protokolliert. Ich nehme sie in [Besprechung 2](besprechung-2.md) und in die technische Durchsicht mit.
+
+## 3. Action Items
 
 | Aktion | Wer | Bis | Status | Issue |
 | --- | --- | --- | --- | --- |
+| Dokumentation visueller machen: Abläufe als Diagramme, Fortschritt als Grafik, Belege mit Screenshots | Dodoe Mannale | Feature-Freeze 09.01.2027 | in Arbeit: am 12.12. vier Diagramme in Kapitel 10 (Abbildungen 4 bis 7) | [#54 DOC-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/54) |
+| Technische Umsetzung mit Thanam Pangri anschauen | Dodoe Mannale | vor dem Feature-Freeze, wenn möglich in Besprechung 2 | offen | [#55 PM-15](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/55) |
 
-## 5. Nachbereitung
+## 4. Nachbereitung
 
-- [ ] Action Items im Backlog
+- [x] Action Items im Backlog
 - [ ] Erkenntnisse in der nächsten Retro
-- [ ] Betroffene Dokumente angepasst
+- [x] Betroffene Dokumente angepasst (Diagramme in der Projektdokumentation)
+- [ ] Protokoll im Teams-Kanal geteilt

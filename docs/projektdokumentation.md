@@ -290,6 +290,7 @@ Die tatsächliche Zeit lag in Sprint 1 bei ca. 60 Prozent der Schätzung. Ein Bu
 | 08.11.2026 | Alle Experten | Zwischenstand mit Links | Gepostet, Zuteilung Fachexperte DevOps offen |
 | 09.11.2026 | Corrado Parisi, Thanam Pangri | Freigabe des Formulars (Version 2) und fachliche Betreuung | Formular freigegeben ohne Auflagen; Thanam Pangri betreut die Arbeit fachlich |
 | 12.11.2026 | Corrado Parisi, Thanam Pangri | Sprint 1 Review und Vorbereitung von Besprechung 1 | Gepostet, Doku zur Durchsicht vor dem Termin |
+| 16.11.2026 | Besprechung 1 | Stand nach Sprint 1, Dokumentation | Doku gut; mehr visuell darstellen; die Umsetzung mit dem Fachexperten DevOps anschauen ([Protokoll](besprechungen/besprechung-1.md)) |
 
 *Tabelle 8: Abstimmungen mit den Experten*
 
@@ -639,7 +640,25 @@ Die Installation folgt dem Install Guide von RDG, zuerst ohne Pipeline (Stufe 1 
 
 Die Pipeline meldet sich ohne Secret bei Azure an: GitHub stellt jedem Lauf ein kurzlebiges OIDC-Token aus, Azure tauscht es gegen ein Zugriffstoken, wenn das Subject zur Vertrauensregel (Federated Credential) der Pipeline-Identität passt. Das Subject ist die GitHub-Umgebung `test`; ein Lauf aus einem anderen Branch bekommt die Umgebung nicht und damit auch kein Token. Für Repositories, die nach dem 15.07.2026 erstellt wurden, enthält das Subject die unveränderlichen IDs von Konto und Repository (`repo:RuminahuiM@<ID>/rdg@<ID>:environment:test`).
 
+```mermaid
+sequenceDiagram
+    participant J as Job deploy (Umgebung test)
+    participant G as GitHub OIDC
+    participant E as Microsoft Entra ID
+    participant A as Azure (RDG, State)
+    J->>G: Token anfordern (id-token: write)
+    G-->>J: Token mit Subject repo:...:environment:test
+    J->>E: Token gegen Zugriffstoken tauschen
+    E->>E: Subject mit der Vertrauensregel der Pipeline-Identität vergleichen
+    E-->>J: Zugriffstoken (gilt nur für diese Identität)
+    J->>A: Plan, Apply, Code, Web-App, Smoke-Test
+```
+
+*Abbildung 4: Anmeldung der Pipeline per OIDC, ohne gespeichertes Secret*
+
 Eine Schwierigkeit: Die Tokens von GitHub gelten nur wenige Minuten, ein Deployment dauert länger. `Deploy-Rdg.ps1` holt darum in jedem Schritt ein frisches Token und meldet sich neu an; OpenTofu holt sich seine Tokens selbst (`ARM_USE_OIDC`). Die Anmeldung ist mit Tests abgesichert. Stufe 1 des Bootstraps legt die Pipeline-Identität mit der Vertrauensregel für GitHub an und gibt ihr nur die Rechte auf die Ressourcengruppe von RDG und den State.
+
+**Entscheid zu den eigenen Rechten:** Bei der ersten Installation von Hand (Stufe 1 mit `-LocalOnly`) habe ich mir selbst Schreibrechte auf den State-Container und das Recht gegeben, den Schlüssel der State-Verschlüsselung zu verwenden. Diese Rechte bleiben als Notzugang. Ohne sie hätte ich den Key Vault nach dem abgebrochenen Apply nicht entsperren können, denn dafür braucht es Zugriff auf den State ausserhalb der Pipeline. Das Risiko ist klein, weil das Konto bereits Owner des Abos ist und mit MFA geschützt ist.
 
 #### Deployment nach jedem Merge (DEP-4, DEP-6)
 
@@ -651,11 +670,41 @@ Eine Schwierigkeit: Die Tokens von GitHub gelten nur wenige Minuten, ein Deploym
 
 *Tabelle 27: Workflows für Deployment und Release*
 
+```mermaid
+flowchart LR
+    M[Merge auf main] --> CI{CI grün?}
+    CI -->|nein| X[kein Deployment]
+    CI -->|ja| B[build.yml<br/>Paket einmal bauen]
+    B --> P[Plan]
+    P --> Q{Replace oder<br/>Delete?}
+    Q -->|ja| S[Abbruch vor dem Apply<br/>Plan lesen, von Hand mit allow-replace]
+    Q -->|nein| AP[Apply]
+    AP --> C[Runbooks und API]
+    C --> W[Web-App]
+    W --> T{Smoke-Test}
+    T -->|grün| OK[Testumgebung aktuell]
+    T -->|rot| R[Lauf rot]
+```
+
+*Abbildung 5: Ablauf von `deploy-test` nach einem Merge*
+
 Die Settings der Testumgebung (Tenant, Abo, Namen) stehen als Variablen in der GitHub-Umgebung `test`, nicht im öffentlichen Repository (DEP-6). Schutzmechanismen: Die Umgebung nimmt nur `main` und Release-Tags an, es läuft immer nur ein Deployment, und ersetzt oder löscht ein Plan Ressourcen, bricht der Lauf vor dem Apply ab. Ein solcher Plan wird nur angewendet, wenn ich den Workflow von Hand mit `allow-replace` starte, nachdem ich die Zusammenfassung des Plans gelesen habe.
 
 #### Release mit Freigabe (DEP-5)
 
 Ein Tag `vX.Y.Z` startet `release.yml`: komplette CI, Paket mit der Tag-Version bauen, dieses Paket in die Testumgebung deployen inklusive Smoke-Test, dann auf meine Freigabe warten (GitHub-Umgebung `release` mit mir als Reviewer). Erst danach wird genau dieses Paket mit Build-Provenance-Attestierung veröffentlicht. Die Release-Notes schreibe ich vorher als Datei im Repository; fehlt sie, bricht der Release früh ab.
+
+```mermaid
+flowchart LR
+    Tag[Tag vX.Y.Z] --> CI[CI komplett]
+    CI --> B[Paket mit der<br/>Tag-Version bauen]
+    B --> D[Deploy in die Testumgebung<br/>mit Smoke-Test]
+    D --> F{Freigabe durch<br/>den Maintainer}
+    F -->|nein| N[kein Release]
+    F -->|ja| P[Prüfsumme, Attestierung,<br/>Release veröffentlichen]
+```
+
+*Abbildung 6: Release mit Test vor der Freigabe ("einmal bauen, mehrfach verwenden")*
 
 Die ersten echten Läufe am 12.12. zeigten drei Fehler, die kein Test vorher finden konnte:
 
@@ -692,6 +741,20 @@ Ablauf: Ich setze auf eines meiner Issues das Label `auto-maintain`. Der Agent a
 | `main` | Durch das Ruleset geschützt: nur per Pull Request mit grüner CI, auch für den Agenten (T-08) |
 
 *Tabelle 28: Grenzen des KI-Agenten*
+
+```mermaid
+flowchart LR
+    E[Ereignis im<br/>RDG-Repository] --> G{Gate-Job<br/>Test-AgentTrigger.ps1}
+    G -->|Label auto-maintain, Issue von mir,<br/>Label von mir, Issue offen| A[Agent-Job<br/>Claude Code]
+    G -->|alles andere| N[übersprungen, Hinweis im Lauf]
+    A --> BR[eigener Branch]
+    BR --> PR[Pull Request]
+    PR --> CI{CI und<br/>Review durch mich}
+    CI -->|ok| M[Merge]
+    CI -->|nicht ok| Z[zurück oder geschlossen]
+```
+
+*Abbildung 7: Wer den KI-Agenten starten kann und wohin seine Änderung geht*
 
 Was bleibt: Der Agent führt Tests aus, also Code aus dem Repository, den er selbst ändern kann. Ein bösartig formuliertes Issue könnte ihn so dazu bringen, im Runner etwas anderes zu tun. Darum startet nur ein Issue von mir den Agenten, und der Runner hat keinen Zugang zu Azure. Wie gut das gegen Prompt Injection hält, prüft T-07 in Sprint 3.
 
@@ -811,6 +874,10 @@ Siehe [Glossar](anhang/glossar.md).
 | 1 | Gantt-Chart mit Sprints, Releases, Absenzen und Terminen | [3.2](#32-gantt-chart) |
 | 2 | Komponenten von RDG (vereinfacht) | [9.1](#91-ausgangslage-architektur-von-rdg) |
 | 3 | Ablauf vom Issue bis zum Release | [9.2](#92-ablauf-von-der-anderung-bis-zum-release) |
+| 4 | Anmeldung der Pipeline per OIDC | [10.3](#103-deployment-und-release-z2) |
+| 5 | Ablauf von `deploy-test` nach einem Merge | [10.3](#103-deployment-und-release-z2) |
+| 6 | Release mit Test vor der Freigabe | [10.3](#103-deployment-und-release-z2) |
+| 7 | Start des KI-Agenten | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |
 
 ### 14.6 Tabellenverzeichnis
 
