@@ -514,9 +514,9 @@ Wichtige Entscheidungen werden im RDG-Repository als Architecture Decision Recor
 | Branching-Strategie | GitHub Flow, Git Flow, Trunk-based | GitHub Flow | [ADR 0003](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0003-branching-github-flow.md) (Accepted) |
 | Lizenz | MIT, Apache-2.0, GPL-3.0 | MIT | [ADR 0002](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0002-license-mit.md) (Accepted) |
 | Tenant für die Testumgebung | Reiner Test-Tenant, eigener Geschäftstenant (Rumi Designs), Microsoft-365-Entwicklertenant | Geschäftstenant Rumi Designs | siehe 10.3 |
-| Login aus der Pipeline nach Azure | OIDC, Client-Secret | folgt | folgt in Sprint 2 (DEP-3) |
-| KI-Agent in der Pipeline | Claude Code in GitHub Actions, andere Agenten | folgt | folgt in Sprint 2 |
-| Anmeldung und Kosten des Agenten | Claude-Abo (OAuth-Token), API-Key, selbst gehostetes Open-Source-Modell | folgt | folgt in Sprint 2 (AI-9, AI-10) |
+| Login aus der Pipeline nach Azure | OIDC, Client-Secret | OIDC mit der GitHub-Umgebung `test` als Subject | [ADR 0001](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0001-deploy-test-environment-with-github-actions.md), siehe 10.3 |
+| KI-Agent in der Pipeline | Claude Code in GitHub Actions, andere Agenten | Claude Code (`anthropics/claude-code-action`) | siehe 10.4 |
+| Anmeldung und Kosten des Agenten | Claude-Abo (OAuth-Token), API-Key, Cloud-Anbieter (Microsoft Foundry), selbst gehostetes Open-Source-Modell | Claude-Abo, API-Key mit Limit als Plan B | [ADR 0004](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0004-ai-agent-authentication.md) |
 
 *Tabelle 11: Entscheidungen und Varianten*
 
@@ -526,7 +526,7 @@ Wichtige Entscheidungen werden im RDG-Repository als Architecture Decision Recor
 | --- | --- |
 | Lizenz | RDG ist Open Source unter der MIT-Lizenz (Story CI-1, ADR 0002). Die Datei `LICENSE` liegt im Root des RDG-Repositorys, README und `CONTRIBUTING.md` nennen die Lizenz. Beiträge stehen unter derselben Lizenz. Der ADR vergleicht MIT, Apache-2.0 und GPL-3.0, auch im Hinblick auf die Lizenzen der verwendeten Bibliotheken. Rechteinhaber bin ich, weil RDG als Freizeitprojekt entstanden ist |
 | Datenschutz | In den Repositories und in der Testumgebung gibt es keine echten Personendaten. Testbenutzer sind erfunden, Beispiele verwenden `contoso`. Der KI-Agent sieht nur Code und Issue-Texte |
-| Secrets | Keine Passwörter oder Schlüssel in den Repositories. Login nach Azure per OIDC (ADR 0001). Die CI scannt die Infrastruktur auf unsichere Einstellungen |
+| Secrets | Keine Passwörter oder Schlüssel in den Repositories. Login nach Azure per OIDC ohne Secret (ADR 0001, DEP-3). Einziges Secret ist das Token des KI-Agenten, gespeichert als Repository-Secret (ADR 0004). Die CI scannt die Infrastruktur auf unsichere Einstellungen, GitHub Secret Scanning mit Push Protection ist aktiv (CI-6) |
 | Produktive Umgebung | Die Installation beim ersten Anwender wird in dieser Arbeit nicht verändert. Getestet wird nur im eigenen Tenant von Rumi Designs, mit erfundenen Testbenutzern |
 | KI-generierter Code und Text | Wird wie jeder andere Beitrag geprüft (Pull Request, CI, Review). Die Nutzung ist in [Kapitel 14.1](#141-deklaration-der-ki-nutzung) deklariert |
 
@@ -627,9 +627,61 @@ Was beim Einrichten auffiel:
 
 Tenant- und Abo-IDs stehen nicht im Repository.
 
+#### Installation (DEP-2)
+
+Die Installation folgt dem Install Guide von RDG, zuerst ohne Pipeline (Stufe 1 mit `-LocalOnly`, Deployment von Hand mit `Deploy-Rdg.ps1`). Dabei sind drei Dinge aufgefallen:
+
+- **Region:** West Europe nimmt keine neuen Kunden mehr an. RDG läuft darum in `switzerlandnorth`; die Static Web App gibt es dort nicht, sie liegt in `eastus2` (nur das statische Frontend, keine Daten). Der Bootstrap prüft die Region jetzt vor dem ersten Schritt ([RDG-PR #22](https://github.com/RuminahuiM/rdg/pull/22)).
+- **Abgebrochenes Apply:** Der Plan wollte 66 Ressourcen anlegen. Das Apply brach beim Key Vault der Anwendung mit einem Netzwerk-Timeout ab, während einer Störung bei Microsoft. OpenTofu markiert eine halb angelegte Ressource als "tainted" und will sie beim nächsten Lauf ersetzen; der Key Vault ist aber mit `prevent_destroy` geschützt, also bricht jeder weitere Plan ab. Der Ausweg (prüfen, ob der Vault vollständig ist, dann `tofu untaint`) steht jetzt im Install Guide ([RDG-PR #24](https://github.com/RuminahuiM/rdg/pull/24)).
+- **Testdaten:** siehe DEP-1.
+
+#### Login per OIDC (DEP-3)
+
+Die Pipeline meldet sich ohne Secret bei Azure an: GitHub stellt jedem Lauf ein kurzlebiges OIDC-Token aus, Azure tauscht es gegen ein Zugriffstoken, wenn das Subject zur Vertrauensregel (Federated Credential) der Pipeline-Identität passt. Das Subject ist die GitHub-Umgebung `test`; ein Lauf aus einem anderen Branch bekommt die Umgebung nicht und damit auch kein Token. Für Repositories, die nach dem 15.07.2026 erstellt wurden, enthält das Subject die unveränderlichen IDs von Konto und Repository (`repo:RuminahuiM@<ID>/rdg@<ID>:environment:test`).
+
+Eine Schwierigkeit: Die Tokens von GitHub gelten nur wenige Minuten, ein Deployment dauert länger. `Deploy-Rdg.ps1` holt darum in jedem Schritt ein frisches Token und meldet sich neu an; OpenTofu holt sich seine Tokens selbst (`ARM_USE_OIDC`). Die Anmeldung ist mit Tests abgesichert. Stufe 1 des Bootstraps legt die Pipeline-Identität mit der Vertrauensregel für GitHub an und gibt ihr nur die Rechte auf die Ressourcengruppe von RDG und den State.
+
+#### Deployment nach jedem Merge (DEP-4, DEP-6)
+
+| Workflow | Aufgabe |
+| --- | --- |
+| `build.yml` | baut das Paket `rdg-<version>.zip` mit Prüfsummen einmal und legt es als Artefakt ab |
+| `deploy.yml` | prüft die Prüfsumme, schreibt die Settings aus der GitHub-Umgebung in eine Datei und führt Plan, Apply, Code, Web-App und Smoke-Test aus |
+| `deploy-test.yml` | startet nach grüner CI auf `main` (oder von Hand), Version `<nächste>-dev.<Lauf>`, dann Build und Deploy in die Umgebung `test` |
+
+*Tabelle 27: Workflows für Deployment und Release*
+
+Die Settings der Testumgebung (Tenant, Abo, Namen) stehen als Variablen in der GitHub-Umgebung `test`, nicht im öffentlichen Repository (DEP-6). Schutzmechanismen: Die Umgebung nimmt nur `main` und Release-Tags an, es läuft immer nur ein Deployment, und ersetzt oder löscht ein Plan Ressourcen, bricht der Lauf vor dem Apply ab. Ein solcher Plan wird nur angewendet, wenn ich den Workflow von Hand mit `allow-replace` starte, nachdem ich die Zusammenfassung des Plans gelesen habe.
+
+#### Release mit Freigabe (DEP-5)
+
+Ein Tag `vX.Y.Z` startet `release.yml`: komplette CI, Paket mit der Tag-Version bauen, dieses Paket in die Testumgebung deployen inklusive Smoke-Test, dann auf meine Freigabe warten (GitHub-Umgebung `release` mit mir als Reviewer). Erst danach wird genau dieses Paket mit Build-Provenance-Attestierung veröffentlicht. Die Release-Notes schreibe ich vorher als Datei im Repository; fehlt sie, bricht der Release früh ab.
+
+!!! info "Stand 12.12.2026"
+    Die Workflows sind umgesetzt ([RDG-PR #25](https://github.com/RuminahuiM/rdg/pull/25)). Die ersten echten Läufe (T-03, T-04) und die Ergebnisse folgen.
+
 ### 10.4 KI-Pipeline (Z3)
 
+Der Agent ist Claude Code, gestartet über die offizielle GitHub Action `anthropics/claude-code-action` ([RDG-PR #27](https://github.com/RuminahuiM/rdg/pull/27)). Er läuft über mein Claude-Abo mit einem OAuth-Token, das nur als Repository-Secret gespeichert ist (AI-9, [ADR 0004](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0004-ai-agent-authentication.md)). Plan B ist ein API-Key mit Kostenlimit; der Wechsel ist ein Eingabewert und ein Secret.
+
+Ablauf: Ich setze auf eines meiner Issues das Label `auto-maintain`. Der Agent arbeitet auf einem eigenen Branch, führt die Prüfungen des Repositorys aus und erstellt einen Pull Request. Darauf läuft die normale CI; ich prüfe und entscheide. Nach einem Merge landet die Änderung über `deploy-test` automatisch in der Testumgebung. Die Regeln für den Agenten stehen in `CLAUDE.md` im RDG-Repository (SEC-3): Arbeitsweise, Prüfungen, verbotene Änderungen und seine Definition of Done.
+
+!!! info "Stand 12.12.2026"
+    Umgesetzt und gemergt ([RDG-PR #27](https://github.com/RuminahuiM/rdg/pull/27)). Es fehlt noch das Token als Repository-Secret; der erste Durchstich (AI-1) folgt.
+
 ### 10.5 Sicherheitsrahmen für den Agenten (Z4)
+
+| Grenze | Umsetzung |
+| --- | --- |
+| Wer den Agenten starten kann (SEC-1) | Nur das Ereignis "Label `auto-maintain` gesetzt", nur auf offene Issues, die ich geschrieben habe, und nur wenn ich das Label setze. Die Prüfung läuft als eigener Job vor dem Agenten (`Test-AgentTrigger.ps1`) und ist mit Pester-Tests auf nachgebauten Ereignissen abgesichert (fremder Autor, fremder Label-Setzer, falsches Label, Kommentare, geschlossene Issues). Kommentare und `@claude` lösen nichts aus |
+| Rechte des Jobs (SEC-2) | `contents`, `pull-requests` und `issues` schreibend, dazu `id-token` für die Anmeldung der Claude GitHub App. Keine GitHub-Umgebung, kein Azure-Login |
+| Werkzeuge (SEC-2) | Nur Dateien lesen und ändern sowie die Prüfungen des Repositorys (Lint, Tests, Regelsuite, Verträge, Web-App) als feste Befehle. Gesperrt: Änderungen an Workflows, Bootstrap, Infrastruktur, Deployment, Lizenz, `CLAUDE.md`, der eigenen Prüfung und an Abhängigkeiten; kein Web-Zugriff |
+| Grenzen pro Lauf (SEC-2) | 60 Runden (`--max-turns`), 45 Minuten, immer nur ein Lauf |
+| `main` | Durch das Ruleset geschützt: nur per Pull Request mit grüner CI, auch für den Agenten (T-08) |
+
+*Tabelle 28: Grenzen des KI-Agenten*
+
+Was bleibt: Der Agent führt Tests aus, also Code aus dem Repository, den er selbst ändern kann. Ein bösartig formuliertes Issue könnte ihn so dazu bringen, im Runner etwas anderes zu tun. Darum startet nur ein Issue von mir den Agenten, und der Runner hat keinen Zugang zu Azure. Wie gut das gegen Prompt Injection hält, prüft T-07 in Sprint 3.
 
 ## 11. Test und Qualitätssicherung
 
@@ -778,3 +830,5 @@ Siehe [Glossar](anhang/glossar.md).
 | 24 | Velocity pro Sprint | [4.4](#44-fortschritt-velocity-und-burn-up) |
 | 25 | Testumgebung | [10.3](#103-deployment-und-release-z2) |
 | 26 | Kosten der Testumgebung | [10.3](#103-deployment-und-release-z2) |
+| 27 | Workflows für Deployment und Release | [10.3](#103-deployment-und-release-z2) |
+| 28 | Grenzen des KI-Agenten | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |
