@@ -657,8 +657,20 @@ Die Settings der Testumgebung (Tenant, Abo, Namen) stehen als Variablen in der G
 
 Ein Tag `vX.Y.Z` startet `release.yml`: komplette CI, Paket mit der Tag-Version bauen, dieses Paket in die Testumgebung deployen inklusive Smoke-Test, dann auf meine Freigabe warten (GitHub-Umgebung `release` mit mir als Reviewer). Erst danach wird genau dieses Paket mit Build-Provenance-Attestierung veröffentlicht. Die Release-Notes schreibe ich vorher als Datei im Repository; fehlt sie, bricht der Release früh ab.
 
+Die ersten echten Läufe am 12.12. zeigten drei Fehler, die kein Test vorher finden konnte:
+
+| Lauf | Fehler | Ursache | Behebung |
+| --- | --- | --- | --- |
+| 1 | `tofu init` bricht ab: der Schlüssel für die State-Verschlüsselung findet keine Anmeldung | Der Key Provider `azure_vault` liest Client und Tenant aus der Umgebung, das OIDC-Flag aber nur aus seiner Konfiguration (im Quellcode von OpenTofu 1.12.6 nachgeprüft) | Variable `state_key_use_oidc`, vom Skript gesetzt ([RDG-PR #29](https://github.com/RuminahuiM/rdg/pull/29)) |
+| 3 | Code-Deployment bricht ab: die Function App antwortet nach dem Neustart kurz mit "BadGateway" | Der Retry kannte nur "ServiceUnavailable" | Retry erweitert ([RDG-PR #31](https://github.com/RuminahuiM/rdg/pull/31)) |
+| 4 | Der Plan will alle 8 Zeitplan-Verknüpfungen der Runbooks ersetzen, der Schutz stoppt | Azure verliert die Parameter der Verknüpfungen, wenn das Deployment die Runbooks veröffentlicht | Verknüpfungen ohne Parameter, der Standardwert im Runbook genügt ([RDG-PR #32](https://github.com/RuminahuiM/rdg/pull/32)) |
+
+*Tabelle 29: Fehler aus den ersten Deployments*
+
+Der zweite Lauf war der gewollte Abbruch: Der Wechsel der Pipeline-Identität ersetzt eine Rollenzuweisung, also stoppte der Schutz vor dem Apply (T-09). Nach dem Lesen des Plans habe ich den Lauf mit `allow-replace` gestartet. Der fünfte Lauf nach dem Merge von #32 lief komplett grün durch (T-03). Ein Lauf von einem anderen Branch wurde von der Umgebung abgewiesen, bevor er Azure erreichte (T-10).
+
 !!! info "Stand 12.12.2026"
-    Die Workflows sind umgesetzt ([RDG-PR #25](https://github.com/RuminahuiM/rdg/pull/25)). Die ersten echten Läufe (T-03, T-04) und die Ergebnisse folgen.
+    Deployment umgesetzt und belegt. Das erste Release (T-04) folgt.
 
 ### 10.4 KI-Pipeline (Z3)
 
@@ -832,3 +844,4 @@ Siehe [Glossar](anhang/glossar.md).
 | 26 | Kosten der Testumgebung | [10.3](#103-deployment-und-release-z2) |
 | 27 | Workflows für Deployment und Release | [10.3](#103-deployment-und-release-z2) |
 | 28 | Grenzen des KI-Agenten | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |
+| 29 | Fehler aus den ersten Deployments | [10.3](#103-deployment-und-release-z2) |
