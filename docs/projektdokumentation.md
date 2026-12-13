@@ -715,7 +715,7 @@ Die ersten echten Läufe am 12.12. zeigten drei Fehler, die kein Test vorher fin
 | 3 | Code-Deployment bricht ab: die Function App antwortet nach dem Neustart kurz mit "BadGateway" | Der Retry kannte nur "ServiceUnavailable" | Retry erweitert ([RDG-PR #31](https://github.com/RuminahuiM/rdg/pull/31)) |
 | 4 | Der Plan will alle 8 Zeitplan-Verknüpfungen der Runbooks ersetzen, der Schutz stoppt | Azure verliert die Parameter der Verknüpfungen, wenn das Deployment die Runbooks veröffentlicht | Verknüpfungen ohne Parameter, der Standardwert im Runbook genügt ([RDG-PR #32](https://github.com/RuminahuiM/rdg/pull/32)) |
 
-*Tabelle 29: Fehler aus den ersten Deployments*
+*Tabelle 28: Fehler aus den ersten Deployments*
 
 Der zweite Lauf war der gewollte Abbruch: Der Wechsel der Pipeline-Identität ersetzt eine Rollenzuweisung, also stoppte der Schutz vor dem Apply (T-09). Nach dem Lesen des Plans habe ich den Lauf mit `allow-replace` gestartet. Der fünfte Lauf nach dem Merge von #32 lief komplett grün durch (T-03). Ein Lauf von einem anderen Branch wurde von der Umgebung abgewiesen, bevor er Azure erreichte (T-10).
 
@@ -730,8 +730,21 @@ Der Agent ist Claude Code, gestartet über die offizielle GitHub Action `anthrop
 
 Ablauf: Ich setze auf eines meiner Issues das Label `auto-maintain`. Der Agent arbeitet auf einem eigenen Branch, führt die Prüfungen des Repositorys aus und erstellt einen Pull Request. Darauf läuft die normale CI; ich prüfe und entscheide. Nach einem Merge landet die Änderung über `deploy-test` automatisch in der Testumgebung. Die Regeln für den Agenten stehen in `CLAUDE.md` im RDG-Repository (SEC-3): Arbeitsweise, Prüfungen, verbotene Änderungen und seine Definition of Done.
 
-!!! info "Stand 12.12.2026"
-    Umgesetzt und gemergt ([RDG-PR #27](https://github.com/RuminahuiM/rdg/pull/27)). Es fehlt noch das Token als Repository-Secret; der erste Durchstich (AI-1) folgt.
+Der erste Durchlauf (AI-1) am 13.12. war ein einfaches echtes Issue: Die Settings-Seite soll die installierte Version zeigen ([RDG-Issue #34](https://github.com/RuminahuiM/rdg/issues/34)).
+
+| Schritt | Ergebnis |
+| --- | --- |
+| Start | Label `auto-maintain` um 13:10 gesetzt, der Gate-Job lässt den Lauf zu |
+| Arbeit des Agenten | Claude Sonnet 5.5, 15 Runden, 77 Sekunden; der ganze Job mit Installation knapp 3 Minuten |
+| Ergebnis | [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36) um 13:13: 6 Dateien, Tests für Admin, Reader und eine fehlgeschlagene Anfrage, Design-Doc nachgeführt, Vorlage des Pull Requests ausgefüllt |
+| Regeln | Eigener Branch, keine verbotene Datei geändert, kein Werkzeug verweigert; im Pull Request steht, welche Prüfungen er ausgeführt hat und welche nicht und warum |
+| CI | Alle Jobs grün; die 51 Unit-Tests stimmen mit seiner Angabe überein |
+| Verbrauch | Über das Abo abgerechnet; zu API-Preisen wären es rechnerisch 0.25 USD |
+
+*Tabelle 29: Erster Durchlauf des KI-Agenten*
+
+!!! info "Stand 13.12.2026"
+    Die Pipeline funktioniert von Label bis Pull Request. Offen sind mein Review und der Entscheid zu RDG-PR #36, danach das automatische Deployment der Änderung. Die Auswertung der 8 Test-Issues folgt in Sprint 3 ([KI-Auswertung](nachweise/ki-auswertung.md)).
 
 ### 10.5 Sicherheitsrahmen für den Agenten (Z4)
 
@@ -743,7 +756,7 @@ Ablauf: Ich setze auf eines meiner Issues das Label `auto-maintain`. Der Agent a
 | Grenzen pro Lauf (SEC-2) | 60 Runden (`--max-turns`), 45 Minuten, immer nur ein Lauf |
 | `main` | Durch das Ruleset geschützt: nur per Pull Request mit grüner CI, auch für den Agenten (T-08) |
 
-*Tabelle 28: Grenzen des KI-Agenten*
+*Tabelle 30: Grenzen des KI-Agenten*
 
 ```mermaid
 flowchart LR
@@ -913,5 +926,6 @@ Siehe [Glossar](anhang/glossar.md).
 | 25 | Testumgebung | [10.3](#103-deployment-und-release-z2) |
 | 26 | Kosten der Testumgebung | [10.3](#103-deployment-und-release-z2) |
 | 27 | Workflows für Deployment und Release | [10.3](#103-deployment-und-release-z2) |
-| 28 | Grenzen des KI-Agenten | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |
-| 29 | Fehler aus den ersten Deployments | [10.3](#103-deployment-und-release-z2) |
+| 28 | Fehler aus den ersten Deployments | [10.3](#103-deployment-und-release-z2) |
+| 29 | Erster Durchlauf des KI-Agenten | [10.4](#104-ki-pipeline-z3) |
+| 30 | Grenzen des KI-Agenten | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |

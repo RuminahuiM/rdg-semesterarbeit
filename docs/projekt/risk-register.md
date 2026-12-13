@@ -92,3 +92,4 @@ Ab Score 4 wird das Risiko aktiv beobachtet, ab Score 6 hat es hohe Priorität.
 | 13.11.2026 | R-E01 entschärft: Testumgebung eingerichtet (DEP-1). Neues Risiko R-E03, weil die Testumgebung im eigenen Geschäftstenant läuft |
 | 12.12.2026 | R-S01 eingetreten, Score 9: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien. Reaktion: offene Stories am 11. und 12.12. umgesetzt, Stufe 2 der Installation als DEP-7 nach Sprint 3 verschoben; Umfang von Sprint 3 wird im Planning vor dem Feature-Freeze gekürzt (optionale Stories zuerst) |
 | 12.12.2026 | R-E01: Deployment in die Testumgebung über die Pipeline läuft, Stufe 2 offen (DEP-7) |
+| 13.12.2026 | R-E02: erster Lauf des Agenten über das Abo, 15 Runden, rechnerisch 0.25 USD zu API-Preisen; Bewertung bleibt |

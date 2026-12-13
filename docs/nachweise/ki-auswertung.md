@@ -27,6 +27,25 @@ Auswertung der 8 Test-Issues aus Ziel Z3. Pro Issue werden dieselben Grössen er
 | 7 | Dependency-Bruch | | | | | | |
 | 8 | Dependency-Bruch | | | | | | |
 
+## Vorlauf: erster Durchstich (AI-1)
+
+Zählt nicht zu den 8 Test-Issues. Er zeigt, ob alle Teile der Pipeline zusammenspielen.
+
+| Grösse | Wert |
+| --- | --- |
+| Issue | [RDG-Issue #34](https://github.com/RuminahuiM/rdg/issues/34): installierte Version auf der Settings-Seite zeigen (kleines Feature) |
+| Ergebnis | [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36), CI grün; Entscheid offen |
+| Eigener Aufwand | folgt nach dem Review |
+| Durchlaufzeit | Label bis Pull Request 3 Minuten (13.12.2026, 13:10 bis 13:13); bis zur Testumgebung folgt nach dem Merge |
+| Kosten | über das Abo abgerechnet; rechnerisch 0.25 USD zu API-Preisen (15 Runden, 77 Sekunden, Claude Sonnet 5.5) |
+
+Erkenntnisse:
+
+- Der Agent hielt sich an `CLAUDE.md`: eigener Branch, Commit nach Conventional Commits, ausgefüllte Vorlage des Pull Requests, Angabe der ausgeführten und der nicht ausgeführten Prüfungen mit Begründung. Seine Angabe zu den Unit-Tests (51 bestanden) stimmt mit der CI überein.
+- Bei der Durchsicht des Diffs fiel eine Kleinigkeit auf: Der neue Mock-Handler für `/health` kopiert die Fehler-Simulation aus der bestehenden Funktion `guard`, statt sie mitzubenutzen. Das funktioniert, ist aber doppelter Code. Kein Grund, den Pull Request abzulehnen.
+- Im Log des Laufs stehen nur Start und Ergebnis (Runden, Dauer, Kosten), nicht die einzelnen Schritte. Für die Auswertung reichen der Kommentar des Agenten am Issue, der Pull Request und die CI.
+- Mit 15 Runden blieb der Lauf weit unter der Grenze von 60 Runden.
+
 ## Gesamtbild
 
 ## Grenzen der KI
