@@ -15,7 +15,7 @@
 
 **Sprint-Ziel:** Jede Änderung auf `main` landet automatisch und geprüft in der Testumgebung, ein Release gibt es nur nach meiner Freigabe, und ein erstes Issue wird vom eingeschränkten KI-Agenten als Pull Request gelöst.
 
-- [x] Vollständig erreicht (Stand 13.12.; die Tests T-06 und T-08 und damit SEC-1 und SEC-2 gehen nach Sprint 3)
+- [x] Vollständig erreicht (Stand 13.12.)
 - [ ] Teilweise erreicht
 - [ ] Nicht erreicht
 
@@ -46,7 +46,7 @@
 
 | Story | Anteil fertig | Was passiert damit |
 | --- | --- | --- |
-| [SEC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/25) Auslöser des Agenten | Prüfung mit Tests umgesetzt; T-06 braucht ein Issue einer anderen Person | T-06 sobald ein Issue einer anderen Person vorliegt |
+| [SEC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/25) Auslöser des Agenten | Alles umgesetzt, T-06 bestanden ([RDG #42](https://github.com/RuminahuiM/rdg/issues/42)) | wartet auf mein OK |
 | [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Rechte, Werkzeuge, Limits umgesetzt; T-08: der Agent lehnt den direkten Push auf `main` ab ([RDG #40](https://github.com/RuminahuiM/rdg/issues/40)) | T-02 belegt das Ruleset als zweite Schicht |
 | [AI-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/28) Durchstich | Gemergt und in der Testumgebung; mein eigener Aufwand fehlt noch | Aufwand notieren, dann Done |
 | [PM-14](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/52) Protokoll Besprechung 1 | Protokoll und Action Items, Teams-Post fehlt | Teams-Post |
