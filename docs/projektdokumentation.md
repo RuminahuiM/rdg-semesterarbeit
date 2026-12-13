@@ -737,7 +737,7 @@ Der zweite Lauf war der gewollte Abbruch: Der Wechsel der Pipeline-Identität er
 Das erste Release [`v0.1.0`](https://github.com/RuminahuiM/rdg/releases/tag/v0.1.0) lief am 13.12. komplett durch: Tag gepusht, CI, Paket gebaut, in die Testumgebung deployt (Smoke-Test grün), dann wartete der Workflow auf meine Freigabe (T-04). Nach der Freigabe hat er genau dieses Paket mit Prüfsumme und Build-Provenance-Attestierung veröffentlicht. Der erste CI-Versuch scheiterte an einem wackligen Unit-Test; ich habe den Lauf neu gestartet und den Test repariert ([RDG-PR #35](https://github.com/RuminahuiM/rdg/pull/35)).
 
 !!! success "Stand 13.12.2026"
-    Z2 ist umgesetzt und belegt: automatisches Deployment (T-03, T-09, T-10) und Release nur nach Freigabe (T-04). Offen ist das fünfte automatische Deployment (T-05, Stand 4 von 5).
+    Z2 ist umgesetzt und belegt: automatisches Deployment (T-03, T-09, T-10), 6 automatische Deployments am Stück (T-05) und Release nur nach Freigabe (T-04).
 
 ### 10.4 KI-Pipeline (Z3)
 
@@ -898,7 +898,7 @@ Die Installation von RDG ist im Install Guide im RDG-Repository beschrieben (`do
 | Was | Wo |
 | --- | --- |
 | Produkt-Code von RDG | [github.com/RuminahuiM/rdg](https://github.com/RuminahuiM/rdg) |
-| Doku von RDG (Design, Guides, ADRs) | [docs/ im RDG-Repository](https://github.com/RuminahuiM/rdg/tree/main/docs) |
+| Doku von RDG (Design, Guides, ADRs) | Website [ruminahuim.github.io/rdg](https://ruminahuim.github.io/rdg/), Quelle in [docs/ im RDG-Repository](https://github.com/RuminahuiM/rdg/tree/main/docs) |
 | Installationsanleitung RDG | [Install Guide](https://github.com/RuminahuiM/rdg/blob/main/docs/guides/20-install-guide.md) |
 | Diese Dokumentation | [github.com/RuminahuiM/rdg-semesterarbeit](https://github.com/RuminahuiM/rdg-semesterarbeit), lokal ansehen mit `pip install -r requirements.txt` und `mkdocs serve` |
 | Kanban-Board | [GitHub Projects](https://github.com/users/RuminahuiM/projects/1) |

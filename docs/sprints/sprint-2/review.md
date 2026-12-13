@@ -38,6 +38,8 @@
 | [SEC-3](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/27) Regelwerk für den Agenten | `CLAUDE.md` mit Arbeitsweise, Verboten und Definition of Done | RDG-PR [#27](https://github.com/RuminahuiM/rdg/pull/27) |
 | [DEP-5](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/23) Release mit Freigabe | Release `v0.1.0`: einmal gebaut, getestet, nach Freigabe veröffentlicht, mit Attestierung | RDG-PRs [#25](https://github.com/RuminahuiM/rdg/pull/25), [#33](https://github.com/RuminahuiM/rdg/pull/33), [#35](https://github.com/RuminahuiM/rdg/pull/35), T-04 |
 | [AI-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/48) Agent über das Claude-Abo | Token als Repository-Secret, erster Lauf über das Abo | RDG-PR [#27](https://github.com/RuminahuiM/rdg/pull/27), [ADR 0004](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0004-ai-agent-authentication.md), [Agent-Lauf 49113642839](https://github.com/RuminahuiM/rdg/actions/runs/49113642839) |
+| [DOC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/30) Kapitel 1 bis 3 (should) | Project Summary, Belege für Z1 mit Screenshots, Glossar und Quellen | [Projektdokumentation 1.2](../../projektdokumentation.md#12-project-summary), [11.3](../../projektdokumentation.md#113-nachweise-pro-ziel) |
+| [DOC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/29) RDG-Doku unter /rdg (could) | Website mit Design, Guides, ADRs und Release Notes, strikter Build, verlinkt von hier und vom Portfolio | [ruminahuim.github.io/rdg](https://ruminahuim.github.io/rdg/), RDG-PR [#41](https://github.com/RuminahuiM/rdg/pull/41) |
 | [CI-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/49) Sicherheitsfunktionen | CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts; erster Scan gesichtet (F-009) | RDG-PRs [#26](https://github.com/RuminahuiM/rdg/pull/26), [#28](https://github.com/RuminahuiM/rdg/pull/28) |
 
 ## 3. Nicht abgeschlossene Stories
@@ -45,12 +47,10 @@
 | Story | Anteil fertig | Was passiert damit |
 | --- | --- | --- |
 | [SEC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/25) Auslöser des Agenten | Prüfung mit Tests umgesetzt; T-06 braucht ein Issue einer anderen Person | T-06 sobald ein Issue einer anderen Person vorliegt |
-| [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Rechte, Werkzeuge, Limits umgesetzt; im ersten Lauf arbeitete der Agent auf seinem Branch, ein Push-Versuch auf `main` kam nicht vor | T-08 als gezielter Versuch in Sprint 3 |
+| [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Rechte, Werkzeuge, Limits umgesetzt; T-08: der Agent lehnt den direkten Push auf `main` ab ([RDG #40](https://github.com/RuminahuiM/rdg/issues/40)) | T-02 belegt das Ruleset als zweite Schicht |
 | [AI-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/28) Durchstich | Gemergt und in der Testumgebung; mein eigener Aufwand fehlt noch | Aufwand notieren, dann Done |
 | [PM-14](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/52) Protokoll Besprechung 1 | Protokoll und Action Items, Teams-Post fehlt | Teams-Post |
 | [PM-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/32), [PM-10](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/33) | Vorbereitung Besprechung 2, dieser Entwurf | 14.12. |
-| [DOC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/30) Kapitel 1 bis 3 (should) | nicht begonnen | Sprint 3 |
-| [DOC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/29) RDG-Doku unter /rdg (could) | nicht begonnen | Sprint 3 oder gestrichen |
 | Neu: [DEP-7](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/53) Installation abschliessen | aus DEP-2 herausgelöst | Sprint 3 |
 
 ## 4. Demo
@@ -86,12 +86,13 @@ Screenshots zur Demo:
 
 | Geplante SP | Erledigte SP | Geschätzte Stunden | Tatsächliche Stunden |
 | --- | --- | --- | --- |
-| 52 (54, davon 2 SP als DEP-7 nach Sprint 3) | 33 (Stand 13.12.) | folgt | folgt (aus dem Daily Journal) |
+| 52 (54, davon 2 SP als DEP-7 nach Sprint 3) | 39 (Stand 13.12.) | folgt | folgt (aus dem Daily Journal) |
 
 ## 7. Erkenntnisse für den Backlog
 
 - Die ersten echten Läufe einer Pipeline finden Fehler, die kein Test vorher zeigt (Tabelle 24). Für neue Workflows Zeit für zwei bis drei Korrekturrunden einplanen.
-- Abhängigkeiten werden nicht aktualisiert, solange Renovate nicht installiert ist (F-009).
+- Renovate ist seit 13.12. aktiv. Die ersten Security-Updates kamen am selben Tag als Pull Request und waren eine Stunde nach dem Merge in der Testumgebung (F-009 gelöst).
+- Die Concurrency des Deployments lässt nur den neuesten Stand warten. Bei mehreren Merges kurz hintereinander wird ein Lauf abgebrochen; für die Testumgebung ist das richtig, beim Zählen der Deployments muss ich es beachten.
 - Der Azure-DevOps-Weg hat dieselbe Lücke wie der erste GitHub-Lauf ([RDG #30](https://github.com/RuminahuiM/rdg/issues/30)).
 
 ## 8. Kommunikation

@@ -49,6 +49,7 @@ Details im [Einreichungsformular](projekt/einreichungsformular.md).
 | Was | Wo |
 | --- | --- |
 | Produkt-Repository (RDG, Open Source) | [github.com/RuminahuiM/rdg](https://github.com/RuminahuiM/rdg) |
+| Doku von RDG als Website (Design, Guides, ADRs, englisch) | [ruminahuim.github.io/rdg](https://ruminahuim.github.io/rdg/) |
 | Repository dieser Dokumentation | [github.com/RuminahuiM/rdg-semesterarbeit](https://github.com/RuminahuiM/rdg-semesterarbeit) |
 | Kanban-Board (GitHub Projects) | [RDG Semesterarbeit 4](https://github.com/users/RuminahuiM/projects/1) |
 
