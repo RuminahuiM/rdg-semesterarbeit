@@ -719,8 +719,10 @@ Die ersten echten Läufe am 12.12. zeigten drei Fehler, die kein Test vorher fin
 
 Der zweite Lauf war der gewollte Abbruch: Der Wechsel der Pipeline-Identität ersetzt eine Rollenzuweisung, also stoppte der Schutz vor dem Apply (T-09). Nach dem Lesen des Plans habe ich den Lauf mit `allow-replace` gestartet. Der fünfte Lauf nach dem Merge von #32 lief komplett grün durch (T-03). Ein Lauf von einem anderen Branch wurde von der Umgebung abgewiesen, bevor er Azure erreichte (T-10).
 
-!!! info "Stand 12.12.2026"
-    Deployment umgesetzt und belegt. Das erste Release (T-04) folgt.
+Das erste Release [`v0.1.0`](https://github.com/RuminahuiM/rdg/releases/tag/v0.1.0) lief am 13.12. komplett durch: Tag gepusht, CI, Paket gebaut, in die Testumgebung deployt (Smoke-Test grün), dann wartete der Workflow auf meine Freigabe (T-04). Nach der Freigabe hat er genau dieses Paket mit Prüfsumme und Build-Provenance-Attestierung veröffentlicht. Der erste CI-Versuch scheiterte an einem wackligen Unit-Test; ich habe den Lauf neu gestartet und den Test repariert ([RDG-PR #35](https://github.com/RuminahuiM/rdg/pull/35)).
+
+!!! success "Stand 13.12.2026"
+    Z2 ist umgesetzt und belegt: automatisches Deployment (T-03, T-09, T-10) und Release nur nach Freigabe (T-04). Offen ist die Zählung von 5 automatischen Deployments (T-05).
 
 ### 10.4 KI-Pipeline (Z3)
 

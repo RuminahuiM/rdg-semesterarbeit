@@ -6,7 +6,7 @@
 **Board:** [Milestone Sprint 2](https://github.com/RuminahuiM/rdg-semesterarbeit/milestone/2)
 
 !!! warning "Entwurf"
-    Stand 12.12.2026. Offene Punkte (Release, erster Lauf des Agenten, Zeiten) trage ich bis zum Review am 14.12. nach.
+    Stand 13.12.2026. Offene Punkte (erster Lauf des Agenten, Zeiten) trage ich bis zum Review am 14.12. nach.
 
 !!! note "Unterbruch"
     Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01 eingetreten). Die offenen Stories habe ich am 11. und 12.12. umgesetzt. Die Anpassungen stehen im [Planning, Abschnitt 8](planning.md#8-anpassungen-nach-dem-planning).
@@ -16,13 +16,13 @@
 **Sprint-Ziel:** Jede Änderung auf `main` landet automatisch und geprüft in der Testumgebung, ein Release gibt es nur nach meiner Freigabe, und ein erstes Issue wird vom eingeschränkten KI-Agenten als Pull Request gelöst.
 
 - [ ] Vollständig erreicht
-- [x] Teilweise erreicht (Stand 12.12.)
+- [x] Teilweise erreicht (Stand 13.12.)
 - [ ] Nicht erreicht
 
-| Teil des Ziels | Stand 12.12. | Nachweis |
+| Teil des Ziels | Stand 13.12. | Nachweis |
 | --- | --- | --- |
 | Automatisch und geprüft in die Testumgebung | erreicht | T-03, T-09, T-10 im [Testprotokoll](../../nachweise/testprotokoll.md) |
-| Release nur nach Freigabe | Workflow und Release-Notes fertig, erstes Release `v0.1.0` steht aus | T-04 offen |
+| Release nur nach Freigabe | erreicht: `v0.1.0` am 13.12. nach Test und Freigabe veröffentlicht | T-04, [Release v0.1.0](https://github.com/RuminahuiM/rdg/releases/tag/v0.1.0) |
 | Erstes Issue durch den eingeschränkten Agenten | Sicherheitsrahmen umgesetzt, Test-Issue [RDG #34](https://github.com/RuminahuiM/rdg/issues/34) vorbereitet, Token und erster Lauf stehen aus | AI-1 offen |
 
 ## 2. Stories und Akzeptanzkriterien
@@ -36,13 +36,13 @@
 | [DEP-4](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/22) Deploy-Workflow | `deploy-test` nach grüner CI auf `main`, Abbruch bei Replace oder Delete | RDG-PRs [#25](https://github.com/RuminahuiM/rdg/pull/25), [#31](https://github.com/RuminahuiM/rdg/pull/31), [#32](https://github.com/RuminahuiM/rdg/pull/32), T-03, T-09 |
 | [DEP-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/24) Settings in der GitHub-Umgebung | Variablen der Umgebung `test`, Settings-Datei zur Laufzeit | RDG-PR [#25](https://github.com/RuminahuiM/rdg/pull/25) |
 | [SEC-3](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/27) Regelwerk für den Agenten | `CLAUDE.md` mit Arbeitsweise, Verboten und Definition of Done | RDG-PR [#27](https://github.com/RuminahuiM/rdg/pull/27) |
+| [DEP-5](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/23) Release mit Freigabe | Release `v0.1.0`: einmal gebaut, getestet, nach Freigabe veröffentlicht, mit Attestierung | RDG-PRs [#25](https://github.com/RuminahuiM/rdg/pull/25), [#33](https://github.com/RuminahuiM/rdg/pull/33), [#35](https://github.com/RuminahuiM/rdg/pull/35), T-04 |
 | [CI-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/49) Sicherheitsfunktionen | CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts; erster Scan gesichtet (F-009) | RDG-PRs [#26](https://github.com/RuminahuiM/rdg/pull/26), [#28](https://github.com/RuminahuiM/rdg/pull/28) |
 
 ## 3. Nicht abgeschlossene Stories
 
 | Story | Anteil fertig | Was passiert damit |
 | --- | --- | --- |
-| [DEP-5](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/23) Release mit Freigabe | Workflow, Umgebung `release`, Release-Notes fertig; Tag und Freigabe fehlen | Tag `v0.1.0` bis 14.12. (T-04) |
 | [SEC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/25) Auslöser des Agenten | Prüfung mit Tests umgesetzt; T-06 braucht ein Issue einer anderen Person | T-06 sobald ein Issue einer anderen Person vorliegt |
 | [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Rechte, Werkzeuge, Limits umgesetzt; T-08 braucht einen Lauf des Agenten | T-08 mit dem ersten Lauf |
 | [AI-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/48) Agent über das Claude-Abo | Workflow, ADR 0004; Token fehlt | Token setzen, Lauf mit AI-1 |
@@ -60,7 +60,7 @@
 | 1 | Merge auf `main`, danach `deploy-test` komplett grün | [Lauf 49004245790](https://github.com/RuminahuiM/rdg/actions/runs/49004245790) |
 | 2 | Abbruch, weil der Plan eine Rollenzuweisung ersetzt | [Lauf 49000572552](https://github.com/RuminahuiM/rdg/actions/runs/49000572552) |
 | 3 | Fremder Branch wird von der Umgebung abgewiesen | [Lauf 49002366478](https://github.com/RuminahuiM/rdg/actions/runs/49002366478) |
-| 4 | Release wartet auf die Freigabe | folgt (T-04) |
+| 4 | Release wartet auf die Freigabe, danach veröffentlicht | [Release-Lauf 49106511834](https://github.com/RuminahuiM/rdg/actions/runs/49106511834), [v0.1.0](https://github.com/RuminahuiM/rdg/releases/tag/v0.1.0) |
 
 ## 5. Risk Review
 
@@ -75,7 +75,7 @@
 
 | Geplante SP | Erledigte SP (Stand 12.12.) | Geschätzte Stunden | Tatsächliche Stunden |
 | --- | --- | --- | --- |
-| 52 (54, davon 2 SP als DEP-7 nach Sprint 3) | 25 | folgt | folgt (aus dem Daily Journal) |
+| 52 (54, davon 2 SP als DEP-7 nach Sprint 3) | 30 (Stand 13.12.) | folgt | folgt (aus dem Daily Journal) |
 
 ## 7. Erkenntnisse für den Backlog
 
