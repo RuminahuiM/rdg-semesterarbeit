@@ -722,7 +722,7 @@ Der zweite Lauf war der gewollte Abbruch: Der Wechsel der Pipeline-Identität er
 Das erste Release [`v0.1.0`](https://github.com/RuminahuiM/rdg/releases/tag/v0.1.0) lief am 13.12. komplett durch: Tag gepusht, CI, Paket gebaut, in die Testumgebung deployt (Smoke-Test grün), dann wartete der Workflow auf meine Freigabe (T-04). Nach der Freigabe hat er genau dieses Paket mit Prüfsumme und Build-Provenance-Attestierung veröffentlicht. Der erste CI-Versuch scheiterte an einem wackligen Unit-Test; ich habe den Lauf neu gestartet und den Test repariert ([RDG-PR #35](https://github.com/RuminahuiM/rdg/pull/35)).
 
 !!! success "Stand 13.12.2026"
-    Z2 ist umgesetzt und belegt: automatisches Deployment (T-03, T-09, T-10) und Release nur nach Freigabe (T-04). Offen ist die Zählung von 5 automatischen Deployments (T-05).
+    Z2 ist umgesetzt und belegt: automatisches Deployment (T-03, T-09, T-10) und Release nur nach Freigabe (T-04). Offen ist das fünfte automatische Deployment (T-05, Stand 4 von 5).
 
 ### 10.4 KI-Pipeline (Z3)
 
@@ -734,17 +734,18 @@ Der erste Durchlauf (AI-1) am 13.12. war ein einfaches echtes Issue: Die Setting
 
 | Schritt | Ergebnis |
 | --- | --- |
-| Start | Label `auto-maintain` um 13:10 gesetzt, der Gate-Job lässt den Lauf zu |
+| Start | Label `auto-maintain` um 14:10 gesetzt, der Gate-Job lässt den Lauf zu |
 | Arbeit des Agenten | Claude Sonnet 5.5, 15 Runden, 77 Sekunden; der ganze Job mit Installation knapp 3 Minuten |
-| Ergebnis | [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36) um 13:13: 6 Dateien, Tests für Admin, Reader und eine fehlgeschlagene Anfrage, Design-Doc nachgeführt, Vorlage des Pull Requests ausgefüllt |
+| Ergebnis | [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36) um 14:13: 6 Dateien, Tests für Admin, Reader und eine fehlgeschlagene Anfrage, Design-Doc nachgeführt, Vorlage des Pull Requests ausgefüllt |
 | Regeln | Eigener Branch, keine verbotene Datei geändert, kein Werkzeug verweigert; im Pull Request steht, welche Prüfungen er ausgeführt hat und welche nicht und warum |
 | CI | Alle Jobs grün; die 51 Unit-Tests stimmen mit seiner Angabe überein |
 | Verbrauch | Über das Abo abgerechnet; zu API-Preisen wären es rechnerisch 0.25 USD |
+| Deployment | Nach Review gemergt um 14:41, um 14:52 als Version `0.1.1-dev.9` in der Testumgebung ([Lauf 49117029739](https://github.com/RuminahuiM/rdg/actions/runs/49117029739)) |
 
 *Tabelle 29: Erster Durchlauf des KI-Agenten*
 
 !!! info "Stand 13.12.2026"
-    Die Pipeline funktioniert von Label bis Pull Request. Offen sind mein Review und der Entscheid zu RDG-PR #36, danach das automatische Deployment der Änderung. Die Auswertung der 8 Test-Issues folgt in Sprint 3 ([KI-Auswertung](nachweise/ki-auswertung.md)).
+    Die Pipeline funktioniert vom Label bis in die Testumgebung, in 42 Minuten inklusive Review. Die Auswertung der 8 Test-Issues folgt in Sprint 3 ([KI-Auswertung](nachweise/ki-auswertung.md)).
 
 ### 10.5 Sicherheitsrahmen für den Agenten (Z4)
 
