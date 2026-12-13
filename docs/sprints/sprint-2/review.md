@@ -91,7 +91,7 @@ Screenshots zur Demo:
 ## 7. Erkenntnisse für den Backlog
 
 - Die ersten echten Läufe einer Pipeline finden Fehler, die kein Test vorher zeigt (Tabelle 24). Für neue Workflows Zeit für zwei bis drei Korrekturrunden einplanen.
-- Renovate ist seit 13.12. aktiv. Die ersten Security-Updates kamen am selben Tag als Pull Request und waren eine Stunde nach dem Merge in der Testumgebung (F-009 gelöst).
+- Renovate ist seit 13.12. aktiv. Die ersten Security-Updates kamen am selben Tag als Pull Request und waren 11 Minuten nach dem Merge in der Testumgebung (F-009 gelöst).
 - Die Concurrency des Deployments lässt nur den neuesten Stand warten. Bei mehreren Merges kurz hintereinander wird ein Lauf abgebrochen; für die Testumgebung ist das richtig, beim Zählen der Deployments muss ich es beachten.
 - Der Azure-DevOps-Weg hat dieselbe Lücke wie der erste GitHub-Lauf ([RDG #30](https://github.com/RuminahuiM/rdg/issues/30)).
 
