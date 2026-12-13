@@ -13,10 +13,10 @@
 Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01, im [Planning](../sprints/sprint-2/planning.md#8-anpassungen-nach-dem-planning) festgehalten). Umgesetzt habe ich den Rest am 11. und 12.12.
 
 - **Z2, automatisches Deployment:** Nach jedem Merge auf `main` baut `deploy-test` das Paket und deployt es mit Smoke-Test in die Testumgebung (T-03). Anmeldung per OIDC ohne Secret, Settings als Variablen der GitHub-Umgebung. Ein Plan, der Ressourcen ersetzt oder löscht, stoppt vor dem Apply (T-09); ein fremder Branch wird abgewiesen (T-10).
-- **Drei echte Fehler** aus den ersten Läufen direkt behoben ([Tabelle 28](../projektdokumentation.md#103-deployment-und-release-z2)).
+- **Drei echte Fehler** aus den ersten Läufen direkt behoben ([Tabelle 24](../projektdokumentation.md#103-deployment-und-release-z2)).
 - **Release mit Freigabe:** `v0.1.0` am 13.12. erst nach meiner Freigabe veröffentlicht, mit Prüfsumme und Attestierung (T-04).
 - **Z4, Sicherheitsrahmen:** Agent nur auf Label `auto-maintain` an meinen eigenen Issues (Prüfung mit Pester-Tests), eingeschränkte Werkzeuge und Pfade, Limits pro Lauf, Regeln in `CLAUDE.md`, ADR 0004 zum Betrieb über das Claude-Abo.
-- **Z3, erster Lauf des Agenten:** Label auf [RDG #34](https://github.com/RuminahuiM/rdg/issues/34), nach 3 Minuten [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36) mit Tests, CI grün, nach meinem Review gemergt und automatisch in der Testumgebung ([Tabelle 29](../projektdokumentation.md#104-ki-pipeline-z3)).
+- **Z3, erster Lauf des Agenten:** Label auf [RDG #34](https://github.com/RuminahuiM/rdg/issues/34), nach 3 Minuten [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36) mit Tests, CI grün, nach meinem Review gemergt und automatisch in der Testumgebung ([Tabelle 25](../projektdokumentation.md#104-ki-pipeline-z3)).
 - **Sicherheitsfunktionen:** CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts (erster Scan: 44 Alerts, die 4 im Laufzeitcode behoben).
 - **Feedback aus Besprechung 1:** vier neue Diagramme in Kapitel 10, Protokoll nachgetragen.
 
@@ -59,7 +59,7 @@ Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länge
 
 | Schritt | Was ich zeige | Dauer |
 | --- | --- | --- |
-| 1 | Projektdokumentation: Abbildungen 5 und 6, Tabelle 28 | 1 min |
+| 1 | Projektdokumentation: Abbildungen 5 und 6, Tabelle 24 | 1 min |
 | 2 | Actions: grüner `deploy-test` nach einem Merge, gestoppter Lauf bei Replace | 1.5 min |
 | 3 | Release `v0.1.0`: Freigabe und veröffentlichtes Release | 0.5 min |
 | 4 | Agent: Label auf RDG #34, Lauf und Pull Request #36; dazu `CLAUDE.md` (was er darf) | 1.5 min |

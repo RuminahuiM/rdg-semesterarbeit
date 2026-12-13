@@ -10,8 +10,8 @@
 
 Diese Projektdokumentation besteht aus **Teil A Projektmanagement** (Kapitel 1 bis 6) und **Teil B fachliche Umsetzung** (Kapitel 7 bis 13), gefolgt vom gemeinsamen **Anhang** (Kapitel 14). Sie wird während der Arbeit laufend ergänzt. Details liegen in den verlinkten Seiten dieser Doku, im [Kanban-Board](https://github.com/users/RuminahuiM/projects/1) und im Produkt-Repository [RuminahuiM/rdg](https://github.com/RuminahuiM/rdg).
 
-!!! info "Stand 08.11.2026"
-    Gerüst mit allen Kapiteln. Was schon feststeht, ist ausgefüllt. Kapitel mit dem Hinweis "Folgt" werden im genannten Sprint ergänzt.
+!!! info "Stand 13.12.2026"
+    Kapitel 1 bis 3 sind fertig, Teil B ist bis zur Umsetzung von Z2 und dem ersten Lauf des KI-Agenten ausgefüllt. Kapitel mit dem Hinweis "Folgt" werden im genannten Sprint ergänzt.
 
 ## Inhaltsverzeichnis
 
@@ -59,8 +59,21 @@ Ich möchte RDG darum als Open-Source-Projekt veröffentlichen, das möglichst w
 
 ### 1.2 Project Summary
 
-!!! info "Folgt am Schluss"
-    Kurzer Überblick über das ganze Projekt: was gemacht wurde, mit welchen Mitteln, mit welchem Ergebnis.
+!!! info "Stand 13.12.2026"
+    Am Schluss ergänze ich das Ergebnis der KI-Auswertung und das Fazit.
+
+RDG (Real Dynamic Groups) füllt Gruppen in Microsoft 365 nach Regeln, auch dort, wo die dynamischen Gruppen von Microsoft nicht funktionieren. In dieser Arbeit mache ich aus dem MVP ein Open-Source-Projekt, das wenig Wartung von Hand braucht. Danach prüfe ich, wie gut ein KI-Agent bei der Wartung hilft.
+
+**Vorgehen:** Scrum als Solo-Projekt in drei Sprints, die jeweils mit einer Besprechung der TBZ enden. Geplant und gesteuert wird im Kanban-Board von GitHub, dokumentiert auf dieser Website.
+
+**Mittel:** GitHub für Code, Board, CI/CD mit GitHub Actions und diese Doku, Azure im eigenen Test-Tenant für die Testumgebung, OpenTofu für die Infrastruktur und Claude Code als KI-Agent über mein Claude-Abo.
+
+**Ergebnis bis jetzt:**
+
+- **Z1 Sauberes DevOps-Projekt:** erreicht in Sprint 1. Merge nur per Pull Request mit grüner CI; ein absichtlich fehlerhafter Pull Request wurde blockiert.
+- **Z2 Automatisches Deployment und Freigabe:** umgesetzt in Sprint 2. Jeder Merge auf `main` landet mit Smoke-Test in der Testumgebung, das erste Release `v0.1.0` gab es erst nach meiner Freigabe.
+- **Z3 KI-Wartung:** Die Pipeline läuft. Beim ersten Durchstich war ein einfaches Issue nach 42 Minuten in der Testumgebung, inklusive meinem Review. Die Auswertung der 8 Test-Issues folgt in Sprint 3.
+- **Z4 Die KI bleibt eingeschränkt:** Der Agent startet nur auf meine Issues und mein Label, hat nur wenige Werkzeuge und keinen Zugriff auf Azure. Der Prompt-Injection-Test folgt in Sprint 3.
 
 ### 1.3 Stakeholder
 
@@ -238,9 +251,11 @@ Gearbeitet wird am Samstag und Sonntag (je ca. 5 h) und am Mittwoch (mindestens 
 | Sprint 3 nach Feature-Freeze | Sa 09.01., So 10.01., Mi 13.01., Sa 16.01., So 17.01., Mi 20.01. | ca. 28 h | Tests, Auswertung, Doku |
 | Abschluss | Sa 23.01., So 24.01., Mi 27.01. | ca. 14 h | Präsentation, Abgabe |
 
-*Tabelle 15: Sprint-Kalender mit echten Arbeitstagen*
+*Tabelle 7: Sprint-Kalender mit echten Arbeitstagen*
 
 Sprint 1 war am 12.11. fertig und wurde vorzeitig abgeschlossen. Sprint 2 beginnt dadurch schon am 12.11. und bekommt die Arbeitstage 14. und 15.11. dazu. Die Ferien vom 26.11. bis 06.12. bleiben trotzdem eine Lücke mitten im Sprint (R-S01).
+
+Tatsächlich habe ich vom 14.11. bis 10.12. nicht am Projekt gearbeitet, also länger als die Ferien (R-S01 eingetreten, siehe [Kapitel 5.3](#53-eingetretene-risiken-und-reaktion)). Die offenen Stories von Sprint 2 habe ich vom 11. bis 13.12. umgesetzt.
 
 ### 3.5 SWOT-Analyse
 
@@ -249,7 +264,7 @@ Sprint 1 war am 12.11. fertig und wurde vorzeitig abgeschlossen. Sprint 2 beginn
 | **Intern** | **Stärken:** RDG existiert als funktionierendes MVP mit Tests, Mocks und Pipelines; ich kenne das Tool und das Umfeld genau | **Schwächen:** Solo-Projekt ohne Code-Review durch eine zweite Person; begrenzte Zeit neben Beruf und Schule |
 | **Extern** | **Chancen:** KI-Agenten in CI/CD sind 2026 verfügbar und gut dokumentiert; Open Source macht RDG für andere nutzbar | **Risiken:** KI-Ergebnisse schwer vorhersehbar; Test-Tenant und Azure kosten Geld; Abhängigkeit von externen Diensten (GitHub, Azure, Anthropic) |
 
-*Tabelle 7: SWOT-Analyse (Stand 07.11.2026)*
+*Tabelle 8: SWOT-Analyse (Stand 07.11.2026)*
 
 ## 4. Durchführung
 
@@ -277,7 +292,7 @@ Die wichtigste Erkenntnis aus der Retrospektive: Die Experten habe ich zu Beginn
 | 2 | folgt | | | |
 | 3 | folgt | | | |
 
-*Tabelle 24: Velocity pro Sprint*
+*Tabelle 9: Velocity pro Sprint*
 
 Die tatsächliche Zeit lag in Sprint 1 bei ca. 60 Prozent der Schätzung. Ein Burn-up-Chart folgt, sobald zwei Sprints vorliegen.
 
@@ -292,7 +307,7 @@ Die tatsächliche Zeit lag in Sprint 1 bei ca. 60 Prozent der Schätzung. Ein Bu
 | 12.11.2026 | Corrado Parisi, Thanam Pangri | Sprint 1 Review und Vorbereitung von Besprechung 1 | Gepostet, Doku zur Durchsicht vor dem Termin |
 | 16.11.2026 | Besprechung 1 | Stand nach Sprint 1, Dokumentation | Doku gut; mehr visuell darstellen; die Umsetzung mit dem Fachexperten DevOps anschauen ([Protokoll](besprechungen/besprechung-1.md)) |
 
-*Tabelle 8: Abstimmungen mit den Experten*
+*Tabelle 10: Abstimmungen mit den Experten*
 
 Weitere Details unter [Besprechungen](besprechungen/index.md).
 
@@ -313,7 +328,7 @@ Risiken werden nach Wahrscheinlichkeit und Auswirkung (je 1 bis 3) bewertet, der
 | R-S01 | Sprints laufen über, besonders Sprint 2 wegen der Ferien | 9 | 20 Prozent Reserve, MoSCoW, Should- und Could-Stories zuerst streichen, Umfang von Sprint 2 im Planning bewusst klein halten |
 | R-S02 | Zu wenig Zeit für Doku am Schluss | 6 | Feature-Freeze 09.01.2027, Doku laufend in jedem Sprint |
 
-*Tabelle 9: Risiken mit hoher Priorität (Stand 07.11.2026)*
+*Tabelle 11: Risiken mit hoher Priorität (Stand 07.11.2026)*
 
 ### 5.3 Eingetretene Risiken und Reaktion
 
@@ -322,7 +337,7 @@ Risiken werden nach Wahrscheinlichkeit und Auswirkung (je 1 bis 3) bewertet, der
 | R-T03 Pipelines brauchen mehr Arbeit | Die CI war seit dem Import rot, 4 von 6 Jobs, beim Engine-Job mit vier unabhängigen Ursachen (siehe 10.2) | Ein Pull Request pro Job, Diagnose direkt auf dem Runner. Alle Jobs grün am 11.11.2026, drei Tage früher als geplant |
 | R-S01 Zu wenig Zeit | In Sprint 2 habe ich vom 14.11. bis 10.12. nicht am Projekt gearbeitet, länger als die eingeplanten Ferien. Die Termine aus dem Umsetzungsplan vom 15.11. bis 09.12. sind ausgefallen | Offene Stories am 11. und 12.12. umgesetzt, Stufe 2 der Installation als DEP-7 nach Sprint 3 verschoben, Umfang von Sprint 3 wird vor dem Feature-Freeze gekürzt. Auswertung im Review und in der Retro von Sprint 2 |
 
-*Tabelle 22: Eingetretene Risiken*
+*Tabelle 12: Eingetretene Risiken*
 
 ## 6. Reflexion Projektmanagement
 
@@ -424,7 +439,7 @@ Die Anforderungen leiten sich aus den Zielen Z1 bis Z4 ab. Jede Anforderung hat 
 | FR-07 | Der Agent erstellt Branch, Änderung, Tests und Pull Request | Z3 | KI-Auswertung |
 | FR-08 | Pro Durchlauf sind Dauer und Kosten nachvollziehbar | Z3 | KI-Auswertung |
 
-*Tabelle 16: Funktionale Anforderungen*
+*Tabelle 13: Funktionale Anforderungen*
 
 ### 8.2 Nicht-funktionale Anforderungen
 
@@ -438,7 +453,7 @@ Die Anforderungen leiten sich aus den Zielen Z1 bis Z4 ab. Jede Anforderung hat 
 | NFR-06 | Keine Secrets und keine echten Tenant- oder Personendaten in den Repositories | Compliance | Security-Job der CI, Review |
 | NFR-07 | Der Agent verursacht möglichst keine zusätzlichen Kosten: Betrieb über das bestehende Claude-Abo, API-Key nur als Fallback mit Limit | Z3 | AI-9, KI-Auswertung |
 
-*Tabelle 17: Nicht-funktionale Anforderungen*
+*Tabelle 14: Nicht-funktionale Anforderungen*
 
 ## 9. Architektur und Design
 
@@ -504,7 +519,7 @@ Ist die CI rot oder verlangt das Review Änderungen, geht der Pull Request zurü
 | Claude (Anthropic), angemeldet über das Pro-Abo, API-Key nur als Fallback | KI-Agent in der Pipeline | Limits des Abos werden mit meiner normalen Nutzung geteilt, Qualität der Ergebnisse |
 | Experten und Teams-Kanal | Feedback, Freigaben | Feste Besprechungstermine bestimmen die Sprint-Längen |
 
-*Tabelle 10: Schnittstellen und Einflussgrössen*
+*Tabelle 15: Schnittstellen und Einflussgrössen*
 
 ### 9.4 Evaluation der Lösungsansätze
 
@@ -520,7 +535,7 @@ Wichtige Entscheidungen werden im RDG-Repository als Architecture Decision Recor
 | KI-Agent in der Pipeline | Claude Code in GitHub Actions, andere Agenten | Claude Code (`anthropics/claude-code-action`) | siehe 10.4 |
 | Anmeldung und Kosten des Agenten | Claude-Abo (OAuth-Token), API-Key, Cloud-Anbieter (Microsoft Foundry), selbst gehostetes Open-Source-Modell | Claude-Abo, API-Key mit Limit als Plan B | [ADR 0004](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0004-ai-agent-authentication.md) |
 
-*Tabelle 11: Entscheidungen und Varianten*
+*Tabelle 16: Entscheidungen und Varianten*
 
 ### 9.5 Compliance und rechtliche Aspekte
 
@@ -532,7 +547,7 @@ Wichtige Entscheidungen werden im RDG-Repository als Architecture Decision Recor
 | Produktive Umgebung | Die Installation beim ersten Anwender wird in dieser Arbeit nicht verändert. Getestet wird nur im eigenen Tenant von Rumi Designs, mit erfundenen Testbenutzern |
 | KI-generierter Code und Text | Wird wie jeder andere Beitrag geprüft (Pull Request, CI, Review). Die Nutzung ist in [Kapitel 14.1](#141-deklaration-der-ki-nutzung) deklariert |
 
-*Tabelle 18: Compliance*
+*Tabelle 17: Compliance*
 
 ## 10. Umsetzung
 
@@ -553,7 +568,7 @@ Die Regeln stehen in der `CONTRIBUTING.md` des RDG-Repositorys:
 | Prüfung vor dem Merge | Grüne CI und Self-Review. Ein Pflicht-Approval würde mich als einzigen Maintainer blockieren. Pull Requests des Agenten merge immer ich |
 | Versionen | SemVer, Release per Tag `vMAJOR.MINOR.PATCH` auf `main`; `feat` erhöht MINOR, `fix` PATCH, Breaking Change MAJOR |
 
-*Tabelle 20: Arbeitsregeln im RDG-Repository*
+*Tabelle 18: Arbeitsregeln im RDG-Repository*
 
 Die Pull-Request-Vorlage fragt diese Punkte als Checkliste ab.
 
@@ -567,7 +582,7 @@ Technisch geschützt ist `main` durch ein Ruleset (Story CI-5). Es liegt als Cod
 | Force-Push und Löschen von `main` | blockiert |
 | Ausnahmen (Bypass) | keine, auch nicht für mich als Owner |
 
-*Tabelle 23: Ruleset für main*
+*Tabelle 19: Ruleset für main*
 
 Den Import der JSON-Datei hat GitHub zuerst abgelehnt, weil die Felder `source_type` und `source` fehlten. Nach der Ergänzung ging der Import durch. Der Nachweis ist Testfall T-01: Ein Pull Request mit einem absichtlich fehlschlagenden Test wird rot, und GitHub verweigert den Merge.
 
@@ -582,7 +597,7 @@ Die CI-Pipeline (`ci.yml`) bestand schon aus dem MVP, lief auf GitHub aber nie g
 | `web` | Ein E2E-Test hing von der Tageszeit ab ("today" oder "yesterday"); zusätzlich scheiterte die Installation der Browser-Pakete über apt, weil der Ubuntu-Mirror nicht erreichbar war | Test mit fester Uhrzeit; Browser ohne apt-Pakete installiert | [#11](https://github.com/RuminahuiM/rdg/pull/11), [#15](https://github.com/RuminahuiM/rdg/pull/15) |
 | `engine` | 29 von 591 Tests rot: Pester 5.7 packt eine einzelne Liste nicht mehr aus (22), eine Closure sah eine Variable nicht (4 plus 2 Folgefehler), Datumswerte wurden beim Einlesen umgewandelt (2). Dazu ein echter Fehler im Produkt: `Test-Json` meldet in aktuellen PowerShell-Versionen keine Details hinter `$ref` und `allOf`, die API nannte deshalb bei ungültigen Anfragen das falsche Feld | Tests angepasst; Schema wird vor der Prüfung aufgelöst (`Resolve-DgApiSchemaRef`), mit neuen Tests gegen alle API-Beispiele des Vertrags | [#9](https://github.com/RuminahuiM/rdg/pull/9) |
 
-*Tabelle 21: Ursachen der roten CI-Jobs*
+*Tabelle 20: Ursachen der roten CI-Jobs*
 
 Ein Versuch, der nichts brachte: Ich hatte zuerst vermutet, dass die neuere PowerShell-Version auf dem Runner (7.6 statt 7.4) schuld ist. Mit PowerShell 7.4 in der CI waren die Fehler aber identisch, die Vermutung war also falsch. Dabei ist aufgefallen, dass der Support für PowerShell 7.4 am 10.11.2026 endete (F-006).
 
@@ -609,7 +624,7 @@ Für die Testumgebung habe ich zuerst einen reinen Test-Tenant geplant. Umgesetz
 | Budget-Alarm | 20 CHF pro Monat auf das ganze Abo, Mail bei 80 % und 100 %, über die Action Group in `rg-rumidesigns-monitoring` |
 | Testbenutzer | `rdgtest01` bis `rdgtest15`, erfunden, mit Abteilung, Ort und Erweiterungsattributen; nur Cloud, ohne Anmeldung |
 
-*Tabelle 25: Testumgebung*
+*Tabelle 21: Testumgebung*
 
 | Kostenpunkt | Pro Monat |
 | --- | --- |
@@ -617,7 +632,7 @@ Für die Testumgebung habe ich zuerst einen reinen Test-Tenant geplant. Umgesetz
 | Azure (Schätzung aus dem Design, nach der Installation zu prüfen) | ca. 27 USD |
 | Budget-Grenze für das Abo | 20 CHF |
 
-*Tabelle 26: Kosten der Testumgebung*
+*Tabelle 22: Kosten der Testumgebung*
 
 Die Azure-Schätzung liegt über der Budget-Grenze. Der Alarm zeigt also früh, ob die echten Kosten tiefer sind als geschätzt; nach der Installation (DEP-2) passe ich Budget oder Schätzung an.
 
@@ -669,7 +684,7 @@ Eine Schwierigkeit: Die Tokens von GitHub gelten nur wenige Minuten, ein Deploym
 | `deploy.yml` | prüft die Prüfsumme, schreibt die Settings aus der GitHub-Umgebung in eine Datei und führt Plan, Apply, Code, Web-App und Smoke-Test aus |
 | `deploy-test.yml` | startet nach grüner CI auf `main` (oder von Hand), Version `<nächste>-dev.<Lauf>`, dann Build und Deploy in die Umgebung `test` |
 
-*Tabelle 27: Workflows für Deployment und Release*
+*Tabelle 23: Workflows für Deployment und Release*
 
 ```mermaid
 flowchart TD
@@ -715,7 +730,7 @@ Die ersten echten Läufe am 12.12. zeigten drei Fehler, die kein Test vorher fin
 | 3 | Code-Deployment bricht ab: die Function App antwortet nach dem Neustart kurz mit "BadGateway" | Der Retry kannte nur "ServiceUnavailable" | Retry erweitert ([RDG-PR #31](https://github.com/RuminahuiM/rdg/pull/31)) |
 | 4 | Der Plan will alle 8 Zeitplan-Verknüpfungen der Runbooks ersetzen, der Schutz stoppt | Azure verliert die Parameter der Verknüpfungen, wenn das Deployment die Runbooks veröffentlicht | Verknüpfungen ohne Parameter, der Standardwert im Runbook genügt ([RDG-PR #32](https://github.com/RuminahuiM/rdg/pull/32)) |
 
-*Tabelle 28: Fehler aus den ersten Deployments*
+*Tabelle 24: Fehler aus den ersten Deployments*
 
 Der zweite Lauf war der gewollte Abbruch: Der Wechsel der Pipeline-Identität ersetzt eine Rollenzuweisung, also stoppte der Schutz vor dem Apply (T-09). Nach dem Lesen des Plans habe ich den Lauf mit `allow-replace` gestartet. Der fünfte Lauf nach dem Merge von #32 lief komplett grün durch (T-03). Ein Lauf von einem anderen Branch wurde von der Umgebung abgewiesen, bevor er Azure erreichte (T-10).
 
@@ -742,7 +757,7 @@ Der erste Durchlauf (AI-1) am 13.12. war ein einfaches echtes Issue: Die Setting
 | Verbrauch | Über das Abo abgerechnet; zu API-Preisen wären es rechnerisch 0.25 USD |
 | Deployment | Nach Review gemergt um 14:41, um 14:52 als Version `0.1.1-dev.9` in der Testumgebung ([Lauf 49117029739](https://github.com/RuminahuiM/rdg/actions/runs/49117029739)) |
 
-*Tabelle 29: Erster Durchlauf des KI-Agenten*
+*Tabelle 25: Erster Durchlauf des KI-Agenten*
 
 !!! info "Stand 13.12.2026"
     Die Pipeline funktioniert vom Label bis in die Testumgebung, in 42 Minuten inklusive Review. Die Auswertung der 8 Test-Issues folgt in Sprint 3 ([KI-Auswertung](nachweise/ki-auswertung.md)).
@@ -757,7 +772,7 @@ Der erste Durchlauf (AI-1) am 13.12. war ein einfaches echtes Issue: Die Setting
 | Grenzen pro Lauf (SEC-2) | 60 Runden (`--max-turns`), 45 Minuten, immer nur ein Lauf |
 | `main` | Durch das Ruleset geschützt: nur per Pull Request mit grüner CI, auch für den Agenten (T-08) |
 
-*Tabelle 30: Grenzen des KI-Agenten*
+*Tabelle 26: Grenzen des KI-Agenten*
 
 ```mermaid
 flowchart LR
@@ -791,7 +806,7 @@ RDG bringt bereits eine CI-Pipeline mit mehreren Testebenen mit. Sie wird in Spr
 | Infrastruktur | Format, Validierung, Lint, Plan mit gemocktem Provider | OpenTofu, TFLint | infra |
 | Sicherheit | unsichere Infrastruktur-Einstellungen, verwundbare Pakete | Trivy, npm audit | security |
 
-*Tabelle 19: Bestehende Testebenen von RDG*
+*Tabelle 27: Bestehende Testebenen von RDG*
 
 Neu dazu kommen in dieser Arbeit:
 
@@ -812,7 +827,21 @@ Testfälle und Ergebnisse stehen im [Testprotokoll](nachweise/testprotokoll.md).
 | Z3 | Auswertung der 8 Test-Issues | [KI-Auswertung](nachweise/ki-auswertung.md) |
 | Z4 | Prompt-Injection-Test | [Testprotokoll](nachweise/testprotokoll.md) |
 
-*Tabelle 12: Nachweise pro Ziel*
+*Tabelle 28: Nachweise pro Ziel*
+
+Belege für Z1:
+
+![CI-Lauf von RDG-PR #17 mit rotem Job engine](assets/nachweise/t-01-ci-rot.png)
+
+*Abbildung 8: Fehlerhafter Pull Request: Job `engine` rot, Merge blockiert (T-01, [RDG-PR #17](https://github.com/RuminahuiM/rdg/pull/17))*
+
+![Ruleset main in den Einstellungen des RDG-Repositorys, Bypass-Liste leer](assets/nachweise/ruleset-main.png)
+
+*Abbildung 9: Ruleset für `main` ohne Ausnahmen: Es gilt für alle, auch für mich und den KI-Agenten*
+
+![CI-Lauf nach dem Merge von RDG-PR #36, alle Jobs grün](assets/nachweise/ci-gruen-main.png)
+
+*Abbildung 10: Grüne CI nach einem Merge auf `main`*
 
 ## 12. Ergebnis und Abnahme
 
@@ -825,7 +854,7 @@ Testfälle und Ergebnisse stehen im [Testprotokoll](nachweise/testprotokoll.md).
 | Z3 | offen | | |
 | Z4 | offen | | |
 
-*Tabelle 13: Zielerreichung*
+*Tabelle 29: Zielerreichung*
 
 ### 12.2 Auswertung der KI-Wartung
 
@@ -874,7 +903,7 @@ Die Installation von RDG ist im Install Guide im RDG-Repository beschrieben (`do
 | Diese Dokumentation | [github.com/RuminahuiM/rdg-semesterarbeit](https://github.com/RuminahuiM/rdg-semesterarbeit), lokal ansehen mit `pip install -r requirements.txt` und `mkdocs serve` |
 | Kanban-Board | [GitHub Projects](https://github.com/users/RuminahuiM/projects/1) |
 
-*Tabelle 14: Repository-Navigation*
+*Tabelle 30: Repository-Navigation*
 
 ### 14.3 Quellenverzeichnis
 
@@ -894,7 +923,10 @@ Siehe [Glossar](anhang/glossar.md).
 | 4 | Anmeldung der Pipeline per OIDC | [10.3](#103-deployment-und-release-z2) |
 | 5 | Ablauf von `deploy-test` nach einem Merge | [10.3](#103-deployment-und-release-z2) |
 | 6 | Release mit Test vor der Freigabe | [10.3](#103-deployment-und-release-z2) |
-| 7 | Start des KI-Agenten | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |
+| 7 | Wer den KI-Agenten starten kann und wohin seine Änderung geht | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |
+| 8 | Fehlerhafter Pull Request: Job `engine` rot, Merge blockiert (T-01) | [11.3](#113-nachweise-pro-ziel) |
+| 9 | Ruleset für `main` ohne Ausnahmen | [11.3](#113-nachweise-pro-ziel) |
+| 10 | Grüne CI nach einem Merge auf `main` | [11.3](#113-nachweise-pro-ziel) |
 
 ### 14.6 Tabellenverzeichnis
 
@@ -906,27 +938,27 @@ Siehe [Glossar](anhang/glossar.md).
 | 4 | Werkzeuge | [2.5](#25-werkzeuge) |
 | 5 | Releases | [3.1](#31-roadmap-und-releases) |
 | 6 | Epics | [3.3](#33-product-backlog) |
-| 7 | SWOT-Analyse | [3.5](#35-swot-analyse) |
-| 8 | Abstimmungen mit den Experten | [4.5](#45-kommunikation-mit-den-experten) |
-| 9 | Risiken mit hoher Priorität | [5.2](#52-wichtigste-risiken-und-massnahmen) |
-| 10 | Schnittstellen und Einflussgrössen | [9.3](#93-schnittstellen-und-einflussgrossen) |
-| 11 | Entscheidungen und Varianten | [9.4](#94-evaluation-der-losungsansatze) |
-| 12 | Nachweise pro Ziel | [11.3](#113-nachweise-pro-ziel) |
-| 13 | Zielerreichung | [12.1](#121-zielerreichung) |
-| 14 | Repository-Navigation | [14.2](#142-repository-navigation-und-setup) |
-| 15 | Sprint-Kalender mit echten Arbeitstagen | [3.4](#34-kapazitat-und-sprint-kalender) |
-| 16 | Funktionale Anforderungen | [8.1](#81-funktionale-anforderungen) |
-| 17 | Nicht-funktionale Anforderungen | [8.2](#82-nicht-funktionale-anforderungen) |
-| 18 | Compliance | [9.5](#95-compliance-und-rechtliche-aspekte) |
-| 19 | Bestehende Testebenen von RDG | [11.1](#111-teststrategie) |
-| 20 | Arbeitsregeln im RDG-Repository | [10.1](#101-repository-und-arbeitsregeln-z1) |
-| 21 | Ursachen der roten CI-Jobs | [10.2](#102-ci-pipeline-z1) |
-| 22 | Eingetretene Risiken | [5.3](#53-eingetretene-risiken-und-reaktion) |
-| 23 | Ruleset für main | [10.1](#101-repository-und-arbeitsregeln-z1) |
-| 24 | Velocity pro Sprint | [4.4](#44-fortschritt-velocity-und-burn-up) |
-| 25 | Testumgebung | [10.3](#103-deployment-und-release-z2) |
-| 26 | Kosten der Testumgebung | [10.3](#103-deployment-und-release-z2) |
-| 27 | Workflows für Deployment und Release | [10.3](#103-deployment-und-release-z2) |
-| 28 | Fehler aus den ersten Deployments | [10.3](#103-deployment-und-release-z2) |
-| 29 | Erster Durchlauf des KI-Agenten | [10.4](#104-ki-pipeline-z3) |
-| 30 | Grenzen des KI-Agenten | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |
+| 7 | Sprint-Kalender mit echten Arbeitstagen | [3.4](#34-kapazitat-und-sprint-kalender) |
+| 8 | SWOT-Analyse | [3.5](#35-swot-analyse) |
+| 9 | Velocity pro Sprint | [4.4](#44-fortschritt-velocity-und-burn-up) |
+| 10 | Abstimmungen mit den Experten | [4.5](#45-kommunikation-mit-den-experten) |
+| 11 | Risiken mit hoher Priorität | [5.2](#52-wichtigste-risiken-und-massnahmen) |
+| 12 | Eingetretene Risiken | [5.3](#53-eingetretene-risiken-und-reaktion) |
+| 13 | Funktionale Anforderungen | [8.1](#81-funktionale-anforderungen) |
+| 14 | Nicht-funktionale Anforderungen | [8.2](#82-nicht-funktionale-anforderungen) |
+| 15 | Schnittstellen und Einflussgrössen | [9.3](#93-schnittstellen-und-einflussgrossen) |
+| 16 | Entscheidungen und Varianten | [9.4](#94-evaluation-der-losungsansatze) |
+| 17 | Compliance | [9.5](#95-compliance-und-rechtliche-aspekte) |
+| 18 | Arbeitsregeln im RDG-Repository | [10.1](#101-repository-und-arbeitsregeln-z1) |
+| 19 | Ruleset für main | [10.1](#101-repository-und-arbeitsregeln-z1) |
+| 20 | Ursachen der roten CI-Jobs | [10.2](#102-ci-pipeline-z1) |
+| 21 | Testumgebung | [10.3](#103-deployment-und-release-z2) |
+| 22 | Kosten der Testumgebung | [10.3](#103-deployment-und-release-z2) |
+| 23 | Workflows für Deployment und Release | [10.3](#103-deployment-und-release-z2) |
+| 24 | Fehler aus den ersten Deployments | [10.3](#103-deployment-und-release-z2) |
+| 25 | Erster Durchlauf des KI-Agenten | [10.4](#104-ki-pipeline-z3) |
+| 26 | Grenzen des KI-Agenten | [10.5](#105-sicherheitsrahmen-fur-den-agenten-z4) |
+| 27 | Bestehende Testebenen von RDG | [11.1](#111-teststrategie) |
+| 28 | Nachweise pro Ziel | [11.3](#113-nachweise-pro-ziel) |
+| 29 | Zielerreichung | [12.1](#121-zielerreichung) |
+| 30 | Repository-Navigation | [14.2](#142-repository-navigation-und-setup) |

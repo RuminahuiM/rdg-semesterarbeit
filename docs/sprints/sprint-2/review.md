@@ -63,6 +63,16 @@
 | 4 | Release wartet auf die Freigabe, danach veröffentlicht | [Release-Lauf 49106511834](https://github.com/RuminahuiM/rdg/actions/runs/49106511834), [v0.1.0](https://github.com/RuminahuiM/rdg/releases/tag/v0.1.0) |
 | 5 | Label auf ein Issue, der Agent liefert einen Pull Request | [Agent-Lauf 49113642839](https://github.com/RuminahuiM/rdg/actions/runs/49113642839), [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36) |
 
+Screenshots zur Demo:
+
+![deploy-test nach dem Merge von RDG-PR #36: Plan ohne Replace, alle Jobs grün](../../assets/sprint-2/deploy-test-gruen.png)
+
+![deploy-test stoppt vor dem Apply, weil der Plan eine Rollenzuweisung ersetzt](../../assets/sprint-2/deploy-test-stopp-replace.png)
+
+![Release v0.1.0 auf GitHub, veröffentlicht nach der Freigabe](../../assets/sprint-2/release-v0.1.0.png)
+
+![Pull Request #36 des KI-Agenten mit ausgefüllter Vorlage, gemergt](../../assets/sprint-2/agent-pr-36.png)
+
 ## 5. Risk Review
 
 | Risiko | Was ist passiert / neue Bewertung | Reaktion |
@@ -80,7 +90,7 @@
 
 ## 7. Erkenntnisse für den Backlog
 
-- Die ersten echten Läufe einer Pipeline finden Fehler, die kein Test vorher zeigt (Tabelle 28). Für neue Workflows Zeit für zwei bis drei Korrekturrunden einplanen.
+- Die ersten echten Läufe einer Pipeline finden Fehler, die kein Test vorher zeigt (Tabelle 24). Für neue Workflows Zeit für zwei bis drei Korrekturrunden einplanen.
 - Abhängigkeiten werden nicht aktualisiert, solange Renovate nicht installiert ist (F-009).
 - Der Azure-DevOps-Weg hat dieselbe Lücke wie der erste GitHub-Lauf ([RDG #30](https://github.com/RuminahuiM/rdg/issues/30)).
 
