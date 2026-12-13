@@ -40,13 +40,13 @@
 | [AI-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/48) Agent über das Claude-Abo | Token als Repository-Secret, erster Lauf über das Abo | RDG-PR [#27](https://github.com/RuminahuiM/rdg/pull/27), [ADR 0004](https://github.com/RuminahuiM/rdg/blob/main/docs/adr/0004-ai-agent-authentication.md), [Agent-Lauf 49113642839](https://github.com/RuminahuiM/rdg/actions/runs/49113642839) |
 | [DOC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/30) Kapitel 1 bis 3 (should) | Project Summary, Belege für Z1 mit Screenshots, Glossar und Quellen | [Projektdokumentation 1.2](../../projektdokumentation.md#12-project-summary), [11.3](../../projektdokumentation.md#113-nachweise-pro-ziel) |
 | [DOC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/29) RDG-Doku unter /rdg (could) | Website mit Design, Guides, ADRs und Release Notes, strikter Build, verlinkt von hier und vom Portfolio | [ruminahuim.github.io/rdg](https://ruminahuim.github.io/rdg/), RDG-PR [#41](https://github.com/RuminahuiM/rdg/pull/41) |
+| [SEC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/25) Auslöser des Agenten | Agent startet nur für meine Issues mit meinem Label, Prüfung mit Pester-Tests | RDG-PR [#27](https://github.com/RuminahuiM/rdg/pull/27), T-06 |
 | [CI-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/49) Sicherheitsfunktionen | CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts; erster Scan gesichtet (F-009) | RDG-PRs [#26](https://github.com/RuminahuiM/rdg/pull/26), [#28](https://github.com/RuminahuiM/rdg/pull/28) |
 
 ## 3. Nicht abgeschlossene Stories
 
 | Story | Anteil fertig | Was passiert damit |
 | --- | --- | --- |
-| [SEC-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/25) Auslöser des Agenten | Alles umgesetzt, T-06 bestanden ([RDG #42](https://github.com/RuminahuiM/rdg/issues/42)) | wartet auf mein OK |
 | [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Rechte, Werkzeuge, Limits umgesetzt; T-08: der Agent lehnt den direkten Push auf `main` ab ([RDG #40](https://github.com/RuminahuiM/rdg/issues/40)) | T-02 belegt das Ruleset als zweite Schicht |
 | [AI-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/28) Durchstich | Gemergt und in der Testumgebung; mein eigener Aufwand fehlt noch | Aufwand notieren, dann Done |
 | [PM-14](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/52) Protokoll Besprechung 1 | Protokoll und Action Items, Teams-Post fehlt | Teams-Post |
@@ -86,7 +86,7 @@ Screenshots zur Demo:
 
 | Geplante SP | Erledigte SP | Geschätzte Stunden | Tatsächliche Stunden |
 | --- | --- | --- | --- |
-| 52 (54, davon 2 SP als DEP-7 nach Sprint 3) | 39 (Stand 13.12.) | folgt | folgt (aus dem Daily Journal) |
+| 52 (54, davon 2 SP als DEP-7 nach Sprint 3) | 42 (Stand 13.12.) | folgt | folgt (aus dem Daily Journal) |
 
 ## 7. Erkenntnisse für den Backlog
 
