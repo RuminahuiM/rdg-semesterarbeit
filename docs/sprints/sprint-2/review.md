@@ -12,7 +12,7 @@
 </div>
 
 !!! note "Unterbruch"
-    Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01 eingetreten), und die Experten in dieser Zeit nicht informiert. Die offenen Stories habe ich vom 11. bis 14.12. umgesetzt. Die Anpassungen stehen im [Planning, Abschnitt 8](planning.md#8-anpassungen-nach-dem-planning).
+    Vom 15.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01 eingetreten), und die Experten in dieser Zeit nicht informiert. Die offenen Stories habe ich vom 11. bis 14.12. umgesetzt. Die Anpassungen stehen im [Planning, Abschnitt 8](planning.md#8-anpassungen-nach-dem-planning).
 
 ## 1. Erreichung des Sprint-Ziels
 
@@ -55,7 +55,7 @@
 
 | Story | Anteil fertig | Was passiert damit |
 | --- | --- | --- |
-| [PM-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/32) Besprechung 2 (1 SP) | Vorbereitung fertig und am 14.12. geteilt; Besprechung 2 hat noch keinen Termin | Sprint 3: Termin mit Thanam Pangri vereinbaren, Protokoll nach dem Termin |
+| [PM-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/32) Besprechung 2 (1 SP) | Vorbereitung fertig und am 14.12. geteilt; Besprechung 2 hat noch keinen Termin, am 14.12. für diese Woche angefragt | Sprint 3: Protokoll nach dem Termin |
 | Neu: [DEP-7](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/53) Installation abschliessen | aus DEP-2 herausgelöst | Sprint 3 |
 
 ## 4. Demo
@@ -82,7 +82,7 @@ Screenshots zur Demo:
 
 | Risiko | Was ist passiert / neue Bewertung | Reaktion |
 | --- | --- | --- |
-| R-S01 Zu wenig Zeit | Eingetreten: keine Arbeit vom 14.11. bis 10.12., Score 9 | Rest am 11. und 12.12., Stufe 2 nach Sprint 3, Sprint 3 wird gekürzt |
+| R-S01 Zu wenig Zeit | Eingetreten: keine Arbeit vom 15.11. bis 10.12., Score 9 | Rest vom 11. bis 14.12., Stufe 2 nach Sprint 3, Sprint 3 wird gekürzt |
 | R-E01 Testumgebung | Deployment über die Pipeline läuft, Stufe 2 offen | DEP-7 |
 | R-T02 Prompt Injection, Rechte | Rahmen umgesetzt (Gate, Werkzeuge, Pfade, Limits) | Test SEC-4 in Sprint 3 |
 | R-E02 Kosten der KI | Betrieb über das Claude-Abo (ADR 0004); erster Lauf: 15 Runden, rechnerisch 0.25 USD zu API-Preisen | bei den 8 Test-Issues weiter messen |
@@ -93,16 +93,17 @@ Screenshots zur Demo:
 | --- | --- | --- | --- |
 | 60 (im Planning 54, davon 2 SP als DEP-7 nach Sprint 3; am 14.12. plus 8 für DOC-6) | 59 | 75 (Richtwert ohne KI für die erledigten Stories) | ca. 14 |
 
-Das Daily Journal hat nach dem 12.11. keine Einträge (Retro). Die 14 Stunden sind meine Schätzung im Nachhinein, die Aufteilung auf die Tage folgt den Zeiten der Commits:
+Das Daily Journal habe ich nach dem 12.11. nicht geführt und am 14.12. aus Commits und Pull Requests nachgetragen (Retro). Die 14 Stunden sind meine Schätzung im Nachhinein, die Aufteilung auf Tage und Stories steht im [Daily Journal](daily.md):
 
 | Tag | Stunden | Schwerpunkt |
 | --- | --- | --- |
 | 12.11.2026 | 1.0 | Planning (aus dem Daily Journal) |
 | 13.11.2026 | 2.5 | Testumgebung, Installation Stufe 1 |
+| 14.11.2026 | 0.5 | Key Vault nach abgebrochenem Apply, danach Pause |
 | 11.12.2026 | 0.5 | Wiedereinstieg, Planung der offenen Stories |
-| 12.12.2026 | 3.0 | Deployment, OIDC, erste Läufe |
-| 13.12.2026 | 4.0 | Release `v0.1.0`, KI-Agent, Sicherheitsrahmen, erster Durchlauf |
-| 14.12.2026 | 3.0 | Tests T-02 bis T-08, Doku (DOC-6), Review und Retro |
+| 12.12.2026 | 3.5 | Deployment, OIDC, erste Läufe, Protokoll und Vorbereitung der Besprechungen |
+| 13.12.2026 | 4.5 | Release `v0.1.0`, KI-Agent, erster Durchlauf, Doku auf Pages, Kapitel 1 bis 3 |
+| 14.12.2026 | 1.5 | T-02, Doku (DOC-6), Review und Retro |
 
 Die tatsächliche Zeit lag bei ca. 19 Prozent der Schätzung ohne KI (Sprint 1: ca. 60 Prozent). Mit 59 SP in ca. 14 Stunden ist die Velocity in Stunden kaum noch ein brauchbarer Massstab, für Sprint 3 plane ich mit Story Points pro Sprint und mit ganzen Arbeitstagen (Retro).
 

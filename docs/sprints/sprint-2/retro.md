@@ -17,9 +17,9 @@ Ja. Jeder Merge auf `main` landet automatisch und geprüft in der Testumgebung, 
 
 **Verbessern:**
 
-- **Liegen gelassen:** Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01).
+- **Liegen gelassen:** Vom 15.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01).
 - **Kommunikation mit den Experten:** In dieser Zeit habe ich die Experten nicht informiert. Das Protokoll von Besprechung 1 und die Vorbereitung von Besprechung 2 habe ich erst am 14.12. geteilt, und Besprechung 2 hat noch keinen Termin.
-- **Daily Journal:** Nach dem 12.11. habe ich keine Einträge mehr gemacht. Die Stunden pro Arbeitstag sind darum nachträglich geschätzt (Review, Abschnitt 6).
+- **Daily Journal:** Nach dem 12.11. habe ich keine Einträge mehr gemacht und sie erst am 14.12. aus Commits und Pull Requests nachgetragen. Die Stunden sind darum geschätzt.
 
 ### Massnahmen aus Sprint 1
 
@@ -31,7 +31,7 @@ Ja. Jeder Merge auf `main` landet automatisch und geprüft in der Testumgebung, 
 
 ## Selbstmanagement: Zeit, Fokus, Energie
 
-Insgesamt ca. 14 Stunden an sechs Tagen, davon ca. 10 Stunden vom 11. bis 14.12. Das ist deutlich weniger als die ca. 42 Stunden Kapazität aus dem Planning und deutlich weniger als die 75 Stunden, die die Story Points ohne KI ergeben würden. Die Umsetzung lief stark mit KI-Unterstützung. Meine Zeit ging vor allem in Entscheide, Prüfungen und Schritte, die nur ich machen kann (Tenant, Freigaben, Tokens).
+Insgesamt ca. 14 Stunden an sieben Tagen, davon ca. 10 Stunden vom 11. bis 14.12. Das ist deutlich weniger als die ca. 42 Stunden Kapazität aus dem Planning und deutlich weniger als die 75 Stunden, die die Story Points ohne KI ergeben würden. Die Umsetzung lief stark mit KI-Unterstützung. Meine Zeit ging vor allem in Entscheide, Prüfungen und Schritte, die nur ich machen kann (Tenant, Freigaben, Tokens).
 
 ## Top 3 Massnahmen für den nächsten Sprint
 

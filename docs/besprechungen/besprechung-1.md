@@ -72,7 +72,7 @@ Antworten auf die übrigen vorbereiteten Fragen (Abgabeform, Definition of Done 
 
 | Aktion | Wer | Bis | Status | Issue |
 | --- | --- | --- | --- | --- |
-| Dokumentation visueller machen: Abläufe als Diagramme, Fortschritt als Grafik, Belege mit Screenshots | Dodoe Mannale | Feature-Freeze 09.01.2027 | in Arbeit: am 12.12. vier Diagramme in Kapitel 10 (Abbildungen 4 bis 7) | [#54 DOC-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/54) |
+| Dokumentation visueller machen: Abläufe als Diagramme, Fortschritt als Grafik, Belege mit Screenshots | Dodoe Mannale | Feature-Freeze 09.01.2027 | erledigt am 14.12.: Bericht halb so lang, eigene Grafiken statt Mermaid | [#54 DOC-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/54) |
 | Technische Umsetzung mit Thanam Pangri anschauen | Dodoe Mannale | vor dem Feature-Freeze, wenn möglich in Besprechung 2 | offen | [#55 PM-15](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/55) |
 
 ## 4. Nachbereitung

@@ -35,7 +35,7 @@ Zählt nicht zu den 8 Test-Issues. Er zeigt, ob alle Teile der Pipeline zusammen
 | --- | --- |
 | Issue | [RDG-Issue #34](https://github.com/RuminahuiM/rdg/issues/34): installierte Version auf der Settings-Seite zeigen (kleines Feature) |
 | Ergebnis | gelöst: [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36), CI grün, nach Review gemergt, in der Testumgebung |
-| Eigener Aufwand | ca. 4 Stunden (eigene Schätzung) |
+| Eigener Aufwand | ca. 4 Stunden für Einrichtung und ersten Durchlauf (AI-9, SEC-1 bis SEC-3, AI-1), eigene Schätzung |
 | Durchlaufzeit | 42 Minuten (13.12.2026, 14:10 bis 14:52): Agent bis Pull Request 3, Review und Entscheid 28, CI und Deployment 11 |
 | Kosten | über das Abo abgerechnet; rechnerisch 0.25 USD zu API-Preisen (15 Runden, 77 Sekunden, Claude Sonnet 5.5) |
 

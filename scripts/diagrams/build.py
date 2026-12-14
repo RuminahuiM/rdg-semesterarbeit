@@ -309,7 +309,7 @@ def kalender(name):
                 "Kalender in Wochen vom 26.10.2026 bis 31.01.2027. Gelb gefüllt sind Tage mit Commits, "
                 "gelb umrandet die geplanten Arbeitstage, grau die Ferien, violett die Besprechungen.")
     start = _d("26.10.2026")
-    worked = {"07.11.2026", "08.11.2026", "09.11.2026", "11.11.2026", "12.11.2026", "13.11.2026",
+    worked = {"07.11.2026", "08.11.2026", "09.11.2026", "11.11.2026", "12.11.2026", "13.11.2026", "14.11.2026",
               "11.12.2026", "12.12.2026", "13.12.2026", "14.12.2026"}
     planned = {"14.11.2026", "15.11.2026", "18.11.2026", "21.11.2026", "22.11.2026", "25.11.2026",
                "09.12.2026", "12.12.2026", "13.12.2026", "16.12.2026", "19.12.2026", "20.12.2026",
@@ -466,7 +466,7 @@ def kommunikation(name):
           ("12.11.2026", "Sprint 1 Review gepostet", "Doku zur Durchsicht vor Besprechung 1", "card"),
           ("16.11.2026", "Besprechung 1", "Doku gut, mehr visuell darstellen, Umsetzung mit dem Fachexperten anschauen", "plum"),
           ("14.12.2026", "Sprint 2 Review gepostet", "mit Protokoll Besprechung 1 und Vorbereitung Besprechung 2", "card"),
-          ("offen", "Besprechung 2", "Termin folgt, Absprache mit Thanam Pangri", "plum")]
+          ("offen", "Besprechung 2", "am 14.12. für diese Woche angefragt", "plum")]
     rh = 50
     d = Diagram(name, 760, 30 + len(ev) * rh, "Abstimmungen mit den Experten",
                 "Zeitleiste der Abstimmungen vom 21.10. bis 14.12.2026: Teams-Posts und Mails in Weiss, "

@@ -1,17 +1,17 @@
 # Besprechung 2
 
-**Datum:** geplant um den 14.12.2026, Termin noch offen  
+**Datum:** geplant um den 14.12.2026; am 14.12. für diese Woche angefragt  
 **Kontext:** Ende Sprint 2  
 **Teilnehmende:** Dodoe Rumiñahui Mannale, Corrado Parisi (Experte Projektmanagement), Thanam Pangri (Experte DevOps)
 
 !!! info "Vorbereitung vom 12.12.2026, Protokoll nach dem Termin (PM-9)"
-    Am 14.12.2026 war noch kein Termin festgelegt. Ich vereinbare ihn mit Thanam Pangri, die Vorbereitung habe ich am 14.12. im Teams-Kanal geteilt. PM-9 läuft darum in Sprint 3 weiter.
+    Am 14.12.2026 war noch kein Termin festgelegt. Ich habe Thanam Pangri am 14.12. um einen Termin in dieser Woche gebeten und die Vorbereitung im Teams-Kanal geteilt. PM-9 läuft darum in Sprint 3 weiter.
 
 ## 1. Vorbereitung
 
 ### 1.1 Was ist seit der letzten Besprechung erledigt?
 
-Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01, im [Planning](../sprints/sprint-2/planning.md#8-anpassungen-nach-dem-planning) festgehalten). Umgesetzt habe ich den Rest am 11. und 12.12.
+Offen vorweg: Vom 15.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01, im [Planning](../sprints/sprint-2/planning.md#8-anpassungen-nach-dem-planning) festgehalten). Umgesetzt habe ich den Rest am 11. und 12.12.
 
 - **Z2, automatisches Deployment:** Nach jedem Merge auf `main` baut `deploy-test` das Paket und deployt es mit Smoke-Test in die Testumgebung (T-03). Anmeldung per OIDC ohne Secret, Settings als Variablen der GitHub-Umgebung. Ein Plan, der Ressourcen ersetzt oder löscht, stoppt vor dem Apply (T-09); ein fremder Branch wird abgewiesen (T-10).
 - **Drei echte Fehler** aus den ersten Läufen direkt behoben ([Tabelle A7](../nachweise/umsetzung-details.md#erste-deployments)).

@@ -119,7 +119,7 @@ Das ist der Kern der Arbeit: Jede Änderung an RDG nimmt denselben Weg, egal ob 
 | | |
 | :--- | :--- |
 | Aktueller Sprint | Sprint 3 (15.12.2026 bis 22.01.2027); Sprint 2 am 14.12. abgeschlossen, Sprint-Ziel erreicht |
-| Nächste Besprechung | Besprechung 2, Termin folgt ([Vorbereitung](besprechungen/besprechung-2.md)), danach Besprechung 3 am 22.01.2027 |
+| Nächste Besprechung | Besprechung 2, Termin für diese Woche angefragt ([Vorbereitung](besprechungen/besprechung-2.md)), danach Besprechung 3 am 22.01.2027 |
 | Feature-Freeze | 09.01.2027 |
 
 ## Links

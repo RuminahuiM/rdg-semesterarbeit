@@ -57,7 +57,7 @@
 <rect x="136" y="138" width="28" height="28" rx="6" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)" stroke-width="1"><title>11.11.2026</title></rect>
 <rect x="136" y="171" width="28" height="28" rx="6" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)" stroke-width="1"><title>12.11.2026</title></rect>
 <rect x="136" y="204" width="28" height="28" rx="6" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)" stroke-width="1"><title>13.11.2026</title></rect>
-<rect x="136" y="237" width="28" height="28" rx="6" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-gold,#e3a400)" stroke-width="2.2"><title>14.11.2026</title></rect>
+<rect x="136" y="237" width="28" height="28" rx="6" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)" stroke-width="2.2"><title>14.11.2026</title></rect>
 <rect x="136" y="270" width="28" height="28" rx="6" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-gold,#e3a400)" stroke-width="2.2"><title>15.11.2026</title></rect>
 <rect x="169" y="72" width="28" height="28" rx="6" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"><title>16.11.2026</title></rect>
 <circle cx="183.0" cy="86.0" r="6" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>

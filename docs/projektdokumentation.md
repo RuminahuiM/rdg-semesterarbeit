@@ -187,7 +187,7 @@ Geplant sind Samstag und Sonntag (je ca. 5 h) und Mittwoch (ca. 4 h), mit 20 Pro
 
 *Abbildung 5: Geplante Arbeitstage und Tage mit Commits*
 
-Der Kalender zeigt ehrlich, was passiert ist: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die Ferien (R-S01, Kapitel 5.3). Die offenen Stories von Sprint 2 habe ich vom 11. bis 14.12. umgesetzt.
+Der Kalender zeigt ehrlich, was passiert ist: Vom 15.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die Ferien (R-S01, Kapitel 5.3). Die offenen Stories von Sprint 2 habe ich vom 11. bis 14.12. umgesetzt.
 
 ### 3.4 SWOT-Analyse
 
@@ -231,7 +231,7 @@ Die Umsetzung startete erst am 07.11., weil ich zuerst das Einreichungsformular 
 
 </div>
 
-Das Sprint-Ziel ist erreicht ([Review](sprints/sprint-2/review.md), [Retro](sprints/sprint-2/retro.md)). Vom 14.11. bis 10.12. habe ich aber nicht am Projekt gearbeitet und die Experten in dieser Zeit nicht informiert. Die offenen Stories habe ich vom 11. bis 14.12. umgesetzt, den zweiten Teil der Installation als DEP-7 in Sprint 3 verschoben. Auf Wunsch der Experten kam DOC-6 dazu: diese Doku verständlicher und visueller machen. Offen bleibt PM-9, weil Besprechung 2 noch keinen Termin hat.
+Das Sprint-Ziel ist erreicht ([Review](sprints/sprint-2/review.md), [Retro](sprints/sprint-2/retro.md)). Vom 15.11. bis 10.12. habe ich aber nicht am Projekt gearbeitet und die Experten in dieser Zeit nicht informiert. Die offenen Stories habe ich vom 11. bis 14.12. umgesetzt, den zweiten Teil der Installation als DEP-7 in Sprint 3 verschoben. Auf Wunsch der Experten kam DOC-6 dazu: diese Doku verständlicher und visueller machen. Offen bleibt PM-9, weil Besprechung 2 noch keinen Termin hat.
 
 Wichtigste Erkenntnis aus der Retro: Technisch lief der Sprint sehr gut, das Projektmanagement nicht. Eine Pause allein ist kein Problem, eine Pause ohne Information an die Experten schon. In Sprint 3 plane ich wenige lange Arbeitsblöcke und informiere die Experten auch bei Verzug sofort.
 
@@ -249,7 +249,7 @@ Wichtigste Erkenntnis aus der Retro: Technisch lief der Sprint sehr gut, das Pro
 
 *Tabelle 4: Velocity pro Sprint*
 
-Die tatsächliche Zeit lag in Sprint 1 bei ca. 60 Prozent der Schätzung ohne KI, in Sprint 2 bei ca. 19 Prozent. Die Stunden von Sprint 2 sind nachträglich geschätzt, weil ich das Daily Journal nicht geführt habe ([Review](sprints/sprint-2/review.md#6-velocity-und-zeit)).
+Die tatsächliche Zeit lag in Sprint 1 bei ca. 60 Prozent der Schätzung ohne KI, in Sprint 2 bei ca. 19 Prozent. Die Stunden von Sprint 2 sind nachträglich geschätzt, weil ich das Daily Journal erst am Schluss nachgetragen habe ([Review](sprints/sprint-2/review.md#6-velocity-und-zeit)).
 
 ![Story Points pro Sprint](assets/diagrams/velocity.svg)
 
@@ -297,7 +297,7 @@ Wahrscheinlichkeit mal Auswirkung, je 1 bis 3. Ab Score 4 beobachte ich ein Risi
 | Risiko | Was passiert ist | Reaktion |
 | --- | --- | --- |
 | R-T03 Pipelines brauchen mehr Arbeit | Die CI war seit dem Import rot, 4 von 6 Jobs | Ein Pull Request pro Job, Diagnose direkt auf dem Runner. Alles grün am 11.11.2026 |
-| R-S01 Zu wenig Zeit | Vom 14.11. bis 10.12. keine Arbeit am Projekt | Offene Stories am 11. bis 13.12. umgesetzt, DEP-7 nach Sprint 3 verschoben, Sprint 3 wird vor dem Feature-Freeze gekürzt |
+| R-S01 Zu wenig Zeit | Vom 15.11. bis 10.12. keine Arbeit am Projekt | Offene Stories am 11. bis 13.12. umgesetzt, DEP-7 nach Sprint 3 verschoben, Sprint 3 wird vor dem Feature-Freeze gekürzt |
 
 *Tabelle 6: Eingetretene Risiken*
 

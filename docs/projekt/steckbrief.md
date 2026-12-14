@@ -23,7 +23,7 @@ Zentrale Stammdaten der Semesterarbeit.
 | --- | --- | --- |
 | Einreichung Formular | 21.10.2026 | Version 2 nach Feedback am 07.11.2026 |
 | Besprechung 1 | 16.11.2026 | nach Sprint 1, zu Beginn von Sprint 2 |
-| Besprechung 2 | um den 14.12.2026 | Ende Sprint 2; Termin am 14.12. noch nicht festgelegt, Absprache mit Thanam Pangri |
+| Besprechung 2 | um den 14.12.2026 | Ende Sprint 2; am 14.12. bei Thanam Pangri für diese Woche angefragt |
 | Besprechung 3 | 22.01.2027 | Ende Sprint 3 |
 | Feature-Freeze | 09.01.2027 | Danach nur noch Tests, Fehlerbehebung, Auswertung und Doku |
 | Abgabe mit Schlusspräsentation | 27.01.2027 | Termine laut Ablaufplan der TBZ sind fix |
