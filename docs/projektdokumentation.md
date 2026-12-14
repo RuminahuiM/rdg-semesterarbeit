@@ -276,6 +276,9 @@ Tatsächlich habe ich vom 14.11. bis 10.12. nicht am Projekt gearbeitet, also l�
 config:
   gantt:
     displayMode: compact
+    barHeight: 26
+    sectionFontSize: 14
+    leftPadding: 100
   themeCSS: |
     .mermaid-main-font, text { font-family: var(--md-text-font-family, sans-serif); }
     .titleText { fill: var(--md-default-fg-color); font-size: 17px; font-weight: 700; }
@@ -999,6 +1002,12 @@ Der erste Durchlauf (AI-1) am 13.12. war ein einfaches echtes Issue: Die Setting
 ```mermaid
 ---
 config:
+  gantt:
+    barHeight: 34
+    barGap: 8
+    fontSize: 16
+    sectionFontSize: 15
+    leftPadding: 110
   themeCSS: |
     .mermaid-main-font, text { font-family: var(--md-text-font-family, sans-serif); }
     .titleText { fill: var(--md-default-fg-color); font-size: 17px; font-weight: 700; }
@@ -1049,17 +1058,16 @@ gantt
 
 ```mermaid
 flowchart TD
-    I["Issue mit Label auto-maintain"] --> S1{"1 Gate-Job:<br/>Issue und Label von mir?"}
+    I["Issue mit Label auto-maintain"] --> S1["1 Gate-Job: Issue und Label von mir?"]
     S1 -->|nein| X1["Agent startet nicht (T-06)"]
-    S1 -->|ja| S2["2 Agent-Job mit wenig Rechten:<br/>wenige Werkzeuge, kein Azure,<br/>60 Runden, 45 Minuten"]
-    S2 --> S3{"3 Regeln in CLAUDE.md:<br/>ist die Änderung erlaubt?"}
+    S1 -->|ja| S2["2 Agent-Job mit wenig Rechten:<br/>wenige Werkzeuge, kein Azure, 60 Runden, 45 Minuten"]
+    S2 --> S3["3 Regeln in CLAUDE.md: ist die Änderung erlaubt?"]
     S3 -->|nein| X3["Kommentar statt Änderung (T-08)"]
-    S3 -->|ja| PR["eigener Branch und Pull Request"]
-    PR --> S4{"4 Ruleset auf main:<br/>Pull Request mit 6 grünen Checks?"}
-    S4 -->|direkter Push| X4["abgewiesen (T-02)"]
-    S4 -->|ja| S5{"5 Review durch mich"}
-    S5 -->|ok| M["Merge und automatisches Deployment"]
+    S3 -->|ja| S4["4 Ruleset auf main: nur Pull Request mit 6 grünen Checks"]
+    S4 -.->|direkter Push| X4["abgewiesen (T-02)"]
+    S4 --> S5["5 Review durch mich"]
     S5 -->|nicht ok| X5["zurück oder geschlossen"]
+    S5 -->|ok| M["Merge und automatisches Deployment"]
 ```
 
 *Abbildung 15: Fünf Schleusen zwischen einem Issue und einer Änderung auf main*
