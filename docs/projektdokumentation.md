@@ -378,7 +378,7 @@ Die wichtigste Erkenntnis aus der Retrospektive: Die Experten habe ich zu Beginn
 | Sprint | Geplante SP | Erledigte SP | Geschätzte Stunden (ohne KI) | Tatsächliche Stunden |
 | --- | --- | --- | --- | --- |
 | 1 | 25 | 25 | 27 | 16 |
-| 2 | 57 (52 im Planning, 5 für DOC-6 am 14.12. dazugenommen) | 48 (Stand 14.12.2026) | folgt | folgt |
+| 2 | 57 (52 nach dem Auslagern von DEP-7, plus 5 für DOC-6 am 14.12.) | 48 (Stand 14.12.2026) | folgt | folgt |
 | 3 | folgt | | | |
 
 *Tabelle 9: Velocity pro Sprint*

@@ -17,6 +17,18 @@ Ab Score 4 wird das Risiko aktiv beobachtet, ab Score 6 hat es hohe Priorität.
 
 ## Risiko-Matrix
 
+Alle Risiken nach Wahrscheinlichkeit und Auswirkung. Rot heisst hohe Priorität (Score ab 6), gelb aktiv beobachten (Score 3 und 4), grün gering. Die Liste darunter nennt Kategorie, Score und Status.
+
+<div class="rg-matrix" markdown>
+
+| Auswirkung | Wahrscheinlichkeit niedrig | Wahrscheinlichkeit mittel | Wahrscheinlichkeit hoch |
+| --- | --- | --- | --- |
+| hoch | R-E01 Testumgebung nicht verfügbar | R-T02 Prompt Injection, R-K01 KI-Teil schwieriger als gedacht, R-S02 Zeit für die Doku | R-S01 Zu wenig Zeit (eingetreten) |
+| mittel | R-E02 Kosten der KI, R-E03 Geschäftstenant | R-T03 Pipelines (eingetreten, bewältigt), R-P01 Belastung | R-T01 KI macht falsche Änderungen |
+| niedrig | | | |
+
+</div>
+
 | ID | Risiko | Kat. | Wahrsch. | Auswirkung | Score | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | R-T01 | Die KI macht falsche Änderungen | T | Hoch | Mittel | 6 | aktiv |

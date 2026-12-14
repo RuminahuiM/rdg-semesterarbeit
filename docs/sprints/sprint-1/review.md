@@ -5,6 +5,12 @@
 **Release:** MVP  
 **Board:** [Milestone Sprint 1](https://github.com/RuminahuiM/rdg-semesterarbeit/milestone/1)
 
+<div class="rg-glance" data-done="25" data-total="25" markdown>
+
+**Auf einen Blick:** Sprint-Ziel vollständig erreicht, 25 von 25 Story Points erledigt, Release MVP. Nachweis für Z1: ein fehlerhafter Pull Request wird blockiert (T-01).
+
+</div>
+
 !!! note "Vorzeitiger Abschluss"
     Am 12.11. waren alle Stories von Sprint 1 erledigt. Ich habe den Sprint darum vier Tage früher abgeschlossen und Sprint 2 am gleichen Tag gestartet. Die geplanten Arbeitstage 14. und 15.11. gehören damit zu Sprint 2. Besprechung 1 bleibt am 16.11.2026.
 

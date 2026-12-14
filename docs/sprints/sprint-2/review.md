@@ -5,6 +5,12 @@
 **Release:** MLP  
 **Board:** [Milestone Sprint 2](https://github.com/RuminahuiM/rdg-semesterarbeit/milestone/2)
 
+<div class="rg-glance" data-done="48" data-total="57" markdown>
+
+**Auf einen Blick:** Sprint-Ziel erreicht, 48 von 57 Story Points erledigt (Stand 14.12.2026), Release MLP. Jeder Merge landet automatisch in der Testumgebung, `v0.1.0` gab es nur nach Freigabe, der KI-Agent hat ein erstes Issue gelöst.
+
+</div>
+
 !!! warning "Entwurf"
     Stand 14.12.2026. Offen sind die Zeiten, das Feedback aus Besprechung 2 und die Retro.
 
@@ -86,7 +92,7 @@ Screenshots zur Demo:
 
 | Geplante SP | Erledigte SP | Geschätzte Stunden | Tatsächliche Stunden |
 | --- | --- | --- | --- |
-| 52 (54, davon 2 SP als DEP-7 nach Sprint 3) | 48 (Stand 14.12.) | folgt | folgt (aus dem Daily Journal) |
+| 57 (im Planning 54, davon 2 SP als DEP-7 nach Sprint 3; am 14.12. plus 5 für DOC-6) | 48 (Stand 14.12.) | folgt | folgt (aus dem Daily Journal) |
 
 ## 7. Erkenntnisse für den Backlog
 

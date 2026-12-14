@@ -9,6 +9,8 @@ Probleme und Verbesserungen, die beim Arbeiten auffallen, aber nicht sofort gel�
 
 ## Offene Findings
 
+<div class="rg-chips" markdown>
+
 | ID | Titel | Schweregrad | Auslöser | Status |
 | --- | --- | --- | --- | --- |
 | F-001 | CI auf GitHub rot: 4 von 6 Jobs schlagen fehl (`infra`, `powershell lint`, `engine` mit 8 fehlschlagenden Sync-Tests, `web` mit 1 fehlschlagendem E2E-Test); `contracts` und `security` sind grün | Must | Sprint 1 (CI-4) | gelöst (11.11.2026, CI-4: RDG-PRs #8 bis #11 und #15) |
@@ -20,6 +22,8 @@ Probleme und Verbesserungen, die beim Arbeiten auffallen, aber nicht sofort gel�
 | F-007 | Die API nennt bei Fehlern in verschachtelten Objekten (z.B. `target.mode`) kein Feld, sondern `(body)`: `Test-Json` in PowerShell 7.6 liefert dafür keine Meldung. Felder auf oberster Ebene werden seit RDG-PR #9 wieder genannt | May | zusammen mit F-006 | als Issue erfasst ([RDG #14](https://github.com/RuminahuiM/rdg/issues/14)) |
 | F-008 | Neue Advisory für react-router 6 (GHSA-337j-9hxr-rhxg) ohne Fix in 6.x: Security-Job auf jedem Pull Request rot | Must | sofort (blockiert alle Merges) | gelöst (12.12.2026, react-router 7, [RDG-PR #28](https://github.com/RuminahuiM/rdg/pull/28)) |
 | F-009 | `renovate.json` liegt im RDG-Repository, die Renovate-App ist aber nicht installiert; seit dem Import hat niemand die Abhängigkeiten aktualisiert. Erster Dependabot-Scan (CI-6): 44 offene Alerts, davon 4 im Laufzeitcode (alle react-router, mit F-008 gelöst) und 40 in Dev-Werkzeugen. `npm audit fix` hat die Updates innerhalb der erlaubten Versionen gemacht; der Rest braucht neue Versionen ausserhalb der Bereiche (vite, vitest, typescript-eslint, @redocly/cli) | Should | Renovate-App am 13.12. installiert; erste Security-Updates (RDG-PRs #37 und #38) gemergt, weitere Updates kommen nach Zeitplan | gelöst |
+
+</div>
 
 ## Historie
 

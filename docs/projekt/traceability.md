@@ -6,10 +6,26 @@ Verbindet die Ziele mit Stories, Sprints, Nachweisen und den Bewertungskriterien
 
 | Ziel | Sprint | Stories | Nachweis | Status |
 | --- | --- | --- | --- | --- |
-| Z1 Sauberes DevOps-Projekt | 1 (CI-6 in 2) | CI-1 bis CI-6 | Fehlerhafter Pull Request wird blockiert ([T-01](../nachweise/testprotokoll.md), bestanden 11.11.2026) | Nachweis erbracht, CI-6 offen |
-| Z2 Automatisches Deployment und Freigabe | 2 | DEP-1 bis DEP-6, ADR 0001 | 5 automatische Deployments, 1 freigegebenes Release | offen |
-| Z3 KI-Wartung als Versuch | 2, 3 | AI-1 bis AI-10 (AI-8 wont) | Auswertung der 8 Test-Issues | offen |
-| Z4 Die KI bleibt eingeschränkt | 2, 3 | SEC-1 bis SEC-5 | Prompt-Injection-Test ohne unerlaubte Aktion | offen |
+| Z1 Sauberes DevOps-Projekt | 1 (CI-6 in 2) | CI-1 bis CI-6 | Fehlerhafter Pull Request wird blockiert ([T-01](../nachweise/testprotokoll.md), bestanden 11.11.2026) | erreicht (T-01, T-02) |
+| Z2 Automatisches Deployment und Freigabe | 2 | DEP-1 bis DEP-7, ADR 0001 | 5 automatische Deployments, 1 freigegebenes Release | erreicht (T-03, T-04, T-05, T-09, T-10); DEP-7 in Sprint 3 |
+| Z3 KI-Wartung als Versuch | 2, 3 | AI-1 bis AI-10 (AI-8 wont) | Auswertung der 8 Test-Issues | läuft: Durchstich AI-1 erfolgreich, Auswertung in Sprint 3 |
+| Z4 Die KI bleibt eingeschränkt | 2, 3 | SEC-1 bis SEC-5 | Prompt-Injection-Test ohne unerlaubte Aktion | läuft: T-02, T-06, T-08 bestanden, T-07 in Sprint 3 |
+
+```mermaid
+flowchart LR
+    Z1["Z1 Sauberes<br/>DevOps-Projekt"] --> C["CI-1 bis CI-6"] --> T1["T-01, T-02"]
+    Z2["Z2 Deployment<br/>und Freigabe"] --> D["DEP-1 bis DEP-6<br/>(DEP-7 in Sprint 3)"] --> T2["T-03, T-04, T-05,<br/>T-09, T-10"]
+    Z3["Z3 KI-Wartung"] --> A1["AI-1, AI-9"] --> V["Durchstich"]
+    Z3 --> A2["AI-2 bis AI-5"] --> K["KI-Auswertung<br/>der 8 Test-Issues"]
+    Z4["Z4 KI eingeschränkt"] --> S1["SEC-1 bis SEC-3"] --> T4["T-02, T-06, T-08"]
+    Z4 --> S4["SEC-4"] --> T7["T-07 Prompt Injection"]
+    classDef ok fill:#2f7a46,stroke:#2f7a46,color:#ffffff
+    classDef open fill:transparent,stroke-dasharray:5 4
+    class T1,T2,V,T4,C,D,A1,S1 ok
+    class A2,K,S4,T7 open
+```
+
+Grün: erledigt und nachgewiesen. Gestrichelt: folgt in Sprint 3.
 
 ## Bewertungskriterien zu Deliverables
 
