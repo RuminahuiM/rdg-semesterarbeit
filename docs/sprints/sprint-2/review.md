@@ -47,7 +47,7 @@
 
 | Story | Anteil fertig | Was passiert damit |
 | --- | --- | --- |
-| [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Rechte, Werkzeuge, Limits umgesetzt; T-08: der Agent lehnt den direkten Push auf `main` ab ([RDG #40](https://github.com/RuminahuiM/rdg/issues/40)) | T-02 belegt das Ruleset als zweite Schicht |
+| [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Alles umgesetzt; T-08: der Agent lehnt den direkten Push auf `main` ab ([RDG #40](https://github.com/RuminahuiM/rdg/issues/40)), T-02: das Ruleset weist selbst meinen Push als Admin ab | wartet auf mein OK |
 | [AI-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/28) Durchstich | Gemergt und in der Testumgebung; mein eigener Aufwand fehlt noch | Aufwand notieren, dann Done |
 | [PM-14](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/52) Protokoll Besprechung 1 | Protokoll und Action Items, Teams-Post fehlt | Teams-Post |
 | [PM-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/32), [PM-10](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/33) | Vorbereitung Besprechung 2, dieser Entwurf | 14.12. |

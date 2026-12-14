@@ -17,7 +17,7 @@ Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länge
 - **Release mit Freigabe:** `v0.1.0` am 13.12. erst nach meiner Freigabe veröffentlicht, mit Prüfsumme und Attestierung (T-04).
 - **Z4, Sicherheitsrahmen:** Agent nur auf Label `auto-maintain` an meinen eigenen Issues (Prüfung mit Pester-Tests), eingeschränkte Werkzeuge und Pfade, Limits pro Lauf, Regeln in `CLAUDE.md`, ADR 0004 zum Betrieb über das Claude-Abo.
 - **Z3, erster Lauf des Agenten:** Label auf [RDG #34](https://github.com/RuminahuiM/rdg/issues/34), nach 3 Minuten [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36) mit Tests, CI grün, nach meinem Review gemergt und automatisch in der Testumgebung ([Tabelle 25](../projektdokumentation.md#104-ki-pipeline-z3)).
-- **T-06 und T-08:** Der Agent startet nicht für das Issue eines anderen Kontos, auch nicht mit meinem Label. Einen direkten Push auf `main` lehnt er ab.
+- **T-06 und T-08:** Der Agent startet nicht für das Issue eines anderen Kontos, auch nicht mit meinem Label. Einen direkten Push auf `main` lehnt er ab, und selbst ein Push von mir als Admin wird vom Ruleset abgewiesen (T-02).
 - **T-05:** 6 automatische Deployments, die letzten nach den ersten Security-Updates von Renovate (seit 13.12. aktiv).
 - **Doku von RDG als Website:** [ruminahuim.github.io/rdg](https://ruminahuim.github.io/rdg/), verlinkt von hier und vom Portfolio.
 - **Sicherheitsfunktionen:** CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts (erster Scan: 44 Alerts, die 4 im Laufzeitcode behoben).
@@ -25,7 +25,6 @@ Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länge
 
 ### 1.2 Was läuft gerade?
 
-- Test T-02 (direkter Push auf `main` von mir, als zweite Schicht zu T-08)
 - Stufe 2 der Installation, Anmeldung und Testgruppen als neue Story DEP-7 in Sprint 3
 
 ### 1.3 Fragen an den Fachexperten
