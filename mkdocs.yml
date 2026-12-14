@@ -19,6 +19,7 @@ theme:
     - search.highlight
     - content.code.copy
     - toc.follow
+    - content.tooltips
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -38,9 +39,14 @@ theme:
 # Farben zentral von der Portfolio-Hauptseite (siehe README von RuminahuiM.github.io)
 extra_css:
   - https://ruminahuim.github.io/assets/brand/palette.css
+  - stylesheets/visual.css
+
+extra_javascript:
+  - javascripts/visual.js
 
 markdown_extensions:
   - tables
+  - abbr
   - admonition
   - attr_list
   - md_in_html
@@ -67,6 +73,7 @@ validation:
 # Gesamtdokument (alle Seiten in einer Datei, als Markdown und PDF), siehe README
 hooks:
   - hooks/gesamtdokument.py
+  - hooks/glossar.py
 
 not_in_nav: |
   /gesamtdokument.md

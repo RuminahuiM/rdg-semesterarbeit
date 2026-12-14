@@ -10,6 +10,7 @@ Alphabetisch sortiert, wird laufend ergänzt.
 | Attestierung | Signierter Nachweis, wo und wie ein Paket gebaut wurde (Build Provenance). Lässt sich mit `gh attestation verify` prüfen |
 | auto-maintain | Label, mit dem ich ein Issue an den KI-Agenten übergebe |
 | Branch-Schutz | Regel auf GitHub, die direkte Pushes auf `main` verhindert und für einen Merge eine grüne CI verlangt |
+| Burn-up-Chart | Diagramm, das über die Zeit zeigt, wie viele Story Points erledigt sind und wie gross der Umfang ist |
 | CI/CD | Continuous Integration und Continuous Delivery: Änderungen werden automatisch getestet, gebaut und ausgeliefert |
 | CodeQL | Werkzeug von GitHub, das den Code auf Sicherheitslücken untersucht (Code Scanning) |
 | Conventional Commits | Feste Form für Commit-Nachrichten, z.B. `feat: ...` oder `fix: ...` |
@@ -21,6 +22,7 @@ Alphabetisch sortiert, wird laufend ergänzt.
 | Excessive Agency | Risiko, dass ein KI-System mehr Rechte hat als nötig und dadurch Schaden anrichten kann (OWASP LLM06) |
 | Feature-Freeze | Zeitpunkt, ab dem keine neuen Funktionen mehr umgesetzt werden |
 | Federated Credential | Vertrauensregel in Microsoft Entra ID, die ein OIDC-Token von GitHub nur für ein bestimmtes Repository und eine bestimmte Umgebung annimmt |
+| Gantt-Chart | Zeitplan, in dem Aufgaben und Termine als Balken über einem Kalender stehen |
 | GitHub Actions | Automatisierung von GitHub, mit der Workflows bei Ereignissen wie Push, Pull Request oder Issue laufen |
 | GitHub Flow | Branching-Strategie: kurzer Branch pro Änderung, Pull Request, Merge auf `main` |
 | GitHub-Umgebung (Environment) | Ziel für Deployments in GitHub Actions mit eigenen Variablen und Schutzregeln, z.B. erlaubte Branches oder eine Freigabe von Hand |
@@ -39,6 +41,7 @@ Alphabetisch sortiert, wird laufend ergänzt.
 | RDG | Real Dynamic Groups: das Tool, um das es in dieser Arbeit geht |
 | Renovate | Bot, der Abhängigkeiten aktuell hält und dafür Pull Requests eröffnet |
 | Repository-Secret | Verschlüsselt gespeicherter Wert in GitHub, z.B. ein Token. Workflows können ihn lesen, im Code steht er nie |
+| Risiko-Matrix | Raster aus Wahrscheinlichkeit und Auswirkung, in das jedes Risiko eingeordnet wird; je höher beides, desto dringender |
 | Ruleset | Regelsatz von GitHub für Branches oder Tags, z.B. Merge auf `main` nur per Pull Request mit grüner CI. Die neuere Form des Branch-Schutzes |
 | Runbook | Skript in Azure Automation, das RDG nach Zeitplan ausführt |
 | SemVer | Semantic Versioning: Versionsnummern der Form MAJOR.MINOR.PATCH |

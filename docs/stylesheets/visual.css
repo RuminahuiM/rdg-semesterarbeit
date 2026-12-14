@@ -1,0 +1,101 @@
+/*
+ * Visuelle Elemente der Doku (Story DOC-6).
+ * Regel: Die Quelle bleibt Markdown (Liste oder Tabelle). Dieses Stylesheet und
+ * javascripts/visual.js machen daraus auf der Website eine Grafik oder einen Klick-Ablauf.
+ * Im PDF wird alles vollständig gedruckt, im Markdown-Export bleibt die Liste oder Tabelle.
+ */
+
+:root {
+  --rg-low: #e3f0e6;
+  --rg-mid: #fbeec4;
+  --rg-high: #f6d3cd;
+  --rg-ok: #2f7a46;
+  --rg-open: #6b6b72;
+  --rg-wip: #8a5f00;
+  --rg-line: var(--md-default-fg-color--lightest);
+}
+[data-md-color-scheme="slate"] {
+  --rg-low: #1f3326;
+  --rg-mid: #3d3315;
+  --rg-high: #4a2421;
+  --rg-ok: #7cc893;
+  --rg-open: #a8a8b0;
+  --rg-wip: #f2b630;
+}
+
+/* Klick-Ablauf (Startseite) */
+.rg-steps .rg-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 .8rem; }
+.rg-steps .rg-nav button {
+  min-height: 2.6rem; padding: .3rem .8rem; border-radius: .4rem; cursor: pointer;
+  border: 1px solid var(--rg-line); background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color); font: inherit; font-size: .7rem; font-weight: 600;
+}
+.rg-steps .rg-nav button[aria-current="step"] { background: var(--brand-yellow, #e3a400); border-color: var(--brand-yellow, #e3a400); color: #1a1a1a; }
+.rg-steps .rg-nav button:focus-visible { outline: 3px solid var(--md-accent-fg-color); outline-offset: 2px; }
+.rg-steps .rg-ctl { display: flex; gap: .5rem; align-items: center; margin-top: .6rem; font-size: .7rem; }
+.rg-steps .rg-ctl button {
+  min-height: 2.6rem; padding: 0 .9rem; border-radius: .4rem; cursor: pointer; font: inherit; font-weight: 600;
+  border: 1px solid var(--rg-line); background: transparent; color: var(--md-default-fg-color);
+}
+.rg-steps .rg-ctl span { margin-left: auto; color: var(--md-default-fg-color--light); }
+@media screen {
+  .rg-steps.rg-js ol > li { display: none; }
+  .rg-steps.rg-js ol > li.rg-on {
+    display: block; background: var(--md-code-bg-color); border-radius: .5rem; padding: .8rem 1rem;
+    border-left: .25rem solid var(--brand-yellow, #e3a400);
+  }
+  .rg-steps.rg-js ol { list-style: none; margin-left: 0; padding-left: 0; }
+}
+@media print { .rg-steps .rg-nav, .rg-steps .rg-ctl { display: none; } }
+
+/* Kacheln (Testprotokoll) */
+.rg-tilebox { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .8rem; margin: .8rem 0 1.2rem; }
+.rg-tilebox h4 { margin: 0 0 .3rem; font-size: .7rem; }
+.rg-tilebox .rg-row { display: flex; flex-wrap: wrap; gap: .3rem; }
+.rg-tilebox a {
+  display: inline-block; min-width: 3.4rem; padding: .35rem .5rem; border-radius: .35rem; text-align: center;
+  font-size: .68rem; font-weight: 700; text-decoration: none; color: #fff; background: var(--rg-ok);
+}
+.rg-tilebox a.rg-open { background: transparent; color: var(--rg-open); border: 1px dashed var(--rg-open); }
+.rg-tilebox .rg-legend { grid-column: 1 / -1; font-size: .65rem; color: var(--md-default-fg-color--light); }
+tr.rg-flash td { background: var(--rg-mid); }
+
+/* Fortschrittsbalken (Sprint-Seiten) */
+.rg-glance { border-left: .25rem solid var(--brand-yellow, #e3a400); background: var(--md-code-bg-color); padding: .6rem 1rem; border-radius: .4rem; margin: 1rem 0; }
+.rg-glance p { margin: .3rem 0; }
+.rg-bar { height: .9rem; border-radius: .45rem; background: var(--rg-line); overflow: hidden; margin: .4rem 0 .2rem; }
+.rg-bar span { display: block; height: 100%; background: var(--brand-yellow, #e3a400); }
+
+/* Risiko-Matrix: 3 x 3, Zeilen Auswirkung hoch/mittel/niedrig, Spalten Wahrscheinlichkeit niedrig/mittel/hoch */
+.rg-matrix table { table-layout: fixed; }
+.rg-matrix td:first-child, .rg-matrix th:first-child { font-weight: 700; width: 18%; }
+.rg-matrix tbody tr:nth-child(1) td:nth-child(2) { background: var(--rg-mid); }
+.rg-matrix tbody tr:nth-child(1) td:nth-child(3),
+.rg-matrix tbody tr:nth-child(1) td:nth-child(4),
+.rg-matrix tbody tr:nth-child(2) td:nth-child(4) { background: var(--rg-high); }
+.rg-matrix tbody tr:nth-child(2) td:nth-child(2),
+.rg-matrix tbody tr:nth-child(3) td:nth-child(2),
+.rg-matrix tbody tr:nth-child(3) td:nth-child(3) { background: var(--rg-low); }
+.rg-matrix tbody tr:nth-child(2) td:nth-child(3),
+.rg-matrix tbody tr:nth-child(3) td:nth-child(4) { background: var(--rg-mid); }
+
+/* SWOT als vier Felder */
+.rg-swot td:first-child { font-weight: 700; }
+.rg-swot tbody tr:nth-child(1) td:nth-child(2) { background: var(--rg-low); }
+.rg-swot tbody tr:nth-child(1) td:nth-child(3) { background: var(--rg-mid); }
+.rg-swot tbody tr:nth-child(2) td:nth-child(2) { background: var(--rg-low); }
+.rg-swot tbody tr:nth-child(2) td:nth-child(3) { background: var(--rg-high); }
+
+/* Entscheid hervorheben (Evaluation) */
+.rg-decide td:nth-child(3) { font-weight: 700; background: var(--rg-mid); }
+
+/* Status-Chips (Findings) */
+.rg-chip { display: inline-block; padding: .05rem .5rem; border-radius: 1rem; font-size: .66rem; font-weight: 700; white-space: nowrap; border: 1px solid currentColor; }
+.rg-chip.rg-ok { color: var(--rg-ok); }
+.rg-chip.rg-open { color: var(--rg-open); }
+.rg-chip.rg-wip { color: var(--rg-wip); }
+
+/* Karten ohne Icons: Status-Zeile in der Akzentfarbe */
+.grid.cards strong.rg-status, .grid.cards em { font-style: normal; }
+
+/* Mermaid-Diagramme werden von Material in einem Shadow DOM gezeichnet: ihre Farben stehen im Kopf des Diagramms (themeCSS), nicht hier. */
