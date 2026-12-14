@@ -44,7 +44,7 @@ Zentrale Stammdaten der Semesterarbeit.
 | 24.12. bis 26.12.2026 | Weihnachten |
 | 31.12.2026 bis 02.01.2027 | Silvester und Neujahr |
 
-Der Sprint-Kalender mit den echten Arbeitstagen und der Kapazität pro Sprint steht in der [Projektdokumentation, Kapitel 3.4](../projektdokumentation.md#34-kapazitat-und-sprint-kalender).
+Der Sprint-Kalender mit den echten Arbeitstagen und der Kapazität pro Sprint steht in der [Projektdokumentation, Kapitel 3.3](../projektdokumentation.md#33-kapazitat-und-sprint-kalender).
 
 ## Sprints
 

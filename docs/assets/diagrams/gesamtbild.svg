@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 430" width="760" height="430" role="img" aria-labelledby="gesamtbild__t gesamtbild__d">
+<title id="gesamtbild__t">Gesamtbild: GitHub, Azure und der KI-Agent</title>
+<desc id="gesamtbild__d">Ich arbeite in GitHub. GitHub Actions prüft jede Änderung, startet den KI-Agenten und deployt per OIDC ohne Secret in die Testumgebung in Azure. Claude läuft über mein Abo.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="gesamtbild__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="gesamtbild__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="gesamtbild__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="gesamtbild__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="gesamtbild__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g data-k="1" tabindex="0" role="button" aria-label="Ich">
+<rect x="20.0" y="52.0" width="95.0" height="96.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>Ich</title>
+<svg x="52.5" y="64.0" width="30" height="30" viewBox="0 0 24 24" fill="var(--d-ink,#1f2328)" aria-hidden="true"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4"/></svg>
+<text x="67.5" y="115.2" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Ich</text>
+<text x="67.5" y="134.2" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Maintainer</text>
+</g>
+<rect x="135.0" y="20.0" width="350.0" height="390.0" rx="16" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<svg x="149.0" y="30.0" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+<text x="179.0" y="41.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">GitHub</text>
+<g data-k="2" tabindex="0" role="button" aria-label="Repository rdg">
+<rect x="150.0" y="60.0" width="150.0" height="72.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>Repository rdg</title>
+<text x="164.0" y="86.8" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Repository rdg</text>
+<text x="164.0" y="105.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">main geschützt</text>
+</g>
+<g data-k="3" tabindex="0" role="button" aria-label="Renovate">
+<rect x="320.0" y="60.0" width="150.0" height="72.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>Renovate</title>
+<svg x="334.0" y="81.0" width="30" height="30" viewBox="0 0 24 24" fill="var(--d-ink,#1f2328)" aria-hidden="true"><path d="M7.598 0A1.7 1.7 0 0 0 6.37.465a1.71 1.71 0 0 0-.072 2.421l.002.002L8.91 5.65a.623.623 0 0 1-.025.891.625.625 0 0 1-.89-.027l-1.26-1.332a1.727 1.727 0 0 0-2.428-.073 1.71 1.71 0 0 0-.075 2.422v.002l1.88 1.988a.626.626 0 0 1-.026.891.623.623 0 0 1-.89-.027h-.003l-.685-.729-.014-.02a1.73 1.73 0 0 0-2.427-.073 1.71 1.71 0 0 0-.074 2.423l2.253 2.444.006.008.352.363q.004-.06.013-.117a1.75 1.75 0 0 0 .488 1.47l.141.143 1.29 1.28c.68.68 1.795.68 2.474 0l.523-.522 1.588-1.582 1.102-1.09 1.77-1.766 2.532-2.52v-.003a1.745 1.745 0 0 0 0-2.463l-.443-.442a1.295 1.295 0 0 1 1.576.202l1.057 1.054c.904.905.905 2.353.002 3.248v.002l-3.496 3.48h-.002c-.56.56-.56 1.477.004 2.03l.504.498-.676.674a.51.51 0 0 0-.031.69l.15.185h.008l2.488-2.49-.184-.15a.52.52 0 0 0-.357-.116.53.53 0 0 0-.334.15l-.648.647-.51-.504h-.002a.84.84 0 0 1 .004-1.201l3.494-3.48a2.88 2.88 0 0 0 .002-4.075l-1.06-1.056a1.88 1.88 0 0 0-1.33-.55c-.38 0-.76.116-1.083.343l-.564-.563a1.74 1.74 0 0 0-1.237-.508v-.002a2 2 0 0 0-.205.014l-.937-1.03-.008-.005-1.28-1.358L8.8.538A1.73 1.73 0 0 0 7.6.002ZM7.58.635a1.08 1.08 0 0 1 .756.344l2.63 2.778 1.278 1.353.744.82a1.7 1.7 0 0 0-.367.278l-3.91 3.895-3.606 3.587a1.8 1.8 0 0 0-.308.426l.01-.021-.094-.098-2.253-2.443-.004-.002a1.063 1.063 0 0 1 .042-1.522l.004-.002a1.08 1.08 0 0 1 1.527.041l.002.012.701.74a1.27 1.27 0 0 0 1.79.057 1.27 1.27 0 0 0 .056-1.79h-.002l-1.88-1.989v-.002a1.06 1.06 0 0 1 .042-1.522 1.08 1.08 0 0 1 1.533.045l1.256 1.33a1.27 1.27 0 0 0 1.791.057 1.27 1.27 0 0 0 .055-1.79h-.002l-2.61-2.763a1.06 1.06 0 0 1 .042-1.52A1.08 1.08 0 0 1 7.58.635m6.277 5.696c.143 0 .285.03.418.084a1.1 1.1 0 0 0-.418-.084m.44.096q.19.08.346.232a1.1 1.1 0 0 0-.346-.232m-9.52 7.732a1.8 1.8 0 0 0-.154.473 1.7 1.7 0 0 1 .154-.473m13.397 3.037-2.557 2.557 2.848 3.435q.065.075.14.15c.875.873 2.317.89 3.206 0a2.25 2.25 0 0 0-.152-3.33z"/></svg>
+<text x="374.0" y="79.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Renovate</text>
+<text x="374.0" y="98.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Updates als</text>
+<text x="374.0" y="113.5" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">PR</text>
+</g>
+<svg x="150.0" y="151.0" width="18" height="18" viewBox="0 0 24 24" fill="var(--d-sub,#5b616b)" aria-hidden="true"><path d="M10.984 13.836a.5.5 0 0 1-.353-.146l-.745-.743a.5.5 0 1 1 .706-.708l.392.391 1.181-1.18a.5.5 0 0 1 .708.707l-1.535 1.533a.5.5 0 0 1-.354.146m9.353-.147 1.534-1.532a.5.5 0 0 0-.707-.707l-1.181 1.18-.392-.391a.5.5 0 1 0-.706.708l.746.743a.497.497 0 0 0 .706-.001M4.527 7.452l2.557-1.585A1 1 0 0 0 7.09 4.17L4.533 2.56A1 1 0 0 0 3 3.406v3.196a1.001 1.001 0 0 0 1.527.85m2.03-2.436L4 6.602V3.406zM24 12.5c0 1.93-1.57 3.5-3.5 3.5a3.5 3.5 0 0 1-3.46-3h-2.08a3.5 3.5 0 0 1-3.46 3 3.5 3.5 0 0 1-3.46-3h-.558c-.972 0-1.85-.399-2.482-1.042V17c0 1.654 1.346 3 3 3h.04c.244-1.693 1.7-3 3.46-3 1.93 0 3.5 1.57 3.5 3.5S13.43 24 11.5 24a3.5 3.5 0 0 1-3.46-3H8c-2.206 0-4-1.794-4-4V9.899A5.01 5.01 0 0 1 0 5c0-2.757 2.243-5 5-5s5 2.243 5 5a5.005 5.005 0 0 1-4.952 4.998A2.48 2.48 0 0 0 7.482 12h.558c.244-1.693 1.7-3 3.46-3a3.5 3.5 0 0 1 3.46 3h2.08a3.5 3.5 0 0 1 3.46-3c1.93 0 3.5 1.57 3.5 3.5m-15 8c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5-1.122-2.5-2.5-2.5S9 19.122 9 20.5M5 9c2.206 0 4-1.794 4-4S7.206 1 5 1 1 2.794 1 5s1.794 4 4 4m9 3.5c0-1.378-1.122-2.5-2.5-2.5S9 11.122 9 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5m9 0c0-1.378-1.122-2.5-2.5-2.5S18 11.122 18 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5m-13 8a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0m2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0m12 0c0 1.93-1.57 3.5-3.5 3.5a3.5 3.5 0 0 1-3.46-3.002q-.01.003-.021.005l-.506.017h-.017a.5.5 0 0 1-.016-.999l.506-.017c.018-.002.035.006.052.007A3.5 3.5 0 0 1 20.5 17c1.93 0 3.5 1.57 3.5 3.5m-1 0c0-1.378-1.122-2.5-2.5-2.5S18 19.122 18 20.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5"/></svg>
+<text x="176.0" y="160.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">ACTIONS</text>
+<g data-k="4" tabindex="0" role="button" aria-label="CI">
+<rect x="150.0" y="178.0" width="150.0" height="72.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>CI</title>
+<text x="164.0" y="204.8" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">CI</text>
+<text x="164.0" y="223.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">6 Prüfungen pro PR</text>
+</g>
+<g data-k="5" tabindex="0" role="button" aria-label="auto-maintain">
+<rect x="320.0" y="178.0" width="150.0" height="72.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.2"/>
+<title>auto-maintain</title>
+<text x="334.0" y="197.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">auto-maintain</text>
+<text x="334.0" y="216.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-sub,#7a5a00)">KI-Agent auf mein</text>
+<text x="334.0" y="231.5" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-sub,#7a5a00)">Issue</text>
+</g>
+<g data-k="6" tabindex="0" role="button" aria-label="deploy-test und release">
+<rect x="150.0" y="264.0" width="320.0" height="62.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>deploy-test und release</title>
+<text x="164.0" y="285.8" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">deploy-test und release</text>
+<text x="164.0" y="304.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">nach jedem Merge und bei jedem Tag</text>
+</g>
+<g data-k="7" tabindex="0" role="button" aria-label="GitHub Pages">
+<rect x="150.0" y="340.0" width="320.0" height="56.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>GitHub Pages</title>
+<svg x="164.0" y="353.0" width="30" height="30" viewBox="0 0 24 24" fill="var(--d-ink,#1f2328)" aria-hidden="true"><path d="m17.029 18.772.777 1.166-5.417 2.709L0 16.451V4.063l5.417-2.709 5.298 7.948 7.867-5.24L24 1.354V16.84l-5.417 2.709zm2.023-13.827v13.253l3.949-1.975V2.97zM5.076 2.642 1.458 4.45 12.73 21.358l3.618-1.809z"/></svg>
+<text x="204.0" y="358.8" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">GitHub Pages</text>
+<text x="204.0" y="377.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Doku von RDG und dieser Arbeit</text>
+</g>
+<rect x="505.0" y="20.0" width="245.0" height="120.0" rx="16" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<svg x="519.0" y="30.0" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="m4.714 15.956 4.718-2.648.079-.23-.08-.128h-.23l-.79-.048-2.695-.073-2.337-.097-2.265-.122-.57-.121-.535-.704.055-.353.48-.321.685.06 1.518.104 2.277.157 1.651.098 2.447.255h.389l.054-.158-.133-.097-.103-.098-2.356-1.596-2.55-1.688-1.336-.972-.722-.491L2 6.223l-.158-1.008.656-.722.88.06.224.061.893.686 1.906 1.476 2.49 1.833.364.304.146-.104.018-.072-.164-.274-1.354-2.446-1.445-2.49-.644-1.032-.17-.619a3 3 0 0 1-.103-.729L6.287.133 6.7 0l.995.134.42.364.619 1.415L9.735 4.14l1.555 3.03.455.898.243.832.09.255h.159V9.01l.127-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.583.28.48.685-.067.444-.286 1.851-.558 2.903-.365 1.942h.213l.243-.242.983-1.306 1.652-2.064.728-.82.85-.904.547-.431h1.032l.759 1.129-.34 1.166-1.063 1.347-.88 1.142-1.263 1.7-.79 1.36.074.11.188-.02 2.853-.606 1.542-.28 1.84-.315.832.388.09.395-.327.807-1.967.486-2.307.462-3.436.813-.043.03.049.061 1.548.146.662.036h1.62l3.018.225.79.522.473.638-.08.485-1.213.62-1.64-.389-3.825-.91-1.31-.329h-.183v.11l1.093 1.068 2.003 1.81 2.508 2.33.127.578-.321.455-.34-.049-2.204-1.657-.85-.747-1.925-1.62h-.127v.17l.443.649 2.343 3.521.122 1.08-.17.353-.607.213-.668-.122-1.372-1.924-1.415-2.168-1.141-1.943-.14.08-.674 7.254-.316.37-.728.28-.607-.461-.322-.747.322-1.476.388-1.924.316-1.53.285-1.9.17-.632-.012-.042-.14.018-1.432 1.967-2.18 2.945-1.724 1.845-.413.164-.716-.37.066-.662.401-.589 2.386-3.036 1.439-1.882.929-1.086-.006-.158h-.055L4.138 18.56l-1.13.146-.485-.456.06-.746.231-.243 1.907-1.312Z"/></svg>
+<text x="549.0" y="41.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Anthropic</text>
+<g data-k="8" tabindex="0" role="button" aria-label="Claude">
+<rect x="520.0" y="56.0" width="215.0" height="68.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>Claude</title>
+<svg x="534.0" y="75.0" width="30" height="30" viewBox="0 0 24 24" fill="#d97757" aria-hidden="true"><path d="m4.714 15.956 4.718-2.648.079-.23-.08-.128h-.23l-.79-.048-2.695-.073-2.337-.097-2.265-.122-.57-.121-.535-.704.055-.353.48-.321.685.06 1.518.104 2.277.157 1.651.098 2.447.255h.389l.054-.158-.133-.097-.103-.098-2.356-1.596-2.55-1.688-1.336-.972-.722-.491L2 6.223l-.158-1.008.656-.722.88.06.224.061.893.686 1.906 1.476 2.49 1.833.364.304.146-.104.018-.072-.164-.274-1.354-2.446-1.445-2.49-.644-1.032-.17-.619a3 3 0 0 1-.103-.729L6.287.133 6.7 0l.995.134.42.364.619 1.415L9.735 4.14l1.555 3.03.455.898.243.832.09.255h.159V9.01l.127-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.583.28.48.685-.067.444-.286 1.851-.558 2.903-.365 1.942h.213l.243-.242.983-1.306 1.652-2.064.728-.82.85-.904.547-.431h1.032l.759 1.129-.34 1.166-1.063 1.347-.88 1.142-1.263 1.7-.79 1.36.074.11.188-.02 2.853-.606 1.542-.28 1.84-.315.832.388.09.395-.327.807-1.967.486-2.307.462-3.436.813-.043.03.049.061 1.548.146.662.036h1.62l3.018.225.79.522.473.638-.08.485-1.213.62-1.64-.389-3.825-.91-1.31-.329h-.183v.11l1.093 1.068 2.003 1.81 2.508 2.33.127.578-.321.455-.34-.049-2.204-1.657-.85-.747-1.925-1.62h-.127v.17l.443.649 2.343 3.521.122 1.08-.17.353-.607.213-.668-.122-1.372-1.924-1.415-2.168-1.141-1.943-.14.08-.674 7.254-.316.37-.728.28-.607-.461-.322-.747.322-1.476.388-1.924.316-1.53.285-1.9.17-.632-.012-.042-.14.018-1.432 1.967-2.18 2.945-1.724 1.845-.413.164-.716-.37.066-.662.401-.589 2.386-3.036 1.439-1.882.929-1.086-.006-.158h-.055L4.138 18.56l-1.13.146-.485-.456.06-.746.231-.243 1.907-1.312Z"/></svg>
+<text x="574.0" y="80.8" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Claude</text>
+<text x="574.0" y="99.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Modell, über mein Abo</text>
+</g>
+<rect x="505.0" y="160.0" width="245.0" height="250.0" rx="16" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<svg x="519.0" y="170.0" width="22" height="22" viewBox="0 0 18 18" aria-hidden="true"><path d="M.5 15.08a.16.16 0 00.08.14l1.16.65L3.7 17a.17.17 0 00.23-.06l.66-1.12a.16.16 0 00-.06-.21l-2.3-1.3a.17.17 0 01-.08-.14V3.85a.16.16 0 01.08-.14l2.3-1.3a.16.16 0 00.06-.21l-.66-1.12A.17.17 0 003.7 1L1.78 2.11l-1.2.67a.16.16 0 00-.08.14v12.16z" fill="#949494"/><path d="M2.14 3.77l.06-.06 2.3-1.3a.14.14 0 00.06-.21L3.9 1.08A.15.15 0 003.68 1L1.75 2.11l-1.19.67s-.05 0-.06.06l.9.51zM4.5 15.59l-2.3-1.3a.22.22 0 01-.07-.09l-1.62 1h.05l1.15.65 2 1.11a.15.15 0 00.22-.06l.66-1.12a.14.14 0 00-.09-.19z" fill="#a3a3a3"/><path d="M17.5 15.08a.16.16 0 01-.08.14l-1.16.65L14.3 17a.17.17 0 01-.23-.06l-.66-1.12a.16.16 0 01.06-.21l2.3-1.3a.17.17 0 00.08-.14V3.85a.16.16 0 00-.08-.14l-2.3-1.3a.16.16 0 01-.06-.21l.66-1.12A.17.17 0 0114.3 1l1.92 1.09 1.2.67a.16.16 0 01.08.14v12.18z" fill="#949494"/><path d="M15.86 3.77l-.06-.06-2.3-1.3a.14.14 0 01-.06-.21l.66-1.12a.15.15 0 01.22-.08l1.93 1.09 1.19.67.06.06-.9.51zM13.5 15.59l2.3-1.3a.22.22 0 00.07-.09l1.62 1-1.15.65-2 1.11a.15.15 0 01-.22-.06l-.66-1.12a.14.14 0 01.04-.19z" fill="#a3a3a3"/><path fill="#32bedd" d="M14.31 5.93v6.14l-5.32 3.09V9.01l5.32-3.08z"/><path fill="#9cebff" d="M14.31 5.93L9 9.02 3.68 5.93 9 2.84l5.31 3.09z"/><path fill="#50e6ff" d="M8.99 9.02v6.14l-5.31-3.09V5.93l5.31 3.09z"/><path fill="#9cebff" d="M3.68 12.07l5.31-3.06v6.15l-5.31-3.09z"/><path fill="#50e6ff" d="M14.31 12.07L8.99 9.01v6.15l5.32-3.09z"/></svg>
+<text x="549.0" y="181.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Azure, Tenant Rumi Designs</text>
+<g data-k="9" tabindex="0" role="button" aria-label="Entra ID">
+<rect x="520.0" y="196.0" width="215.0" height="62.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>Entra ID</title>
+<svg x="534.0" y="212.0" width="30" height="30" viewBox="0 0 18 18" aria-hidden="true"><defs><linearGradient id="gesamtbild__i26a" x1="13.25" y1="13.02" x2="8.62" y2="4.25" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1988d9"/><stop offset=".9" stop-color="#54aef0"/></linearGradient><linearGradient id="gesamtbild__i26b" x1="11.26" y1="10.47" x2="14.46" y2="15.99" gradientUnits="userSpaceOnUse"><stop offset=".1" stop-color="#54aef0"/><stop offset=".29" stop-color="#4fabee"/><stop offset=".51" stop-color="#41a2e9"/><stop offset=".74" stop-color="#2a93e0"/><stop offset=".88" stop-color="#1988d9"/></linearGradient></defs><path fill="#50e6ff" d="M1.01 10.19l7.92 5.14 8.06-5.16L18 11.35l-9.07 5.84L0 11.35l1.01-1.16z"/><path fill="#fff" d="M1.61 9.53L8.93.81l7.47 8.73-7.47 4.72-7.32-4.73z"/><path fill="#50e6ff" d="M8.93.81v13.45L1.61 9.53 8.93.81z"/><path fill="url(#gesamtbild__i26a)" d="M8.93.81v13.45l7.47-4.72L8.93.81z"/><path fill="#53b1e0" d="M8.93 7.76l7.47 1.78-7.47 4.72v-6.5z"/><path fill="#9cebff" d="M8.93 14.26L1.61 9.53l7.32-1.77v6.5z"/><path fill="url(#gesamtbild__i26b)" d="M8.93 17.19L18 11.35l-1.01-1.18-8.06 5.16v1.86z"/></svg>
+<text x="574.0" y="217.8" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Entra ID</text>
+<text x="574.0" y="236.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">prüft das OIDC-Token</text>
+</g>
+<g data-k="10" tabindex="0" role="button" aria-label="RDG Testumgebung">
+<rect x="520.0" y="268.0" width="215.0" height="62.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>RDG Testumgebung</title>
+<svg x="534.0" y="284.0" width="30" height="30" viewBox="0 0 18 18" aria-hidden="true"><defs><linearGradient id="gesamtbild__i27a" x1="-175.993" y1="-343.723" x2="-175.993" y2="-359.232" gradientTransform="matrix(1.156 0 0 1.029 212.573 370.548)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fea11b"/><stop offset=".284" stop-color="#fea51a"/><stop offset=".547" stop-color="#feb018"/><stop offset=".8" stop-color="#ffc314"/><stop offset="1" stop-color="#ffd70f"/></linearGradient></defs><path d="M5.54 13.105l-.586.588a.267.267 0 01-.377 0L.223 9.353a.533.533 0 010-.755l.588-.59 4.732 4.718a.267.267 0 010 .378z" fill="#50e6ff"/><path d="M4.863 4.305l.59.588a.267.267 0 010 .378L.806 9.932l-.59-.589a.533.533 0 01-.001-.754l4.273-4.285a.267.267 0 01.376 0z" fill="#1490df"/><path d="M17.19 8.012l.588.59a.533.533 0 01-.001.754l-4.354 4.34a.267.267 0 01-.377 0l-.586-.587a.267.267 0 010-.377l4.732-4.718z" fill="#50e6ff"/><path d="M17.782 9.34l-.59.589-4.648-4.662a.267.267 0 010-.377l.59-.588a.267.267 0 01.378 0l4.273 4.286a.533.533 0 010 .753z" fill="#1490df"/><path d="M8.459 9.9H4.87a.193.193 0 01-.2-.181.166.166 0 01.018-.075L8.991 1.13a.206.206 0 01.186-.106h4.245a.193.193 0 01.2.181.165.165 0 01-.035.1L8.534 7.966h4.928a.193.193 0 01.2.181.176.176 0 01-.052.122l-8.189 8.519c-.077.046-.624.5-.356-.189z" fill="url(#gesamtbild__i27a)"/></svg>
+<text x="574.0" y="289.8" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">RDG Testumgebung</text>
+<text x="574.0" y="308.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Web-App, API, Sync, DB</text>
+</g>
+<g data-k="11" tabindex="0" role="button" aria-label="State">
+<rect x="520.0" y="340.0" width="215.0" height="56.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<title>State</title>
+<svg x="534.0" y="353.0" width="30" height="30" viewBox="0 0 18 18" aria-hidden="true"><defs><linearGradient id="gesamtbild__i28a" x1="9" y1="15.83" x2="9" y2="5.79" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b3b3b3"/><stop offset=".26" stop-color="#c1c1c1"/><stop offset="1" stop-color="#e6e6e6"/></linearGradient></defs><path d="M.5 5.79h17v9.48a.57.57 0 01-.57.57H1.07a.57.57 0 01-.57-.57V5.79z" fill="url(#gesamtbild__i28a)"/><path d="M1.07 2.17h15.86a.57.57 0 01.57.57v3.05H.5V2.73a.57.57 0 01.57-.56z" fill="#37c2b1"/><path d="M2.81 6.89h12.37a.27.27 0 01.26.27v1.4a.27.27 0 01-.26.27H2.81a.27.27 0 01-.26-.27v-1.4a.27.27 0 01.26-.27z" fill="#fff"/><path d="M2.82 9.68h12.37a.27.27 0 01.26.27v1.41a.27.27 0 01-.26.27H2.82a.27.27 0 01-.26-.27V10a.27.27 0 01.26-.32z" fill="#37c2b1"/><path d="M2.82 12.5h12.37a.27.27 0 01.26.27v1.41a.27.27 0 01-.26.27H2.82a.27.27 0 01-.26-.27v-1.41a.27.27 0 01.26-.27z" fill="#258277"/></svg>
+<text x="574.0" y="358.8" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">State</text>
+<text x="574.0" y="377.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Zustand von OpenTofu</text>
+</g>
+<path d="M115.0 96.0 L146.0 96.0" class="ln " marker-end="url(#gesamtbild__arrow)"/>
+<path d="M320.0 96.0 L304.0 96.0" class="ln " marker-end="url(#gesamtbild__arrow)"/>
+<path d="M275.0 132.0 L275.0 174.0" class="ln " marker-end="url(#gesamtbild__arrow)"/>
+<path d="M470.0 214.0 L493.0 214.0 L493.0 90.0 L516.0 90.0" class="ln gold" marker-end="url(#gesamtbild__arrow-gold)"/>
+<path d="M470.0 295.0 L495.0 295.0 L495.0 227.0 L516.0 227.0" class="ln plum" marker-end="url(#gesamtbild__arrow-plum)"/>
+<rect x="473.0" y="249.8" width="44.1" height="20.5" rx="10.2" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1"/>
+<text x="495.0" y="260.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">OIDC</text>
+<path d="M627.0 258.0 L627.0 264.0" class="ln " marker-end="url(#gesamtbild__arrow)"/>
+</svg>

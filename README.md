@@ -20,7 +20,8 @@ Dieses Repository enthält die Dokumentation meiner 4. Semesterarbeit: Projektma
 | `docs/projekt/` | Steckbrief, Einreichungsformular, Roadmap, Scrum-Setup, Risk Register, Findings, Traceability |
 | `docs/sprints/` | Planning, Daily Journal, Review und Retrospektive pro Sprint |
 | `docs/besprechungen/` | Vorbereitung und Protokolle der Besprechungen mit den Experten |
-| `docs/nachweise/` | Testprotokoll und Auswertung der KI-Wartung |
+| `docs/nachweise/` | Umsetzung im Detail, Testprotokoll und Auswertung der KI-Wartung |
+| `docs/assets/diagrams/` | Grafiken als SVG, erzeugt von `scripts/diagrams/` |
 | `docs/abschluss/` | Schlusspräsentation |
 | `docs/anhang/` | Quellen und Glossar |
 
@@ -42,6 +43,17 @@ pip install playwright && python -m playwright install chromium
 mkdocs build
 python scripts/build_pdf.py site gesamtdokument/ gesamtdokument.pdf
 ```
+
+## Grafiken
+
+Die Grafiken der Doku sind eigene SVGs im Markenstil, keine Mermaid-Diagramme. `scripts/diagrams/build.py` zeichnet sie mit dem kleinen Baukasten `scripts/diagrams/kit.py` nach `docs/assets/diagrams/`. Nach einer Änderung am Skript:
+
+```bash
+python scripts/diagrams/build.py            # alle Grafiken
+python scripts/diagrams/build.py roadmap    # nur eine
+```
+
+Im Markdown bleibt eine Grafik ein normales Bild (`![Titel](assets/diagrams/roadmap.svg)`). Der Hook `hooks/diagrams.py` setzt das SVG beim Build direkt in die Seite. Dadurch folgen die Farben dem hellen und dunklen Modus (Variablen `--d-*` in `docs/stylesheets/visual.css`), und Bausteine mit `data-k` lassen sich anklicken: Eine Liste in `<div class="rg-explain" markdown>` direkt nach der Bildunterschrift liefert die Erklärungen in derselben Reihenfolge. Im PDF und im Markdown-Export erscheint die ganze Liste. Herkunft und Bedingungen der Icons stehen in `scripts/diagrams/icons/README.md`.
 
 ## Lokal ansehen
 

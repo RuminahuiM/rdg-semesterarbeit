@@ -38,3 +38,12 @@ Pro Quelle: Titel, Herausgeber, Datum, URL, Zugriffsdatum und wofür sie verwend
 | The Dual LLM pattern for building AI assistants that can resist prompt injection | Simon Willison | <https://simonwillison.net/2023/Apr/25/dual-llm-pattern/> | 08.11.2026 | Kapitel 7.6 |
 | Understanding the 2025 OWASP Top 10 for LLM Applications | PointGuard AI | <https://www.pointguardai.com/blog/understanding-the-owasp-top-10-for-llms> | 08.11.2026 | Kapitel 7.6 |
 | Claude Code in GitHub Actions: the v1 recipe, with guardrails | Background Claude | <https://backgroundclaude.com/blog/github-actions> | 07.11.2026 | Kapitel 7.5, Formular |
+
+## Icons in den Grafiken
+
+| Quelle | Herausgeber | URL | Zugriff | Verwendet für |
+| --- | --- | --- | --- | --- |
+| Azure architecture icons | Microsoft | <https://learn.microsoft.com/azure/architecture/icons> | 14.12.2026 | Azure-Dienste in den Abbildungen 12, 13 und 15. Microsoft erlaubt die Icons in Architekturdiagrammen und Dokumentationen. Die Dateien stammen aus der Sammlung <https://github.com/benc-uk/icon-collection> |
+| Simple Icons | Simple Icons, CC0 1.0 | <https://simpleicons.org/> | 14.12.2026 | Logos von GitHub, GitHub Actions, Claude, Renovate und Material for MkDocs, über Material for MkDocs eingebunden |
+| Material Design Icons | Pictogrammers, Apache 2.0 | <https://pictogrammers.com/library/mdi/> | 14.12.2026 | Symbole für Personen, Schild, Rakete, Branch und andere, über Material for MkDocs eingebunden |
+

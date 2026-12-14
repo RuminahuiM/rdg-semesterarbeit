@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="traceability__t traceability__d">
+<title id="traceability__t">Vom Ziel über die Stories zum Nachweis</title>
+<desc id="traceability__d">Pro Ziel die Stories und die Nachweise. Grün ist erledigt oder bestanden, gestrichelt noch offen.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="traceability__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="traceability__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="traceability__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="traceability__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="traceability__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text x="20.0" y="16.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">ZIEL</text>
+<text x="290.0" y="16.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">STORIES</text>
+<text x="500.0" y="16.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">NACHWEIS</text>
+<g>
+<rect x="20.0" y="34.0" width="240.0" height="32.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.6"/>
+<text x="34.0" y="50.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">Z1 Sauberes DevOps-Projekt</text>
+</g>
+<g>
+<rect x="290.0" y="34.0" width="180.0" height="32.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="304.0" y="50.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">CI-1 bis CI-6</text>
+</g>
+<path d="M260.0 50.0 L275.0 50.0 L275.0 50.0 L286.0 50.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="500.0" y="34.0" width="240.0" height="32.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="514.0" y="50.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">T-01, T-02</text>
+</g>
+<path d="M470.0 50.0 L496.0 50.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="20.0" y="84.0" width="240.0" height="72.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.6"/>
+<text x="34.0" y="120.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">Z2 Deployment und Freigabe</text>
+</g>
+<g>
+<rect x="290.0" y="84.0" width="180.0" height="32.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="304.0" y="100.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">DEP-1 bis DEP-6</text>
+</g>
+<path d="M260.0 120.0 L275.0 120.0 L275.0 100.0 L286.0 100.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="500.0" y="84.0" width="240.0" height="32.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="514.0" y="100.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">T-03, T-04, T-05, T-09, T-10</text>
+</g>
+<path d="M470.0 100.0 L496.0 100.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="290.0" y="124.0" width="180.0" height="32.0" rx="10" fill="none" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="304.0" y="140.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-size="13">DEP-7</text>
+</g>
+<path d="M260.0 120.0 L275.0 120.0 L275.0 140.0 L286.0 140.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="20.0" y="174.0" width="240.0" height="72.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.6"/>
+<text x="34.0" y="210.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">Z3 KI-Wartung</text>
+</g>
+<g>
+<rect x="290.0" y="174.0" width="180.0" height="32.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="304.0" y="190.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">AI-1, AI-9</text>
+</g>
+<path d="M260.0 210.0 L275.0 210.0 L275.0 190.0 L286.0 190.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="500.0" y="174.0" width="240.0" height="32.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="514.0" y="190.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">Durchstich</text>
+</g>
+<path d="M470.0 190.0 L496.0 190.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="290.0" y="214.0" width="180.0" height="32.0" rx="10" fill="none" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="304.0" y="230.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-size="13">AI-2 bis AI-5</text>
+</g>
+<path d="M260.0 210.0 L275.0 210.0 L275.0 230.0 L286.0 230.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="500.0" y="214.0" width="240.0" height="32.0" rx="10" fill="none" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="514.0" y="230.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-size="13">KI-Auswertung, 8 Test-Issues</text>
+</g>
+<path d="M470.0 230.0 L496.0 230.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="20.0" y="264.0" width="240.0" height="72.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.6"/>
+<text x="34.0" y="300.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">Z4 KI eingeschränkt</text>
+</g>
+<g>
+<rect x="290.0" y="264.0" width="180.0" height="32.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="304.0" y="280.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">SEC-1 bis SEC-3</text>
+</g>
+<path d="M260.0 300.0 L275.0 300.0 L275.0 280.0 L286.0 280.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="500.0" y="264.0" width="240.0" height="32.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="514.0" y="280.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">T-02, T-06, T-08</text>
+</g>
+<path d="M470.0 280.0 L496.0 280.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="290.0" y="304.0" width="180.0" height="32.0" rx="10" fill="none" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="304.0" y="320.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-size="13">SEC-4</text>
+</g>
+<path d="M260.0 300.0 L275.0 300.0 L275.0 320.0 L286.0 320.0" class="ln " marker-end="url(#traceability__arrow)"/>
+<g>
+<rect x="500.0" y="304.0" width="240.0" height="32.0" rx="10" fill="none" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="514.0" y="320.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-size="13">T-07 Prompt Injection</text>
+</g>
+<path d="M470.0 320.0 L496.0 320.0" class="ln " marker-end="url(#traceability__arrow)"/>
+</svg>

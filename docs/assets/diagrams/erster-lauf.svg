@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 230" width="760" height="230" role="img" aria-labelledby="erster-lauf__t erster-lauf__d">
+<title id="erster-lauf__t">Erster Lauf des KI-Agenten am 13.12.2026</title>
+<desc id="erster-lauf__d">42 Minuten vom Label bis in die Testumgebung: 3 Minuten arbeitet der Agent, 28 Minuten prüfe ich, 11 Minuten laufen CI und Deployment.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="erster-lauf__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="erster-lauf__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="erster-lauf__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="erster-lauf__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="erster-lauf__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text x="20.0" y="34.0" class="big" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">42</text>
+<text x="62.0" y="30.0" class="t ink" text-anchor="start" dominant-baseline="central">Minuten vom Label bis in die Testumgebung</text>
+<text x="62.0" y="48.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Issue #34: die Settings-Seite soll die installierte Version zeigen</text>
+<rect x="21.0" y="84.0" width="49.4" height="46.0" rx="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5"/>
+<rect x="72.4" y="84.0" width="478.0" height="46.0" rx="8" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1.5"/>
+<text x="85.4" y="107.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)" font-size="13">mein Review, 28 Min.</text>
+<rect x="552.4" y="84.0" width="186.6" height="46.0" rx="8" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.5"/>
+<text x="565.4" y="107.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)" font-size="13">CI und Deploy, 11 Min.</text>
+<text x="45.7" y="148.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">Agent, 3 Min.</text>
+<line x1="20.0" y1="76" x2="20.0" y2="84" stroke="var(--d-sub,#5b616b)" stroke-width="1.5"/>
+<text x="20.0" y="68.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">14:10</text>
+<line x1="71.4" y1="76" x2="71.4" y2="84" stroke="var(--d-sub,#5b616b)" stroke-width="1.5"/>
+<text x="71.4" y="68.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">14:13</text>
+<line x1="551.4" y1="76" x2="551.4" y2="84" stroke="var(--d-sub,#5b616b)" stroke-width="1.5"/>
+<text x="551.4" y="68.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">14:41</text>
+<line x1="740.0" y1="76" x2="740.0" y2="84" stroke="var(--d-sub,#5b616b)" stroke-width="1.5"/>
+<text x="740.0" y="68.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">14:52</text>
+<rect x="20.0" y="158.0" width="171.0" height="58.0" rx="10" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="34.0" y="178.0" class="t ink" text-anchor="start" dominant-baseline="central" font-size="16">6 Dateien</text>
+<text x="34.0" y="199.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">mit Tests, Doku nachgeführt</text>
+<rect x="203.0" y="158.0" width="171.0" height="58.0" rx="10" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="217.0" y="178.0" class="t ink" text-anchor="start" dominant-baseline="central" font-size="16">51 Tests</text>
+<text x="217.0" y="199.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">grün, wie im PR angegeben</text>
+<rect x="386.0" y="158.0" width="171.0" height="58.0" rx="10" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="400.0" y="178.0" class="t ink" text-anchor="start" dominant-baseline="central" font-size="16">0 Regelverstösse</text>
+<text x="400.0" y="199.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">keine verbotene Datei</text>
+<rect x="569.0" y="158.0" width="171.0" height="58.0" rx="10" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="583.0" y="178.0" class="t ink" text-anchor="start" dominant-baseline="central" font-size="16">0.25 USD</text>
+<text x="583.0" y="199.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">rechnerisch, läuft übers Abo</text>
+</svg>

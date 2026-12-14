@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 320" width="760" height="320" role="img" aria-labelledby="stakeholder__t stakeholder__d">
+<title id="stakeholder__t">Stakeholder</title>
+<desc id="stakeholder__d">Im Zentrum die Semesterarbeit. Links ich in allen drei Scrum-Rollen, oben die zwei Experten der TBZ, rechts der erste Anwender, unten die spätere Open-Source-Community.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="stakeholder__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="stakeholder__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="stakeholder__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="stakeholder__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="stakeholder__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<path d="M380.0 158.0 L130.0 158.0" class="ln "/>
+<path d="M380.0 158.0 L190.0 52.0" class="ln "/>
+<path d="M380.0 158.0 L570.0 52.0" class="ln "/>
+<path d="M380.0 158.0 L630.0 158.0" class="ln "/>
+<path d="M380.0 158.0 L380.0 270.0" class="ln "/>
+<g>
+<rect x="280.0" y="126.0" width="200.0" height="64.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
+<text x="380.0" y="154.2" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">RDG Semesterarbeit</text>
+<text x="380.0" y="173.2" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-sub,#7a5a00)">Semester 4, ITCNE25</text>
+</g>
+<g>
+<rect x="20.0" y="118.0" width="220.0" height="80.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<svg x="34.0" y="143.0" width="30" height="30" viewBox="0 0 24 24" fill="var(--d-ink,#1f2328)" aria-hidden="true"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4"/></svg>
+<text x="74.0" y="141.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Ich</text>
+<text x="74.0" y="160.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Product Owner, Scrum</text>
+<text x="74.0" y="175.5" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Master und Developer</text>
+</g>
+<g>
+<rect x="60.0" y="14.0" width="260.0" height="76.0" rx="10" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1.2"/>
+<svg x="74.0" y="37.0" width="30" height="30" viewBox="0 0 24 24" fill="var(--d-plum,#6a2c91)" aria-hidden="true"><path d="M12 3c2.21 0 4 1.79 4 4s-1.79 4-4 4-4-1.79-4-4 1.79-4 4-4m4 10.54c0 1.06-.28 3.53-2.19 6.29L13 15l.94-1.88c-.62-.07-1.27-.12-1.94-.12s-1.32.05-1.94.12L11 15l-.81 4.83C8.28 17.07 8 14.6 8 13.54c-2.39.7-4 1.96-4 3.46v4h16v-4c0-1.5-1.6-2.76-4-3.46"/></svg>
+<text x="114.0" y="35.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">Corrado Parisi</text>
+<text x="114.0" y="54.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">Experte Projektmanagement:</text>
+<text x="114.0" y="69.5" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">sauberes agiles Vorgehen</text>
+</g>
+<g>
+<rect x="440.0" y="14.0" width="260.0" height="76.0" rx="10" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1.2"/>
+<svg x="454.0" y="37.0" width="30" height="30" viewBox="0 0 24 24" fill="var(--d-plum,#6a2c91)" aria-hidden="true"><path d="M12 3c2.21 0 4 1.79 4 4s-1.79 4-4 4-4-1.79-4-4 1.79-4 4-4m4 10.54c0 1.06-.28 3.53-2.19 6.29L13 15l.94-1.88c-.62-.07-1.27-.12-1.94-.12s-1.32.05-1.94.12L11 15l-.81 4.83C8.28 17.07 8 14.6 8 13.54c-2.39.7-4 1.96-4 3.46v4h16v-4c0-1.5-1.6-2.76-4-3.46"/></svg>
+<text x="494.0" y="35.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">Thanam Pangri</text>
+<text x="494.0" y="54.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">Experte DevOps: fachlich korrekte</text>
+<text x="494.0" y="69.5" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">Pipelines</text>
+</g>
+<g>
+<rect x="520.0" y="118.0" width="220.0" height="80.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<svg x="534.0" y="143.0" width="30" height="30" viewBox="0 0 24 24" fill="var(--d-ink,#1f2328)" aria-hidden="true"><path d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z"/></svg>
+<text x="574.0" y="133.2" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Erster Anwender</text>
+<text x="574.0" y="152.2" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">mein Arbeitgeber: RDG</text>
+<text x="574.0" y="167.8" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">weiter nutzen, auch ohne</text>
+<text x="574.0" y="183.2" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">mich</text>
+</g>
+<g>
+<rect x="240.0" y="236.0" width="280.0" height="72.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<svg x="254.0" y="257.0" width="30" height="30" viewBox="0 0 24 24" fill="var(--d-ink,#1f2328)" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+<text x="294.0" y="255.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Open-Source-Community</text>
+<text x="294.0" y="274.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">später: verständliches, sicheres und</text>
+<text x="294.0" y="289.5" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">gepflegtes Tool</text>
+</g>
+</svg>

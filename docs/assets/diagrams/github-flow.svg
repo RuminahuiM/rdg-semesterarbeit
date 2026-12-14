@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 230" width="760" height="230" role="img" aria-labelledby="github-flow__t github-flow__d">
+<title id="github-flow__t">GitHub Flow mit Conventional Commits und SemVer</title>
+<desc id="github-flow__d">main ist eine durchgehende Linie. Für eine Änderung entsteht ein kurzer Branch mit Commits, dann ein Pull Request mit grüner CI und ein Merge zurück auf main. Ein Tag v0.1.0 markiert ein Release.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="github-flow__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="github-flow__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="github-flow__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="github-flow__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="github-flow__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<line x1="20" y1="140" x2="740" y2="140" stroke="var(--d-ink,#1f2328)" stroke-width="3" stroke-linecap="round"/>
+<text x="24.0" y="166.0" class="t ink" text-anchor="start" dominant-baseline="central">main, immer lauffähig</text>
+<circle cx="60.0" cy="140.0" r="7" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="2.5"/>
+<circle cx="150.0" cy="140.0" r="7" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="2.5"/>
+<circle cx="560.0" cy="140.0" r="7" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="2.5"/>
+<circle cx="680.0" cy="140.0" r="7" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="2.5"/>
+<path d="M150 140 C200 140 200 64 250 64 L470 64 C520 64 520 140 560 140" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="3"/>
+<circle cx="270.0" cy="64.0" r="7" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2.5"/>
+<text x="270.0" y="42.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="600">feat(web): show version</text>
+<circle cx="390.0" cy="64.0" r="7" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2.5"/>
+<text x="390.0" y="42.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="600">test(web): version</text>
+<text x="256.0" y="88.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Branch feat/show-version</text>
+<rect x="449.6" y="187.8" width="220.8" height="20.5" rx="10.2" fill="var(--d-ok,#2f7a46)" stroke="var(--d-ok,#2f7a46)" stroke-width="1"/>
+<text x="560.0" y="198.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-on-solid,#ffffff)">Pull Request, CI grün, Squash-Merge</text>
+<line x1="560" y1="150" x2="560" y2="186" stroke="var(--d-ok,#2f7a46)" stroke-width="1.5"/>
+<rect x="642.3" y="99.8" width="75.4" height="20.5" rx="10.2" fill="var(--d-plum,#6a2c91)" stroke="var(--d-plum,#6a2c91)" stroke-width="1"/>
+<text x="680.0" y="110.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-on-solid,#ffffff)">Tag v0.1.0</text>
+<text x="680.0" y="166.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Release nach SemVer</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="roadmap__t roadmap__d">
+<title id="roadmap__t">Gantt-Chart mit Sprints, Releases, Terminen und Absenzen</title>
+<desc id="roadmap__d">Zeitachse vom 26.10.2026 bis 27.01.2027 mit drei Sprints, den Releases MVP, MLP und MMP, den Besprechungen, dem Feature-Freeze, der Abgabe und den Ferien. Eine gestrichelte Linie markiert den 14.12.2026.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="roadmap__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="roadmap__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="roadmap__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="roadmap__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="roadmap__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<line x1="156.7" y1="22" x2="156.7" y2="290" class="grid"/>
+<line x1="350.3" y1="22" x2="350.3" y2="290" class="grid"/>
+<line x1="550.4" y1="22" x2="550.4" y2="290" class="grid"/>
+<text x="162.7" y="26.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">November</text>
+<text x="356.3" y="26.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Dezember</text>
+<text x="556.4" y="26.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Januar</text>
+<text x="120.0" y="26.0" class="xs" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Okt.</text>
+<text x="20.0" y="50.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">SPRINTS</text>
+<text x="20.0" y="112.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">RELEASES</text>
+<text x="20.0" y="168.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">TERMINE</text>
+<text x="20.0" y="250.0" class="h" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">ABSENZEN</text>
+<rect x="119.0" y="35.0" width="114.2" height="30.0" rx="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5"/>
+<text x="176.1" y="50.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">Sprint 1, Z1</text>
+<rect x="228.7" y="35.0" width="211.0" height="30.0" rx="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5"/>
+<text x="334.2" y="50.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">Sprint 2, Z2 und Z4</text>
+<rect x="441.7" y="35.0" width="249.7" height="30.0" rx="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="566.5" y="50.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">Sprint 3, Z3 und Z4</text>
+<rect x="693.4" y="35.0" width="30.3" height="30.0" rx="8" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.5"/>
+<text x="708.5" y="76.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Abschluss</text>
+<rect x="222.9" y="104.0" width="16" height="16" rx="3" transform="rotate(45 230.9 112.0)" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)"/>
+<text x="245.9" y="112.0" class="t ink" text-anchor="start" dominant-baseline="central">MVP</text>
+<rect x="429.5" y="104.0" width="16" height="16" rx="3" transform="rotate(45 437.5 112.0)" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)"/>
+<text x="452.5" y="112.0" class="t ink" text-anchor="start" dominant-baseline="central">MLP</text>
+<rect x="681.1" y="104.0" width="16" height="16" rx="3" transform="rotate(45 689.1 112.0)" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)"/>
+<text x="704.1" y="112.0" class="t ink" text-anchor="start" dominant-baseline="central">MMP</text>
+<circle cx="256.8" cy="168.0" r="7" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>
+<text x="256.8" y="190.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-weight="600">Besprechung 1</text>
+<circle cx="437.5" cy="168.0" r="7" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>
+<text x="429.5" y="190.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-weight="600">Besprechung 2</text>
+<circle cx="605.2" cy="168.0" r="7" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="2"/>
+<text x="611.2" y="146.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-weight="600">Feature-Freeze</text>
+<circle cx="689.1" cy="168.0" r="7" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>
+<text x="697.1" y="190.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-weight="600">Besprechung 3</text>
+<circle cx="721.4" cy="168.0" r="7" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="2"/>
+<text x="729.4" y="146.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-ink,#1f2328)" font-weight="600">Abgabe</text>
+<rect x="318.1" y="238.0" width="71.0" height="24.0" rx="6" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="353.6" y="250.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)" font-weight="600">Ferien</text>
+<rect x="498.8" y="238.0" width="19.4" height="24.0" rx="6" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<rect x="543.9" y="238.0" width="19.4" height="24.0" rx="6" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="511.7" y="274.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Feiertage</text>
+<line x1="437.5" y1="36" x2="437.5" y2="300" stroke="var(--d-plum,#6a2c91)" stroke-width="1.6" stroke-dasharray="4 4"/>
+<rect x="380.7" y="301.8" width="113.6" height="20.5" rx="10.2" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1"/>
+<text x="437.5" y="312.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">Stand 14.12.2026</text>
+</svg>

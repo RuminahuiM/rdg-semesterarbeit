@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="risiko-matrix__t risiko-matrix__d">
+<title id="risiko-matrix__t">Risiko-Matrix</title>
+<desc id="risiko-matrix__d">Drei mal drei Felder nach Wahrscheinlichkeit und Auswirkung. Rot hohe Priorität, gelb beobachten, grün gering. R-S01 und R-T03 sind eingetreten.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="risiko-matrix__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="risiko-matrix__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="risiko-matrix__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="risiko-matrix__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="risiko-matrix__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="150.0" y="36.0" width="196.0" height="96.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1"/>
+<text x="336.0" y="50.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 3</text>
+<rect x="162.0" y="65.8" width="52.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="188.3" y="76.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">R-E01</text>
+<rect x="352.0" y="36.0" width="196.0" height="96.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1"/>
+<text x="538.0" y="50.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 6</text>
+<rect x="364.0" y="65.8" width="52.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="390.3" y="76.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">R-T02</text>
+<rect x="424.5" y="65.8" width="52.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="450.8" y="76.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">R-K01</text>
+<rect x="485.1" y="65.8" width="52.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="511.4" y="76.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">R-S02</text>
+<rect x="554.0" y="36.0" width="196.0" height="96.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1"/>
+<text x="740.0" y="50.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 9</text>
+<rect x="566.0" y="65.8" width="116.7" height="20.5" rx="10.2" fill="var(--d-plum,#6a2c91)" stroke="var(--d-plum,#6a2c91)" stroke-width="1"/>
+<text x="624.3" y="76.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-on-solid,#ffffff)">R-S01 eingetreten</text>
+<rect x="150.0" y="138.0" width="196.0" height="96.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1"/>
+<text x="336.0" y="152.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 2</text>
+<rect x="162.0" y="167.8" width="52.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="188.3" y="178.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">R-E02</text>
+<rect x="222.5" y="167.8" width="52.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="248.8" y="178.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">R-E03</text>
+<rect x="352.0" y="138.0" width="196.0" height="96.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1"/>
+<text x="538.0" y="152.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 4</text>
+<rect x="364.0" y="167.8" width="116.7" height="20.5" rx="10.2" fill="var(--d-plum,#6a2c91)" stroke="var(--d-plum,#6a2c91)" stroke-width="1"/>
+<text x="422.3" y="178.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-on-solid,#ffffff)">R-T03 eingetreten</text>
+<rect x="364.0" y="197.8" width="52.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="390.3" y="208.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">R-P01</text>
+<rect x="554.0" y="138.0" width="196.0" height="96.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1"/>
+<text x="740.0" y="152.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 6</text>
+<rect x="566.0" y="167.8" width="52.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="592.3" y="178.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">R-T01</text>
+<rect x="150.0" y="240.0" width="196.0" height="96.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1"/>
+<text x="336.0" y="254.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 1</text>
+<rect x="352.0" y="240.0" width="196.0" height="96.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1"/>
+<text x="538.0" y="254.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 2</text>
+<rect x="554.0" y="240.0" width="196.0" height="96.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1"/>
+<text x="740.0" y="254.0" class="xs" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Score 3</text>
+<text x="136.0" y="84.0" class="t ink" text-anchor="end" dominant-baseline="central">hoch</text>
+<text x="136.0" y="186.0" class="t ink" text-anchor="end" dominant-baseline="central">mittel</text>
+<text x="136.0" y="288.0" class="t ink" text-anchor="end" dominant-baseline="central">niedrig</text>
+<text x="248.0" y="352.0" class="t ink" text-anchor="middle" dominant-baseline="central">niedrig</text>
+<text x="450.0" y="352.0" class="t ink" text-anchor="middle" dominant-baseline="central">mittel</text>
+<text x="652.0" y="352.0" class="t ink" text-anchor="middle" dominant-baseline="central">hoch</text>
+<text x="136.0" y="14.0" class="h" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">AUSWIRKUNG</text>
+<text x="453.0" y="376.0" class="h" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">WAHRSCHEINLICHKEIT</text>
+</svg>

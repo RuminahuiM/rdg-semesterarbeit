@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 270" width="760" height="270" role="img" aria-labelledby="scrum-zyklus__t scrum-zyklus__d">
+<title id="scrum-zyklus__t">Scrum-Zyklus in der Solo-Anwendung</title>
+<desc id="scrum-zyklus__d">Vom Product Backlog über Sprint Planning, Umsetzung, Review und Retrospektive. Das Review liefert ein Increment und mündet in die Besprechung mit den Experten, deren Feedback in den Backlog geht.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="scrum-zyklus__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="scrum-zyklus__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="scrum-zyklus__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="scrum-zyklus__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="scrum-zyklus__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g>
+<rect x="20.0" y="112.0" width="126.0" height="78.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="83.0" y="138.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Product</text>
+<text x="83.0" y="155.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Backlog</text>
+<text x="83.0" y="174.8" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">im Board</text>
+</g>
+<g>
+<rect x="168.0" y="112.0" width="126.0" height="78.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="231.0" y="138.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Sprint</text>
+<text x="231.0" y="155.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Planning</text>
+<text x="231.0" y="174.8" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Ziel und Stories</text>
+</g>
+<g>
+<rect x="316.0" y="112.0" width="126.0" height="78.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
+<text x="379.0" y="147.2" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">Umsetzung</text>
+<text x="379.0" y="166.2" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-sub,#7a5a00)">Daily Journal</text>
+</g>
+<g>
+<rect x="464.0" y="112.0" width="126.0" height="78.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="527.0" y="139.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Sprint Review</text>
+<text x="527.0" y="158.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Demo,</text>
+<text x="527.0" y="174.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Teams-Post</text>
+</g>
+<g>
+<rect x="612.0" y="112.0" width="126.0" height="78.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="675.0" y="139.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Retrospektive</text>
+<text x="675.0" y="158.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Top 3</text>
+<text x="675.0" y="174.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Massnahmen</text>
+</g>
+<path d="M146.0 151.0 L164.0 151.0" class="ln " marker-end="url(#scrum-zyklus__arrow)"/>
+<path d="M294.0 151.0 L312.0 151.0" class="ln " marker-end="url(#scrum-zyklus__arrow)"/>
+<path d="M442.0 151.0 L460.0 151.0" class="ln " marker-end="url(#scrum-zyklus__arrow)"/>
+<path d="M590.0 151.0 L608.0 151.0" class="ln " marker-end="url(#scrum-zyklus__arrow)"/>
+<g>
+<rect x="150.0" y="14.0" width="280.0" height="60.0" rx="10" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1.2"/>
+<text x="290.0" y="40.2" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">Besprechung mit den Experten</text>
+<text x="290.0" y="59.2" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">Feedback und Action Items</text>
+</g>
+<g>
+<rect x="560.0" y="14.0" width="180.0" height="60.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.2"/>
+<text x="650.0" y="40.2" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">Increment</text>
+<text x="650.0" y="59.2" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-sub,#7a5a00)">MVP, MLP, MMP</text>
+</g>
+<path d="M494.0 112.0 L494.0 44.0 L434.0 44.0" class="ln plum" marker-end="url(#scrum-zyklus__arrow-plum)"/>
+<path d="M150.0 44.0 L83.0 44.0 L83.0 108.0" class="ln plum" marker-end="url(#scrum-zyklus__arrow-plum)"/>
+<path d="M564.0 112.0 L564.0 78.0" class="ln gold" marker-end="url(#scrum-zyklus__arrow-gold)"/>
+<path d="M675.0 190.0 L675.0 222.0 L231.0 222.0 L231.0 194.0" class="ln " marker-end="url(#scrum-zyklus__arrow)"/>
+<text x="453.0" y="238.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">nächster Sprint</text>
+</svg>

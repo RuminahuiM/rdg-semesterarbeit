@@ -1,57 +1,9 @@
 // Visuelle Elemente der Doku (Story DOC-6).
 // Die Quelle bleibt Markdown (Liste oder Tabelle in einem <div class="rg-..." markdown>).
-// Dieses Script macht daraus auf der Website einen Klick-Ablauf, Kacheln oder Balken.
+// Dieses Script macht daraus auf der Website Kacheln, Balken, Chips oder eine klickbare Erklärung zu einer Grafik.
 // Ohne Script (Markdown-Export) bleibt der Inhalt vollständig lesbar, im PDF wird alles gedruckt.
 (function () {
   "use strict";
-
-  // Klick-Ablauf: <div class="rg-steps" markdown> mit einer nummerierten Liste.
-  // Der fett gedruckte Anfang jedes Eintrags wird zum Knopf.
-  function steps(box) {
-    var list = box.querySelector("ol");
-    if (!list || box.classList.contains("rg-js")) return;
-    var items = Array.prototype.slice.call(list.children);
-    if (!items.length) return;
-    var nav = document.createElement("div");
-    nav.className = "rg-nav";
-    nav.setAttribute("role", "tablist");
-    var current = 0;
-    var buttons = items.map(function (li, i) {
-      var strong = li.querySelector("strong");
-      var b = document.createElement("button");
-      b.type = "button";
-      b.textContent = (i + 1) + " " + (strong ? strong.textContent.replace(/:$/, "") : "Schritt");
-      b.addEventListener("click", function () { show(i); });
-      nav.appendChild(b);
-      return b;
-    });
-    var ctl = document.createElement("div");
-    ctl.className = "rg-ctl";
-    var prev = document.createElement("button");
-    prev.type = "button";
-    prev.textContent = "Zurück";
-    var next = document.createElement("button");
-    next.type = "button";
-    next.textContent = "Weiter";
-    var pos = document.createElement("span");
-    ctl.appendChild(prev);
-    ctl.appendChild(next);
-    ctl.appendChild(pos);
-    prev.addEventListener("click", function () { show(current - 1); });
-    next.addEventListener("click", function () { show(current + 1); });
-    function show(i) {
-      current = (i + items.length) % items.length;
-      items.forEach(function (li, k) { li.classList.toggle("rg-on", k === current); });
-      buttons.forEach(function (b, k) {
-        if (k === current) b.setAttribute("aria-current", "step"); else b.removeAttribute("aria-current");
-      });
-      pos.textContent = "Station " + (current + 1) + " von " + items.length;
-    }
-    list.parentNode.insertBefore(nav, list);
-    list.parentNode.insertBefore(ctl, list.nextSibling);
-    box.classList.add("rg-js");
-    show(0);
-  }
 
   // Kacheln: <div class="rg-tiles" markdown> mit einer Tabelle (Spalten ID, Ziel, ..., Ergebnis).
   // Pro Ziel eine Gruppe, grün = bestanden, gestrichelt = offen. Klick springt zur Zeile.
@@ -153,12 +105,54 @@
     });
   }
 
+  // Erklärung zu einer Grafik: Bausteine mit data-k zeigen Punkt k der Liste in einem Feld.
+  function explain(box) {
+    if (box.classList.contains("rg-js")) return;
+    var fig = box.previousElementSibling;
+    for (var i = 0; i < 3 && fig && !fig.classList.contains("rg-fig"); i++) fig = fig.previousElementSibling;
+    if (!fig || !fig.classList.contains("rg-fig")) return;
+    var items = box.querySelectorAll(":scope > ul > li, :scope > ol > li");
+    var nodes = fig.querySelectorAll("[data-k]");
+    if (!items.length || !nodes.length) return;
+    var panel = document.createElement("div");
+    panel.className = "rg-panel";
+    panel.setAttribute("aria-live", "polite");
+    var hint = "<p class=\"rg-hint\">Klick auf einen Baustein der Grafik, dann steht hier die Erklärung.</p>";
+    panel.innerHTML = hint;
+    var toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "rg-toggle";
+    toggle.textContent = "Alle Erklärungen anzeigen";
+    toggle.addEventListener("click", function () {
+      var all = box.classList.toggle("rg-all");
+      toggle.textContent = all ? "Erklärungen ausblenden" : "Alle Erklärungen anzeigen";
+    });
+    function show(k) {
+      var li = items[k - 1];
+      if (!li) return;
+      panel.innerHTML = li.innerHTML;
+      Array.prototype.forEach.call(nodes, function (n) {
+        n.classList.toggle("on", n.getAttribute("data-k") === String(k));
+      });
+    }
+    Array.prototype.forEach.call(nodes, function (n) {
+      var k = parseInt(n.getAttribute("data-k"), 10);
+      n.addEventListener("click", function () { show(k); });
+      n.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(k); }
+      });
+    });
+    box.insertBefore(panel, box.firstChild);
+    box.appendChild(toggle);
+    box.classList.add("rg-js");
+  }
+
   function run() {
     document.querySelectorAll(".grid.cards").forEach(cards);
-    document.querySelectorAll(".rg-steps").forEach(steps);
     document.querySelectorAll(".rg-tiles").forEach(tiles);
     document.querySelectorAll(".rg-glance").forEach(glance);
     document.querySelectorAll(".rg-chips").forEach(chips);
+    document.querySelectorAll(".rg-explain").forEach(explain);
   }
 
   if (window.document$ && typeof window.document$.subscribe === "function") {

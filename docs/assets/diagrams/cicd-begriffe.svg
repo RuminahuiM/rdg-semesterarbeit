@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 250" width="760" height="250" role="img" aria-labelledby="cicd-begriffe__t cicd-begriffe__d">
+<title id="cicd-begriffe__t">Continuous Integration, Delivery und Deployment</title>
+<desc id="cicd-begriffe__d">Drei Stufen. Continuous Integration baut und testet jede Änderung. Continuous Delivery bringt sie zusätzlich in eine Testumgebung, das Release braucht eine Freigabe. Continuous Deployment geht ohne Freigabe bis in Produktion. RDG nutzt Continuous Delivery.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="cicd-begriffe__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="cicd-begriffe__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="cicd-begriffe__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="cicd-begriffe__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="cicd-begriffe__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text x="259.0" y="20.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)" font-weight="700">Änderung</text>
+<text x="365.0" y="20.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)" font-weight="700">Build und Test</text>
+<text x="471.0" y="20.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)" font-weight="700">Testumgebung</text>
+<text x="577.0" y="20.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)" font-weight="700">Freigabe</text>
+<text x="683.0" y="20.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)" font-weight="700">Release</text>
+<rect x="16.0" y="38.0" width="728.0" height="56.0" rx="12" fill="none" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="30.0" y="66.0" class="t ink" text-anchor="start" dominant-baseline="central">Continuous Integration</text>
+<rect x="210.0" y="46.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="259.0" y="66.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="316.0" y="46.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="365.0" y="66.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="16.0" y="102.0" width="728.0" height="56.0" rx="12" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
+<text x="30.0" y="130.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">Continuous Delivery</text>
+<rect x="210.0" y="110.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="259.0" y="130.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="316.0" y="110.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="365.0" y="130.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="422.0" y="110.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="471.0" y="130.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="528.0" y="110.0" width="98.0" height="40.0" rx="8" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>
+<text x="577.0" y="130.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)" font-weight="700">ich gebe frei</text>
+<rect x="634.0" y="110.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="683.0" y="130.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="16.0" y="166.0" width="728.0" height="56.0" rx="12" fill="none" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="30.0" y="194.0" class="t ink" text-anchor="start" dominant-baseline="central">Continuous Deployment</text>
+<rect x="210.0" y="174.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="259.0" y="194.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="316.0" y="174.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="365.0" y="194.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="422.0" y="174.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="471.0" y="194.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="528.0" y="174.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="577.0" y="194.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">ohne Freigabe</text>
+<rect x="634.0" y="174.0" width="98.0" height="40.0" rx="8" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="683.0" y="194.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">automatisch</text>
+<rect x="159.8" y="99.8" width="40.4" height="20.5" rx="10.2" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)" stroke-width="1"/>
+<text x="180.0" y="110.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1a1a1a">RDG</text>
+</svg>

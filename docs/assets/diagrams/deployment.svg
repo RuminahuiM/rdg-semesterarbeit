@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 320" width="760" height="320" role="img" aria-labelledby="deployment__t deployment__d">
+<title id="deployment__t">Deployment und Release</title>
+<desc id="deployment__d">Ein Merge auf main und ein Tag vX.Y.Z nutzen denselben Weg: Paket einmal bauen, in die Testumgebung deployen, Smoke-Test. Nach einem Merge ist die Testumgebung aktuell, nach einem Tag folgt meine Freigabe und dann das Release. Will der Plan etwas ersetzen oder löschen, stoppt der Lauf vor dem Apply.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="deployment__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="deployment__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="deployment__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="deployment__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="deployment__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g>
+<rect x="14.0" y="40.0" width="140.0" height="70.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="84.0" y="71.2" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Merge auf main</text>
+<text x="84.0" y="90.2" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">nach grüner CI</text>
+</g>
+<g>
+<rect x="14.0" y="194.0" width="140.0" height="70.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="84.0" y="217.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Tag vX.Y.Z</text>
+<text x="84.0" y="236.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">ich will ein</text>
+<text x="84.0" y="252.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Release</text>
+</g>
+<g>
+<rect x="184.0" y="112.0" width="112.0" height="76.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="240.0" y="138.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Paket bauen</text>
+<text x="240.0" y="157.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">einmal, mit</text>
+<text x="240.0" y="173.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Prüfsumme</text>
+</g>
+<g>
+<rect x="318.0" y="112.0" width="150.0" height="76.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="393.0" y="138.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Deploy in Test</text>
+<text x="393.0" y="157.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Plan, Apply, Code,</text>
+<text x="393.0" y="173.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Web-App</text>
+</g>
+<g>
+<rect x="490.0" y="112.0" width="112.0" height="76.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="546.0" y="146.2" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)">Smoke-Test</text>
+<text x="546.0" y="165.2" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-ok-sub,#2f6b40)">läuft RDG?</text>
+</g>
+<path d="M154.0 75.0 L168.0 75.0 L168.0 150.0 L180.0 150.0" class="ln " marker-end="url(#deployment__arrow)"/>
+<path d="M154.0 229.0 L168.0 229.0 L168.0 150.0 L180.0 150.0" class="ln " marker-end="url(#deployment__arrow)"/>
+<path d="M296.0 150.0 L314.0 150.0" class="ln " marker-end="url(#deployment__arrow)"/>
+<path d="M468.0 150.0 L486.0 150.0" class="ln " marker-end="url(#deployment__arrow)"/>
+<rect x="371.0" y="87.8" width="44.1" height="20.5" rx="10.2" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1"/>
+<text x="393.0" y="98.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">OIDC</text>
+<g>
+<rect x="288.0" y="238.0" width="210.0" height="70.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1.2"/>
+<text x="393.0" y="261.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)">Stopp vor dem Apply</text>
+<text x="393.0" y="280.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-sub,#8f2d26)">wenn der Plan etwas ersetzen</text>
+<text x="393.0" y="296.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-sub,#8f2d26)">oder löschen will</text>
+</g>
+<path d="M393.0 188.0 L393.0 234.0" class="ln bad dash" marker-end="url(#deployment__arrow-bad)"/>
+<g>
+<rect x="628.0" y="30.0" width="122.0" height="70.0" rx="10" fill="var(--d-ok-soft,#e3f0e6)" stroke="var(--d-ok,#2f7a46)" stroke-width="1.2"/>
+<text x="689.0" y="53.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ok-ink,#1d4d2c)">Test aktuell</text>
+<text x="689.0" y="72.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-ok-sub,#2f6b40)">nach einem</text>
+<text x="689.0" y="88.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-ok-sub,#2f6b40)">Merge</text>
+</g>
+<g>
+<rect x="628.0" y="130.0" width="122.0" height="70.0" rx="10" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>
+<text x="689.0" y="153.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">Freigabe</text>
+<text x="689.0" y="172.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">ich prüfe und</text>
+<text x="689.0" y="188.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">gebe frei</text>
+</g>
+<g>
+<rect x="628.0" y="230.0" width="122.0" height="70.0" rx="10" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.2"/>
+<text x="689.0" y="253.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">Release</text>
+<text x="689.0" y="272.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-sub,#7a5a00)">genau dieses</text>
+<text x="689.0" y="288.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-sub,#7a5a00)">Paket</text>
+</g>
+<path d="M602.0 140.0 L614.0 140.0 L614.0 65.0 L624.0 65.0" class="ln ok" marker-end="url(#deployment__arrow-ok)"/>
+<path d="M602.0 160.0 L624.0 165.0" class="ln plum" marker-end="url(#deployment__arrow-plum)"/>
+<path d="M689.0 200.0 L689.0 226.0" class="ln gold" marker-end="url(#deployment__arrow-gold)"/>
+</svg>

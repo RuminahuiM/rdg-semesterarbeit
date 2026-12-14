@@ -55,14 +55,9 @@ RDG ist ein sauber aufgesetztes Open-Source-Projekt mit CI/CD, automatischem Tes
 
 Ein Item wechselt erst von Backlog zu ToDo, wenn es die Definition of Ready erfüllt. So ist im Board sichtbar, welche Stories wirklich bereit sind.
 
-```mermaid
-flowchart LR
-    BL[Backlog] -->|Definition of Ready erfüllt| TD[ToDo]
-    TD -->|im Sprint begonnen| IP[In Progress]
-    IP -->|umgesetzt| IR[In Review]
-    IR -->|Nacharbeit| IP
-    IR -->|Definition of Done erfüllt,<br/>mein OK| D[Done]
-```
+![Ablauf einer Story im Board](../assets/diagrams/board-flow.svg)
+
+*Ablauf einer Story im Board*
 
 Die zwei Tore im Board: Definition of Ready vor ToDo, Definition of Done vor Done.
 

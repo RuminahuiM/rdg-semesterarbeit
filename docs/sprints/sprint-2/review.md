@@ -5,9 +5,9 @@
 **Release:** MLP  
 **Board:** [Milestone Sprint 2](https://github.com/RuminahuiM/rdg-semesterarbeit/milestone/2)
 
-<div class="rg-glance" data-done="48" data-total="57" markdown>
+<div class="rg-glance" data-done="48" data-total="60" markdown>
 
-**Auf einen Blick:** Sprint-Ziel erreicht, 48 von 57 Story Points erledigt (Stand 14.12.2026), Release MLP. Jeder Merge landet automatisch in der Testumgebung, `v0.1.0` gab es nur nach Freigabe, der KI-Agent hat ein erstes Issue gelöst.
+**Auf einen Blick:** Sprint-Ziel erreicht, 48 von 60 Story Points erledigt (Stand 14.12.2026), Release MLP. Jeder Merge landet automatisch in der Testumgebung, `v0.1.0` gab es nur nach Freigabe, der KI-Agent hat ein erstes Issue gelöst.
 
 </div>
 
@@ -93,11 +93,11 @@ Screenshots zur Demo:
 
 | Geplante SP | Erledigte SP | Geschätzte Stunden | Tatsächliche Stunden |
 | --- | --- | --- | --- |
-| 57 (im Planning 54, davon 2 SP als DEP-7 nach Sprint 3; am 14.12. plus 5 für DOC-6) | 48 (Stand 14.12.) | folgt | folgt (aus dem Daily Journal) |
+| 60 (im Planning 54, davon 2 SP als DEP-7 nach Sprint 3; am 14.12. plus 8 für DOC-6) | 48 (Stand 14.12.) | folgt | folgt (aus dem Daily Journal) |
 
 ## 7. Erkenntnisse für den Backlog
 
-- Die ersten echten Läufe einer Pipeline finden Fehler, die kein Test vorher zeigt (Tabelle 25). Für neue Workflows Zeit für zwei bis drei Korrekturrunden einplanen.
+- Die ersten echten Läufe einer Pipeline finden Fehler, die kein Test vorher zeigt (Tabelle A7 in [Umsetzung im Detail](../../nachweise/umsetzung-details.md#erste-deployments)). Für neue Workflows Zeit für zwei bis drei Korrekturrunden einplanen.
 - Renovate ist seit 13.12. aktiv. Die ersten Security-Updates kamen am selben Tag als Pull Request und waren 11 Minuten nach dem Merge in der Testumgebung (F-009 gelöst).
 - Die Concurrency des Deployments lässt nur den neuesten Stand warten. Bei mehreren Merges kurz hintereinander wird ein Lauf abgebrochen; für die Testumgebung ist das richtig, beim Zählen der Deployments muss ich es beachten.
 - Der Azure-DevOps-Weg hat dieselbe Lücke wie der erste GitHub-Lauf ([RDG #30](https://github.com/RuminahuiM/rdg/issues/30)).

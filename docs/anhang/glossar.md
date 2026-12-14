@@ -13,6 +13,7 @@ Alphabetisch sortiert, wird laufend ergänzt.
 | Burn-up-Chart | Diagramm, das über die Zeit zeigt, wie viele Story Points erledigt sind und wie gross der Umfang ist |
 | CI/CD | Continuous Integration und Continuous Delivery: Änderungen werden automatisch getestet, gebaut und ausgeliefert |
 | CodeQL | Werkzeug von GitHub, das den Code auf Sicherheitslücken untersucht (Code Scanning) |
+| Continuous Deployment | Jede geprüfte Änderung geht ohne Freigabe von Hand bis in Produktion. RDG nutzt stattdessen Continuous Delivery mit Freigabe |
 | Conventional Commits | Feste Form für Commit-Nachrichten, z.B. `feat: ...` oder `fix: ...` |
 | Definition of Done (DoD) | Qualitäts-Checkliste, die für alle Stories gilt |
 | Definition of Ready (DoR) | Bedingungen, damit eine Story in einen Sprint aufgenommen werden kann |
@@ -23,6 +24,7 @@ Alphabetisch sortiert, wird laufend ergänzt.
 | Feature-Freeze | Zeitpunkt, ab dem keine neuen Funktionen mehr umgesetzt werden |
 | Federated Credential | Vertrauensregel in Microsoft Entra ID, die ein OIDC-Token von GitHub nur für ein bestimmtes Repository und eine bestimmte Umgebung annimmt |
 | Gantt-Chart | Zeitplan, in dem Aufgaben und Termine als Balken über einem Kalender stehen |
+| Gate-Job | Eigener Job vor dem KI-Agenten, der prüft, ob Issue und Label von mir stammen. Nur dann startet der Agent |
 | GitHub Actions | Automatisierung von GitHub, mit der Workflows bei Ereignissen wie Push, Pull Request oder Issue laufen |
 | GitHub Flow | Branching-Strategie: kurzer Branch pro Änderung, Pull Request, Merge auf `main` |
 | GitHub-Umgebung (Environment) | Ziel für Deployments in GitHub Actions mit eigenen Variablen und Schutzregeln, z.B. erlaubte Branches oder eine Freigabe von Hand |
@@ -44,10 +46,12 @@ Alphabetisch sortiert, wird laufend ergänzt.
 | Risiko-Matrix | Raster aus Wahrscheinlichkeit und Auswirkung, in das jedes Risiko eingeordnet wird; je höher beides, desto dringender |
 | Ruleset | Regelsatz von GitHub für Branches oder Tags, z.B. Merge auf `main` nur per Pull Request mit grüner CI. Die neuere Form des Branch-Schutzes |
 | Runbook | Skript in Azure Automation, das RDG nach Zeitplan ausführt |
+| Runner | Virtuelle Maschine von GitHub, auf der ein Workflow-Job läuft. Sie wird nach jedem Lauf verworfen |
 | SemVer | Semantic Versioning: Versionsnummern der Form MAJOR.MINOR.PATCH |
 | Service Principal | Identität einer Anwendung in Microsoft Entra ID, hier die Identität der Pipeline in Azure |
 | Smoke-Test | Kurzer Test nach einem Deployment, ob die wichtigsten Teile laufen |
 | Sprint | Feste Zeitbox, in der ein Increment entsteht |
+| Squash-Merge | Merge, bei dem alle Commits eines Pull Requests zu einem einzigen Commit auf `main` zusammengefasst werden |
 | State (OpenTofu) | Datei, in der OpenTofu festhält, welche Ressourcen es verwaltet. Bei RDG ist sie verschlüsselt |
 | Story Points | Relative Schätzung des Aufwands einer Story, hier nach Fibonacci |
 | Test-Tenant | Eigene Microsoft-365-Umgebung nur für Tests, ohne produktive Daten |

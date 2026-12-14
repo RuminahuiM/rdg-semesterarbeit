@@ -74,6 +74,7 @@ validation:
 hooks:
   - hooks/gesamtdokument.py
   - hooks/glossar.py
+  - hooks/diagrams.py
 
 not_in_nav: |
   /gesamtdokument.md
@@ -116,6 +117,7 @@ nav:
       - Besprechung 2: besprechungen/besprechung-2.md
       - Besprechung 3: besprechungen/besprechung-3.md
   - Nachweise:
+      - Umsetzung im Detail: nachweise/umsetzung-details.md
       - Testprotokoll: nachweise/testprotokoll.md
       - KI-Auswertung: nachweise/ki-auswertung.md
   - Abschluss:

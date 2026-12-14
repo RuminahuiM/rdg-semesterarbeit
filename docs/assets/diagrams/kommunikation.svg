@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 380" width="760" height="380" role="img" aria-labelledby="kommunikation__t kommunikation__d">
+<title id="kommunikation__t">Abstimmungen mit den Experten</title>
+<desc id="kommunikation__d">Zeitleiste der Abstimmungen vom 21.10. bis 14.12.2026: Teams-Posts und Mails in Weiss, Besprechungen in Violett.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="kommunikation__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="kommunikation__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="kommunikation__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="kommunikation__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="kommunikation__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<line x1="120" y1="20" x2="120" y2="350" stroke="var(--d-line,#d9d5cb)" stroke-width="3"/>
+<text x="102.0" y="36.0" class="t" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">21.10.</text>
+<circle cx="120.0" cy="36.0" r="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2.5"/>
+<g>
+<rect x="144.0" y="16.0" width="610.0" height="42.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="158.0" y="37.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Kubernetes-Vorgabe</text>
+</g>
+<text x="317.8" y="37.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Ausnahme für diese Arbeit</text>
+<text x="102.0" y="86.0" class="t" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">07.11.</text>
+<circle cx="120.0" cy="86.0" r="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2.5"/>
+<g>
+<rect x="144.0" y="66.0" width="610.0" height="42.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="158.0" y="87.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Feedback zum Einreichungsformular</text>
+</g>
+<text x="439.3" y="87.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Formular überarbeitet, Version 2 gesendet</text>
+<text x="102.0" y="136.0" class="t" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">08.11.</text>
+<circle cx="120.0" cy="136.0" r="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2.5"/>
+<g>
+<rect x="144.0" y="116.0" width="610.0" height="42.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="158.0" y="137.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Zwischenstand mit Links</text>
+</g>
+<text x="358.3" y="137.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">an alle Experten gepostet</text>
+<text x="102.0" y="186.0" class="t" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">09.11.</text>
+<circle cx="120.0" cy="186.0" r="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2.5"/>
+<g>
+<rect x="144.0" y="166.0" width="610.0" height="42.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="158.0" y="187.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Formular freigegeben</text>
+</g>
+<text x="334.0" y="187.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">ohne Auflagen, Thanam Pangri betreut fachlich</text>
+<text x="102.0" y="236.0" class="t" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">12.11.</text>
+<circle cx="120.0" cy="236.0" r="8" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2.5"/>
+<g>
+<rect x="144.0" y="216.0" width="610.0" height="42.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.2"/>
+<text x="158.0" y="237.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Sprint 1 Review gepostet</text>
+</g>
+<text x="366.4" y="237.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Doku zur Durchsicht vor Besprechung 1</text>
+<text x="102.0" y="286.0" class="t" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">16.11.</text>
+<circle cx="120.0" cy="286.0" r="8" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2.5"/>
+<g>
+<rect x="144.0" y="266.0" width="610.0" height="42.0" rx="10" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1.6"/>
+<text x="158.0" y="287.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">Besprechung 1</text>
+</g>
+<text x="277.3" y="287.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">Doku gut, mehr visuell darstellen, Umsetzung mit dem Fachexperten anschauen</text>
+<text x="102.0" y="336.0" class="t" text-anchor="end" dominant-baseline="central" fill="var(--d-sub,#5b616b)">14.12.</text>
+<circle cx="120.0" cy="336.0" r="8" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2.5"/>
+<g>
+<rect x="144.0" y="316.0" width="610.0" height="42.0" rx="10" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="1.6"/>
+<text x="158.0" y="337.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">Besprechung 2</text>
+</g>
+<text x="277.3" y="337.0" class="s" text-anchor="start" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">Stand nach Sprint 2</text>
+</svg>

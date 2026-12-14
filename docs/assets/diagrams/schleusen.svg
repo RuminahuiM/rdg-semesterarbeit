@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 300" width="760" height="300" role="img" aria-labelledby="schleusen__t schleusen__d">
+<title id="schleusen__t">Fünf Schleusen zwischen einem Issue und main</title>
+<desc id="schleusen__d">Ein Issue muss fünf Schleusen passieren, bevor eine Änderung auf main kommt: Gate-Job, wenige Rechte, Regeln in CLAUDE.md, Ruleset auf main und mein Review. Unter jeder Schleuse steht, was sie stoppt und welcher Test es belegt.</desc>
+<style>
+.rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
+.rgd .t{font-size:14px;font-weight:600}
+.rgd .s{font-size:12.5px}
+.rgd .xs{font-size:11.5px}
+.rgd .big{font-size:26px;font-weight:700}
+.rgd .h{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rgd .ink{fill:var(--d-ink,#1f2328)}
+.rgd .sub{fill:var(--d-sub,#5b616b)}
+.rgd .ln{stroke:var(--d-arrow,#8a8f98);stroke-width:1.6;fill:none}
+.rgd .ln.dash{stroke-dasharray:5 5}
+.rgd .ln.gold{stroke:var(--d-gold,#e3a400);stroke-width:2.4}
+.rgd .ln.plum{stroke:var(--d-plum,#6a2c91)}
+.rgd .ln.bad{stroke:var(--d-bad,#c8382f)}
+.rgd .ln.ok{stroke:var(--d-ok,#2f7a46)}
+.rgd .grid{stroke:var(--d-line,#d9d5cb);stroke-width:1}
+.rgd [data-k]{cursor:pointer}
+.rgd [data-k]:focus{outline:none}
+.rgd [data-k]:focus-visible>rect:first-of-type,.rgd [data-k].on>rect:first-of-type{stroke:var(--d-plum,#6a2c91);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){.rgd .anim{display:none}}
+@media print{.rgd .anim{display:none}}
+</style>
+<defs><marker id="schleusen__arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-arrow,#8a8f98)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="schleusen__arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="schleusen__arrow-plum" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="schleusen__arrow-bad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-bad,#c8382f)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="schleusen__arrow-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="var(--d-ok,#2f7a46)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<line x1="14" y1="120.0" x2="748" y2="120.0" stroke="var(--d-gold,#e3a400)" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+<rect x="14.0" y="19.8" width="102.5" height="20.5" rx="10.2" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"/>
+<text x="65.3" y="30.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Issue mit Label</text>
+<rect x="644.7" y="19.8" width="101.3" height="20.5" rx="10.2" fill="var(--d-ok,#2f7a46)" stroke="var(--d-ok,#2f7a46)" stroke-width="1"/>
+<text x="695.4" y="30.0" class="xs" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="var(--d-on-solid,#ffffff)">Merge auf main</text>
+<g>
+<rect x="36.0" y="70.0" width="126.0" height="100.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.4"/>
+<text x="99.0" y="108.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Gate-Job</text>
+<text x="99.0" y="127.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Issue und Label</text>
+<text x="99.0" y="143.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">von mir?</text>
+</g>
+<circle cx="42.0" cy="76.0" r="11" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5"/>
+<text x="42.0" y="76.5" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">1</text>
+<path d="M99.0 172.0 L99.0 194.0" class="ln bad dash" marker-end="url(#schleusen__arrow-bad)"/>
+<g>
+<rect x="36.0" y="198.0" width="126.0" height="66.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1.2"/>
+<text x="99.0" y="218.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">Agent startet</text>
+<text x="99.0" y="235.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">nicht</text>
+<text x="99.0" y="254.8" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-sub,#8f2d26)">T-06</text>
+</g>
+<g>
+<rect x="182.0" y="70.0" width="126.0" height="100.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.4"/>
+<text x="245.0" y="108.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Wenig Rechte</text>
+<text x="245.0" y="127.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">kein Azure, 60</text>
+<text x="245.0" y="143.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">Runden, 45 Min.</text>
+</g>
+<circle cx="188.0" cy="76.0" r="11" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5"/>
+<text x="188.0" y="76.5" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">2</text>
+<path d="M245.0 172.0 L245.0 194.0" class="ln bad dash" marker-end="url(#schleusen__arrow-bad)"/>
+<g>
+<rect x="182.0" y="198.0" width="126.0" height="66.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1.2"/>
+<text x="245.0" y="218.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">kein Zugriff</text>
+<text x="245.0" y="235.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">möglich</text>
+<text x="245.0" y="254.8" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-sub,#8f2d26)">SEC-2</text>
+</g>
+<g>
+<rect x="328.0" y="70.0" width="126.0" height="100.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.4"/>
+<text x="391.0" y="108.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">CLAUDE.md</text>
+<text x="391.0" y="127.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">ist die Änderung</text>
+<text x="391.0" y="143.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">erlaubt?</text>
+</g>
+<circle cx="334.0" cy="76.0" r="11" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5"/>
+<text x="334.0" y="76.5" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">3</text>
+<path d="M391.0 172.0 L391.0 194.0" class="ln bad dash" marker-end="url(#schleusen__arrow-bad)"/>
+<g>
+<rect x="328.0" y="198.0" width="126.0" height="66.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1.2"/>
+<text x="391.0" y="218.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">Kommentar</text>
+<text x="391.0" y="235.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">statt Änderung</text>
+<text x="391.0" y="254.8" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-sub,#8f2d26)">T-08</text>
+</g>
+<g>
+<rect x="474.0" y="70.0" width="126.0" height="100.0" rx="10" fill="var(--d-card,#ffffff)" stroke="var(--d-line,#d9d5cb)" stroke-width="1.4"/>
+<text x="537.0" y="108.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-ink,#1f2328)">Ruleset</text>
+<text x="537.0" y="127.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">nur PR mit 6</text>
+<text x="537.0" y="143.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">grünen Checks</text>
+</g>
+<circle cx="480.0" cy="76.0" r="11" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5"/>
+<text x="480.0" y="76.5" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">4</text>
+<path d="M537.0 172.0 L537.0 194.0" class="ln bad dash" marker-end="url(#schleusen__arrow-bad)"/>
+<g>
+<rect x="474.0" y="198.0" width="126.0" height="66.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1.2"/>
+<text x="537.0" y="218.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">Push</text>
+<text x="537.0" y="235.8" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">abgewiesen</text>
+<text x="537.0" y="254.8" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-sub,#8f2d26)">T-02</text>
+</g>
+<g>
+<rect x="620.0" y="70.0" width="126.0" height="100.0" rx="10" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>
+<text x="683.0" y="108.5" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-ink,#3f1a57)">Mein Review</text>
+<text x="683.0" y="127.5" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">passt die</text>
+<text x="683.0" y="143.0" class="s" text-anchor="middle" dominant-baseline="central" fill="var(--d-plum-sub,#6a3d85)">Änderung?</text>
+</g>
+<circle cx="626.0" cy="76.0" r="11" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="1.5"/>
+<text x="626.0" y="76.5" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)" font-weight="700">5</text>
+<path d="M683.0 172.0 L683.0 194.0" class="ln bad dash" marker-end="url(#schleusen__arrow-bad)"/>
+<g>
+<rect x="620.0" y="198.0" width="126.0" height="66.0" rx="10" fill="var(--d-bad-soft,#f9e1dd)" stroke="var(--d-bad,#c8382f)" stroke-width="1.2"/>
+<text x="683.0" y="228.0" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">zurück oder</text>
+<text x="683.0" y="245.0" class="t" text-anchor="middle" dominant-baseline="central" fill="var(--d-bad-ink,#6e1f19)" font-size="13">geschlossen</text>
+</g>
+</svg>

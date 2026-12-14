@@ -13,7 +13,7 @@
 Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01, im [Planning](../sprints/sprint-2/planning.md#8-anpassungen-nach-dem-planning) festgehalten). Umgesetzt habe ich den Rest am 11. und 12.12.
 
 - **Z2, automatisches Deployment:** Nach jedem Merge auf `main` baut `deploy-test` das Paket und deployt es mit Smoke-Test in die Testumgebung (T-03). Anmeldung per OIDC ohne Secret, Settings als Variablen der GitHub-Umgebung. Ein Plan, der Ressourcen ersetzt oder löscht, stoppt vor dem Apply (T-09); ein fremder Branch wird abgewiesen (T-10).
-- **Drei echte Fehler** aus den ersten Läufen direkt behoben ([Tabelle 25](../projektdokumentation.md#103-deployment-und-release-z2)).
+- **Drei echte Fehler** aus den ersten Läufen direkt behoben ([Tabelle A7](../nachweise/umsetzung-details.md#erste-deployments)).
 - **Release mit Freigabe:** `v0.1.0` am 13.12. erst nach meiner Freigabe veröffentlicht, mit Prüfsumme und Attestierung (T-04).
 - **Z4, Sicherheitsrahmen:** Agent nur auf Label `auto-maintain` an meinen eigenen Issues (Prüfung mit Pester-Tests), eingeschränkte Werkzeuge und Pfade, Limits pro Lauf, Regeln in `CLAUDE.md`, ADR 0004 zum Betrieb über das Claude-Abo.
 - **Z3, erster Lauf des Agenten:** Label auf [RDG #34](https://github.com/RuminahuiM/rdg/issues/34), nach 3 Minuten [RDG-PR #36](https://github.com/RuminahuiM/rdg/pull/36) mit Tests, CI grün, nach meinem Review gemergt und automatisch in der Testumgebung ([Tabelle 26](../projektdokumentation.md#104-ki-pipeline-z3)).
@@ -21,7 +21,7 @@ Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länge
 - **T-05:** 6 automatische Deployments, die letzten nach den ersten Security-Updates von Renovate (seit 13.12. aktiv).
 - **Doku von RDG als Website:** [ruminahuim.github.io/rdg](https://ruminahuim.github.io/rdg/), verlinkt von hier und vom Portfolio.
 - **Sicherheitsfunktionen:** CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts (erster Scan: 44 Alerts, die 4 im Laufzeitcode behoben).
-- **Feedback aus Besprechung 1, Doku visueller (DOC-6):** Startseite mit Zielkarten und Klick-Ablauf, acht neue Abbildungen im Bericht (Scrum-Zyklus, Arbeitstage, Velocity, Burn-up, Fünf Anläufe, erster Lauf des Agenten, fünf Schleusen und weitere), Risiko-Matrix, Kacheln im Testprotokoll, Erklärung der Fachbegriffe beim Darüberfahren. PDF und Markdown funktionieren weiter. Protokoll von Besprechung 1 nachgetragen.
+- **Feedback aus Besprechung 1, Doku visueller (DOC-6):** Die Projektdokumentation ist etwa halb so lang. Jedes Kapitel beginnt mit "Kurz gesagt", 18 eigene Grafiken mit Produkt-Icons ersetzen die Mermaid-Diagramme, Architektur und Ablauf lassen sich anklicken. Details stehen neu unter [Umsetzung im Detail](../nachweise/umsetzung-details.md). Fachbegriffe zeigen ihre Erklärung beim Darüberfahren. PDF und Markdown funktionieren weiter. Protokoll von Besprechung 1 nachgetragen.
 
 ### 1.2 Was läuft gerade?
 
@@ -59,7 +59,7 @@ Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länge
 
 | Schritt | Was ich zeige | Dauer |
 | --- | --- | --- |
-| 1 | Projektdokumentation: Abbildungen 11 und 12, Tabelle 25 | 1 min |
+| 1 | Projektdokumentation: Abbildungen 14 und 16, Tabelle A7 | 1 min |
 | 2 | Actions: grüner `deploy-test` nach einem Merge, gestoppter Lauf bei Replace | 1.5 min |
 | 3 | Release `v0.1.0`: Freigabe und veröffentlichtes Release | 0.5 min |
 | 4 | Agent: Label auf RDG #34, Lauf und Pull Request #36; dazu `CLAUDE.md` (was er darf) | 1.5 min |

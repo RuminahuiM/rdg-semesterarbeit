@@ -1,7 +1,7 @@
 /*
  * Visuelle Elemente der Doku (Story DOC-6).
  * Regel: Die Quelle bleibt Markdown (Liste oder Tabelle). Dieses Stylesheet und
- * javascripts/visual.js machen daraus auf der Website eine Grafik oder einen Klick-Ablauf.
+ * javascripts/visual.js machen daraus auf der Website Kacheln, Balken, Chips oder eine klickbare Erklärung.
  * Im PDF wird alles vollständig gedruckt, im Markdown-Export bleibt die Liste oder Tabelle.
  */
 
@@ -23,31 +23,6 @@
   --rg-wip: #f2b630;
 }
 
-/* Klick-Ablauf (Startseite) */
-.rg-steps .rg-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 .8rem; }
-.rg-steps .rg-nav button {
-  min-height: 2.6rem; padding: .3rem .8rem; border-radius: .4rem; cursor: pointer;
-  border: 1px solid var(--rg-line); background: var(--md-code-bg-color);
-  color: var(--md-default-fg-color); font: inherit; font-size: .7rem; font-weight: 600;
-}
-.rg-steps .rg-nav button[aria-current="step"] { background: var(--brand-yellow, #e3a400); border-color: var(--brand-yellow, #e3a400); color: #1a1a1a; }
-.rg-steps .rg-nav button:focus-visible { outline: 3px solid var(--md-accent-fg-color); outline-offset: 2px; }
-.rg-steps .rg-ctl { display: flex; gap: .5rem; align-items: center; margin-top: .6rem; font-size: .7rem; }
-.rg-steps .rg-ctl button {
-  min-height: 2.6rem; padding: 0 .9rem; border-radius: .4rem; cursor: pointer; font: inherit; font-weight: 600;
-  border: 1px solid var(--rg-line); background: transparent; color: var(--md-default-fg-color);
-}
-.rg-steps .rg-ctl span { margin-left: auto; color: var(--md-default-fg-color--light); }
-@media screen {
-  .rg-steps.rg-js ol > li { display: none; }
-  .rg-steps.rg-js ol > li.rg-on {
-    display: block; background: var(--md-code-bg-color); border-radius: .5rem; padding: .8rem 1rem;
-    border-left: .25rem solid var(--brand-yellow, #e3a400);
-  }
-  .rg-steps.rg-js ol { list-style: none; margin-left: 0; padding-left: 0; }
-}
-@media print { .rg-steps .rg-nav, .rg-steps .rg-ctl { display: none; } }
-
 /* Kacheln (Testprotokoll) */
 .rg-tilebox { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .8rem; margin: .8rem 0 1.2rem; }
 .rg-tilebox h4 { margin: 0 0 .3rem; font-size: .7rem; }
@@ -66,19 +41,6 @@ tr.rg-flash td { background: var(--rg-mid); }
 .rg-glance p { margin: .3rem 0; }
 .rg-bar { height: .9rem; border-radius: .45rem; background: var(--rg-line); overflow: hidden; margin: .4rem 0 .2rem; }
 .rg-bar span { display: block; height: 100%; background: var(--brand-yellow, #e3a400); }
-
-/* Risiko-Matrix: 3 x 3, Zeilen Auswirkung hoch/mittel/niedrig, Spalten Wahrscheinlichkeit niedrig/mittel/hoch */
-.rg-matrix table { table-layout: fixed; }
-.rg-matrix td:first-child, .rg-matrix th:first-child { font-weight: 700; width: 18%; }
-.rg-matrix tbody tr:nth-child(1) td:nth-child(2) { background: var(--rg-mid); }
-.rg-matrix tbody tr:nth-child(1) td:nth-child(3),
-.rg-matrix tbody tr:nth-child(1) td:nth-child(4),
-.rg-matrix tbody tr:nth-child(2) td:nth-child(4) { background: var(--rg-high); }
-.rg-matrix tbody tr:nth-child(2) td:nth-child(2),
-.rg-matrix tbody tr:nth-child(3) td:nth-child(2),
-.rg-matrix tbody tr:nth-child(3) td:nth-child(3) { background: var(--rg-low); }
-.rg-matrix tbody tr:nth-child(2) td:nth-child(3),
-.rg-matrix tbody tr:nth-child(3) td:nth-child(4) { background: var(--rg-mid); }
 
 /* SWOT als vier Felder */
 .rg-swot td:first-child { font-weight: 700; }
@@ -100,3 +62,57 @@ tr.rg-flash td { background: var(--rg-mid); }
 .grid.cards .rg-chip { font-size: .62rem; margin-right: .3rem; }
 
 /* Mermaid-Diagramme werden von Material in einem Shadow DOM gezeichnet: ihre Farben stehen im Kopf des Diagramms (themeCSS), nicht hier. */
+
+/* Eigene Grafiken (hooks/diagrams.py bettet die SVGs ein, scripts/diagrams/ erzeugt sie).
+   Die Farben der Grafiken kommen aus diesen Variablen, darum passen sie zum hellen und dunklen Modus. */
+:root {
+  --d-ink: #1f2328; --d-sub: #5b616b; --d-card: #ffffff; --d-line: #d9d5cb; --d-arrow: #8a8f98;
+  --d-zone: #f6f4ef; --d-dark: #23272e;
+  --d-gold: #e3a400; --d-gold-soft: #fdf3d6; --d-gold-ink: #5c4200; --d-gold-sub: #7a5a00;
+  --d-plum: #6a2c91; --d-plum-soft: #f3e8fa; --d-plum-ink: #3f1a57; --d-plum-sub: #6a3d85;
+  --d-ok: #2f7a46; --d-ok-soft: #e3f0e6; --d-ok-ink: #1d4d2c; --d-ok-sub: #2f6b40;
+  --d-bad: #c8382f; --d-bad-soft: #f9e1dd; --d-bad-ink: #6e1f19; --d-bad-sub: #8f2d26;
+  --d-on-solid: #ffffff;
+}
+[data-md-color-scheme="slate"] {
+  --d-ink: #e8e9eb; --d-sub: #a9aeb6; --d-card: #262a31; --d-line: #3d434c; --d-arrow: #8b919a;
+  --d-zone: #1b1e24; --d-dark: #0f1114;
+  --d-gold: #e3a400; --d-gold-soft: #3a3013; --d-gold-ink: #ffd77a; --d-gold-sub: #e9c46a;
+  --d-plum: #bca0ca; --d-plum-soft: #34183f; --d-plum-ink: #ebd3f8; --d-plum-sub: #d2b8e0;
+  --d-ok: #7cc893; --d-ok-soft: #1f3326; --d-ok-ink: #c6ecd2; --d-ok-sub: #9fd8b0;
+  --d-bad: #ef6b5f; --d-bad-soft: #4a2421; --d-bad-ink: #ffd2cc; --d-bad-sub: #f3a59c;
+  --d-on-solid: #1a1a1a;
+}
+.md-typeset .rg-fig { margin: 1.2em 0 .4em; }
+.md-typeset .rg-fig svg { display: block; width: 100%; max-width: 760px; height: auto; margin: 0 auto; }
+
+/* Erklärung zu einer Grafik: <div class="rg-explain" markdown> mit einer Liste.
+   Website: ein Feld zeigt die Erklärung zum angeklickten Baustein. PDF und Markdown: die ganze Liste. */
+.rg-explain.rg-js > ul, .rg-explain.rg-js > ol { display: none; }
+.rg-explain.rg-js.rg-all > ul, .rg-explain.rg-js.rg-all > ol { display: block; }
+.rg-explain .rg-panel {
+  border: 1px solid var(--d-line); border-left: 4px solid var(--d-gold); border-radius: 0 .4rem .4rem 0;
+  background: var(--d-zone); padding: .6rem .9rem; min-height: 3.2rem; font-size: .72rem;
+}
+.rg-explain .rg-panel p { margin: 0; }
+.rg-explain .rg-hint { color: var(--md-default-fg-color--light); }
+.rg-explain .rg-toggle {
+  margin-top: .4rem; background: none; border: 0; padding: .3rem 0; cursor: pointer; font: inherit;
+  font-size: .68rem; color: var(--md-typeset-a-color); text-decoration: underline;
+}
+@media print {
+  .rg-explain .rg-panel, .rg-explain .rg-toggle { display: none; }
+  .rg-explain.rg-js > ul, .rg-explain.rg-js > ol { display: block; }
+  .md-typeset .rg-fig { break-inside: avoid; }
+}
+
+/* Kennzahlen als Kacheln: <div class="rg-stats" markdown> mit einer Liste "**42 Min.** Text" */
+.md-typeset .rg-stats > ul { list-style: none; margin: 1em 0; padding: 0; display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
+@media screen and (max-width: 44.9375em) { .md-typeset .rg-stats > ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.md-typeset .rg-stats > ul > li { margin: 0; padding: .7rem .8rem; border-radius: .5rem;
+  background: var(--d-zone); border: 1px solid var(--d-line); font-size: .7rem; line-height: 1.35;
+  color: var(--md-default-fg-color--light); }
+.md-typeset .rg-stats > ul > li > strong:first-child { display: block; font-size: 1.15rem; line-height: 1.2;
+  color: var(--md-default-fg-color); margin-bottom: .2rem; }
+@media print { .md-typeset .rg-stats > ul > li { break-inside: avoid; } }
