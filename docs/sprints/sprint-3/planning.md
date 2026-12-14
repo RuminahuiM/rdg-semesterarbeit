@@ -32,8 +32,9 @@ Der KI-Agent bearbeitet 8 Test-Issues aus vier Arten. Ich werte Ergebnis, eigene
 | [PM-12](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/43) | Besprechung 3 vorbereiten und protokollieren | PM | 1 | must |
 | [PM-13](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/44) | Sprint 3 Review und Retrospektive | PM | 2 | must |
 | [AI-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/39) | Erweiterungen testen: Akzentfarbe, Regel-Baukasten | Z3 | 3 | could (Stretch) |
+| [DEP-8](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/56) | Agent-PRs vor dem Merge auf test deployen (Vorschau), nach dem Planning dazugekommen | Z2 | 5 | should |
 
-**Summe Story Points:** 33 (alle must), dazu 3 als Stretch  
+**Summe Story Points:** 33 (alle must), dazu 3 als Stretch; seit dem 14.12. zusätzlich DEP-8 mit 5 SP (siehe Abschnitt 8)  
 **Verfügbare Kapazität:** ca. 44 h in sieben Arbeitsblöcken und drei kurzen Terminen, davon ca. 35 h planbar (20 Prozent Reserve)
 
 ### Wie der Umfang festgelegt wurde
@@ -105,3 +106,4 @@ Die Reihenfolge folgt den Abhängigkeiten. Zuerst kommen die Installation (DEP-7
 
 | Datum | Änderung | Grund |
 | --- | --- | --- |
+| 14.12.2026 | DEP-8 (5 SP, should) aufgenommen; AI-6 schon am 14.12. gestartet statt am 03.01. | Beim ersten Test von AI-6 wollte ich die Agent-PRs live sehen, bevor ich merge. Das ging bisher nicht. Als Product Owner habe ich entschieden: PRs des Agenten werden nach grüner CI automatisch auf test deployt, Infrastruktur erst nach dem Merge. Die Reserve von ca. 9 h deckt die Story ab; AI-6 bleibt drin, weil die zwei PRs schon da sind |
