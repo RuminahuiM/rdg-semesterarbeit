@@ -32,9 +32,12 @@ Zentrale Stammdaten der Semesterarbeit.
 
 | Wann | Kapazität |
 | --- | --- |
-| Samstag und Sonntag | je ca. 4 bis 6 h (geplant mit 5 h) |
-| Mittwoch | mindestens ca. 4 h |
+| Sprint 1 und 2: Samstag und Sonntag | je ca. 4 bis 6 h (geplant mit 5 h) |
+| Sprint 1 und 2: Mittwoch | mindestens ca. 4 h |
+| Ab Sprint 3: wenige lange Blöcke | je ca. 6 h, meist am Wochenende, Termine im [Planning von Sprint 3](../sprints/sprint-3/planning.md#3-umsetzungsplan) |
 | Übrige Tage | keine Projektarbeit |
+
+Seit der Retro von Sprint 2 plane ich wenige lange Arbeitsblöcke statt vieler kurzer Sessions, weil ich so mehr schaffe.
 
 ## Absenzen
 

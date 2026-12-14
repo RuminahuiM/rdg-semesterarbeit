@@ -149,7 +149,7 @@ KI kommt in dieser Arbeit zweimal vor: als **Gegenstand** (ein Agent bearbeitet 
 ## 3. Planung
 
 !!! abstract "Kurz gesagt"
-    Drei Sprints, drei Releases: MVP, MLP und MMP. Ab dem 09.01.2027 kommen keine neuen Funktionen mehr dazu. Gearbeitet wird am Wochenende und am Mittwoch.
+    Drei Sprints, drei Releases: MVP, MLP und MMP. Ab dem 09.01.2027 kommen keine neuen Funktionen mehr dazu. Seit Sprint 3 arbeite ich in wenigen langen Blöcken.
 
 ### 3.1 Roadmap und Gantt-Chart
 
@@ -181,11 +181,11 @@ Der Backlog liegt im [Kanban-Board](https://github.com/users/RuminahuiM/projects
 
 ### 3.3 Kapazität und Sprint-Kalender
 
-Geplant sind Samstag und Sonntag (je ca. 5 h) und Mittwoch (ca. 4 h), mit 20 Prozent Reserve pro Sprint. Das ergibt ca. 42 h für Sprint 2 und ca. 64 h für Sprint 3 mit Abschluss, deutlich mehr als die ca. 50 h, die die TBZ vorgibt. Die genauen Tage stehen im [Planning von Sprint 2](sprints/sprint-2/planning.md).
+In Sprint 1 und 2 waren Samstag und Sonntag (je ca. 5 h) und Mittwoch (ca. 4 h) geplant, mit 20 Prozent Reserve pro Sprint, für Sprint 2 ca. 42 h. Nach der Retro von Sprint 2 arbeite ich in wenigen langen Blöcken: Sprint 3 hat sieben Blöcke von 4 bis 6 Stunden, zusammen mit den Terminen ca. 44 h. Beides liegt deutlich über den ca. 50 h, die die TBZ für die ganze Arbeit vorgibt. Die genauen Tage stehen im [Planning von Sprint 3](sprints/sprint-3/planning.md#3-umsetzungsplan).
 
 ![Arbeitskalender](assets/diagrams/kalender.svg)
 
-*Abbildung 5: Geplante Arbeitstage und Tage mit Commits*
+*Abbildung 5: Geplante Arbeitstage und Tage mit Commits (Sprint 3 mit den langen Blöcken aus dem Planning)*
 
 Der Kalender zeigt ehrlich, was passiert ist: Vom 15.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die Ferien (R-S01, Kapitel 5.3). Die offenen Stories von Sprint 2 habe ich vom 11. bis 14.12. umgesetzt.
 
