@@ -849,8 +849,8 @@ Belege für Z1:
 
 | Ziel | Erreicht | Nachweis | Bemerkung |
 | --- | --- | --- | --- |
-| Z1 | offen | | |
-| Z2 | offen | | |
+| Z1 | ja (12.11.2026) | T-01, T-02, Abbildungen 8 bis 10 | Sprint 1; T-02 am 14.12.2026 nachgeholt |
+| Z2 | ja (13.12.2026) | T-03, T-04, T-05, T-09, T-10 | 6 automatische Deployments, Release `v0.1.0` nach Freigabe |
 | Z3 | offen | | |
 | Z4 | offen | | |
 
@@ -865,7 +865,7 @@ Belege für Z1:
 
 Die Installation von RDG ist im Install Guide im RDG-Repository beschrieben (`docs/guides/20-install-guide.md`).
 
-!!! info "Folgt in Sprint 2"
+!!! info "Folgt in Sprint 3 (DEP-7)"
     Wie die Testumgebung für diese Arbeit aufgesetzt wird und wie die Pipelines (Deployment, Release, KI-Agent) eingerichtet werden.
 
 ### 12.4 Übergabe und offene Punkte

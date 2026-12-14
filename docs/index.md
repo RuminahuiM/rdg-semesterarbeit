@@ -40,8 +40,8 @@ Details im [Einreichungsformular](projekt/einreichungsformular.md).
 
 | | |
 | :--- | :--- |
-| Aktueller Sprint | Sprint 2 (12.11. bis 14.12.2026), Sprint 1 abgeschlossen am 12.11. |
-| Nächste Besprechung | 16.11.2026 |
+| Aktueller Sprint | Sprint 2 (12.11. bis 14.12.2026), Sprint-Ziel erreicht; Sprint 1 abgeschlossen am 12.11. |
+| Nächste Besprechung | Besprechung 2 am 14.12.2026 ([Vorbereitung](besprechungen/besprechung-2.md)), danach Besprechung 3 am 22.01.2027 |
 | Feature-Freeze | 09.01.2027 |
 
 ## Links
