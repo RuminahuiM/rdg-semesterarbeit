@@ -44,15 +44,15 @@
 <text x="258.8" y="273.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">15.11.</text>
 <text x="474.7" y="273.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">01.12.</text>
 <text x="650.0" y="273.0" class="xs" text-anchor="middle" dominant-baseline="central" fill="var(--d-sub,#5b616b)">14.12.</text>
-<path d="M70.0 255.0 L164.4 232.5 L258.8 180.0 L596.0 180.0 L636.5 87.5 L650.0 72.5 L650.0 255 L70.0 255 Z" fill="var(--d-gold-soft,#fdf3d6)" stroke="none"/>
-<path d="M70.0 255.0 L164.4 232.5 L258.8 180.0 L596.0 180.0 L636.5 87.5 L650.0 72.5" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="3" stroke-linejoin="round"/>
+<path d="M70.0 255.0 L164.4 232.5 L258.8 180.0 L596.0 180.0 L636.5 87.5 L650.0 45.0 L650.0 255 L70.0 255 Z" fill="var(--d-gold-soft,#fdf3d6)" stroke="none"/>
+<path d="M70.0 255.0 L164.4 232.5 L258.8 180.0 L596.0 180.0 L636.5 87.5 L650.0 45.0" fill="none" stroke="var(--d-gold,#e3a400)" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="70.0" cy="255.0" r="4" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
 <circle cx="164.4" cy="232.5" r="4" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
 <circle cx="258.8" cy="180.0" r="4" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
 <circle cx="596.0" cy="180.0" r="4" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
 <circle cx="636.5" cy="87.5" r="4" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
-<circle cx="650.0" cy="72.5" r="4" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
+<circle cx="650.0" cy="45.0" r="4" fill="var(--d-gold-soft,#fdf3d6)" stroke="var(--d-gold,#e3a400)" stroke-width="2"/>
 <path d="M70.0 62.5 L650.0 62.5 L650.0 42.5" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="2.4" stroke-dasharray="7 5"/>
-<text x="664.0" y="76.5" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">73 erledigt</text>
-<text x="664.0" y="42.5" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-plum,#6a2c91)">Umfang 85</text>
+<text x="664.0" y="59.0" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-gold-ink,#5c4200)">84 erledigt</text>
+<text x="664.0" y="30.5" class="t" text-anchor="start" dominant-baseline="central" fill="var(--d-plum,#6a2c91)">Umfang 85</text>
 </svg>

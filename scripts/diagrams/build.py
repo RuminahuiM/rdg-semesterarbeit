@@ -270,7 +270,7 @@ def roadmap(name):
               f'fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)"/>')
         d.text(x + 15, y, lbl, "t", None)
     # appointments
-    appts = [("Besprechung 1", "16.11.2026", "plum", 1), ("Besprechung 2", "14.12.2026", "plum", 1),
+    appts = [("Besprechung 1", "16.11.2026", "plum", 1), ("Besprechung 2 offen", "14.12.2026", "plum", 1),
              ("Feature-Freeze", "09.01.2027", "bad", -1), ("Besprechung 3", "22.01.2027", "plum", 1),
              ("Abgabe", "27.01.2027", "bad", -1)]
     for lbl, a, role, side in appts:
@@ -284,8 +284,8 @@ def roadmap(name):
             anchor, lx = "end", x + 8
         if lbl == "Besprechung 3":
             anchor, lx = "end", x + 8
-        if lbl == "Besprechung 2":
-            anchor, lx = "end", x - 8
+        if lbl.startswith("Besprechung 2"):
+            anchor, lx = "start", x + 8
         d.text(lx, y + side * 22, lbl, "xs", "var(--d-ink,#1f2328)", anchor, weight=600)
     # absences
     for lbl, a, b in (("Ferien", "26.11.2026", "06.12.2026"), ("", "24.12.2026", "26.12.2026"),
@@ -317,7 +317,7 @@ def kalender(name):
                "10.01.2027", "13.01.2027", "16.01.2027", "17.01.2027", "20.01.2027", "23.01.2027",
                "24.01.2027", "27.01.2027"}
     off = [("26.11.2026", "06.12.2026"), ("24.12.2026", "26.12.2026"), ("31.12.2026", "02.01.2027")]
-    meet = {"16.11.2026", "14.12.2026", "22.01.2027"}
+    meet = {"16.11.2026", "22.01.2027"}
     worked, planned, meet = ({_d(x) for x in s_} for s_ in (worked, planned, meet))
     offdays = set()
     for a, b in off:
@@ -385,9 +385,9 @@ def kalender(name):
 
 # --- charts ------------------------------------------------------------------------
 
-SPRINTS = {"Sprint 1": (25, 25), "Sprint 2": (60, 48)}
+SPRINTS = {"Sprint 1": (25, 25), "Sprint 2": (60, 59)}
 BURN = [("01.11.2026", 0), ("08.11.2026", 9), ("15.11.2026", 30), ("10.12.2026", 30), ("13.12.2026", 67),
-        ("14.12.2026", 73)]
+        ("14.12.2026", 84)]
 SCOPE = [("01.11.2026", 77), ("14.12.2026", 77), ("14.12.2026", 85)]
 
 
@@ -452,8 +452,8 @@ def burnup(name):
     d.add('<path d="M' + " L".join(f"{x:.1f} {y:.1f}" for x, y in sp) +
           '" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="2.4" stroke-dasharray="7 5"/>')
     lx, ly = pts[-1]
-    d.text(lx + 14, ly + 4, f"{BURN[-1][1]} erledigt", "t", "var(--d-gold-ink,#5c4200)")
-    d.text(sp[-1][0] + 14, sp[-1][1], f"Umfang {SCOPE[-1][1]}", "t", "var(--d-plum,#6a2c91)")
+    d.text(lx + 14, ly + 14, f"{BURN[-1][1]} erledigt", "t", "var(--d-gold-ink,#5c4200)")
+    d.text(sp[-1][0] + 14, sp[-1][1] - 12, f"Umfang {SCOPE[-1][1]}", "t", "var(--d-plum,#6a2c91)")
     return d
 
 
@@ -465,7 +465,8 @@ def kommunikation(name):
           ("09.11.2026", "Formular freigegeben", "ohne Auflagen, Thanam Pangri betreut fachlich", "card"),
           ("12.11.2026", "Sprint 1 Review gepostet", "Doku zur Durchsicht vor Besprechung 1", "card"),
           ("16.11.2026", "Besprechung 1", "Doku gut, mehr visuell darstellen, Umsetzung mit dem Fachexperten anschauen", "plum"),
-          ("14.12.2026", "Besprechung 2", "Stand nach Sprint 2", "plum")]
+          ("14.12.2026", "Sprint 2 Review gepostet", "mit Protokoll Besprechung 1 und Vorbereitung Besprechung 2", "card"),
+          ("offen", "Besprechung 2", "Termin folgt, Absprache mit Thanam Pangri", "plum")]
     rh = 50
     d = Diagram(name, 760, 30 + len(ev) * rh, "Abstimmungen mit den Experten",
                 "Zeitleiste der Abstimmungen vom 21.10. bis 14.12.2026: Teams-Posts und Mails in Weiss, "
@@ -476,7 +477,8 @@ def kommunikation(name):
         y = 20 + i * rh + 14
         d.text(lx - 18, y + 2, dt_[:6], "t", "var(--d-sub,#5b616b)", "end")
         d.circle(lx, y + 2, 8, "plum" if role == "plum" else "gold", 2.5)
-        d.node(lx + 24, y - 18, 610, 42, t, None, role=role, sw=1.6 if role == "plum" else 1.2)
+        d.node(lx + 24, y - 18, 610, 42, t, None, role=role, sw=1.6 if role == "plum" else 1.2,
+               dash=dt_ == "offen")
         tw = 14 + len(t) * 8.1
         d.text(lx + 24 + 14 + tw, y + 3, s_, "s", "var(--d-sub,#5b616b)" if role == "card" else "var(--d-plum-sub,#6a3d85)")
     return d

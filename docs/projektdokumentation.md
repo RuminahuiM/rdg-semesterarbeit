@@ -10,7 +10,7 @@
 
 **Teil A** (Kapitel 1 bis 6) zeigt, wie ich das Projekt geplant und gesteuert habe. **Teil B** (Kapitel 7 bis 13) zeigt, was ich gebaut habe und warum. Jedes Kapitel beginnt mit "Kurz gesagt". Wer nur das liest und die Grafiken anschaut, versteht das Projekt. Die Details zur Umsetzung stehen in den [Nachweisen](nachweise/umsetzung-details.md).
 
-!!! info "Stand 14.12.2026"
+!!! info "Stand 14.12.2026, Ende Sprint 2"
     Kapitel 1 bis 5 und Teil B bis zum ersten Lauf des KI-Agenten sind ausgefüllt. Kapitel mit "Folgt" ergänze ich im genannten Sprint.
 
 ## Inhaltsverzeichnis
@@ -205,7 +205,7 @@ Der Kalender zeigt ehrlich, was passiert ist: Vom 14.11. bis 10.12. habe ich nic
 ## 4. Durchführung
 
 !!! abstract "Kurz gesagt"
-    Sprint 1 war früher fertig als geplant. In Sprint 2 kam eine lange Pause, trotzdem habe ich das Sprint-Ziel erreicht. Die Experten bekommen nach jedem Sprint einen Teams-Post mit dem Stand.
+    Sprint 1 war früher fertig als geplant. In Sprint 2 kam eine lange Pause, in der ich die Experten nicht informiert habe. Das Sprint-Ziel habe ich trotzdem erreicht, technisch lief der Sprint sehr gut.
 
 ### 4.1 Sprint 1: Sauberes DevOps-Projekt
 
@@ -224,14 +224,16 @@ Die Umsetzung startete erst am 07.11., weil ich zuerst das Einreichungsformular 
 
 <div class="rg-stats" markdown>
 
-- **48 von 60** Story Points erledigt (Stand 14.12.2026)
+- **59 von 60** Story Points erledigt
 - **6** automatische Deployments am Stück
 - **v0.1.0** erstes Release nach Freigabe
 - **42 Min.** vom Issue bis in die Testumgebung durch den KI-Agenten
 
 </div>
 
-Das Sprint-Ziel ist erreicht ([Review](sprints/sprint-2/review.md)). Vom 14.11. bis 10.12. habe ich aber nicht am Projekt gearbeitet. Ich habe darauf reagiert: Die offenen Stories habe ich am 11. bis 13.12. umgesetzt und den zweiten Teil der Installation als DEP-7 in Sprint 3 verschoben. Am 14.12. kam auf Wunsch der Experten DOC-6 dazu, diese Doku verständlicher und visueller zu machen.
+Das Sprint-Ziel ist erreicht ([Review](sprints/sprint-2/review.md), [Retro](sprints/sprint-2/retro.md)). Vom 14.11. bis 10.12. habe ich aber nicht am Projekt gearbeitet und die Experten in dieser Zeit nicht informiert. Die offenen Stories habe ich vom 11. bis 14.12. umgesetzt, den zweiten Teil der Installation als DEP-7 in Sprint 3 verschoben. Auf Wunsch der Experten kam DOC-6 dazu: diese Doku verständlicher und visueller machen. Offen bleibt PM-9, weil Besprechung 2 noch keinen Termin hat.
+
+Wichtigste Erkenntnis aus der Retro: Technisch lief der Sprint sehr gut, das Projektmanagement nicht. Eine Pause allein ist kein Problem, eine Pause ohne Information an die Experten schon. In Sprint 3 plane ich wenige lange Arbeitsblöcke und informiere die Experten auch bei Verzug sofort.
 
 ### 4.3 Sprint 3: KI-Wartung als Versuch
 
@@ -242,12 +244,12 @@ Das Sprint-Ziel ist erreicht ([Review](sprints/sprint-2/review.md)). Vom 14.11. 
 | Sprint | Geplante SP | Erledigte SP | Geschätzte Stunden (ohne KI) | Tatsächliche Stunden |
 | --- | --- | --- | --- | --- |
 | 1 | 25 | 25 | 27 | 16 |
-| 2 | 60 (52 nach dem Auslagern von DEP-7, plus 8 für DOC-6 am 14.12.) | 48 (Stand 14.12.2026) | folgt | folgt |
+| 2 | 60 (52 nach dem Auslagern von DEP-7, plus 8 für DOC-6 am 14.12.) | 59 | 75 | ca. 14 |
 | 3 | folgt | | | |
 
 *Tabelle 4: Velocity pro Sprint*
 
-In Sprint 1 lag die tatsächliche Zeit bei ca. 60 Prozent der Schätzung. Die Stunden für Sprint 2 folgen mit dem Review.
+Die tatsächliche Zeit lag in Sprint 1 bei ca. 60 Prozent der Schätzung ohne KI, in Sprint 2 bei ca. 19 Prozent. Die Stunden von Sprint 2 sind nachträglich geschätzt, weil ich das Daily Journal nicht geführt habe ([Review](sprints/sprint-2/review.md#6-velocity-und-zeit)).
 
 ![Story Points pro Sprint](assets/diagrams/velocity.svg)
 
@@ -255,11 +257,11 @@ In Sprint 1 lag die tatsächliche Zeit bei ca. 60 Prozent der Schätzung. Die St
 
 ![Burn-up](assets/diagrams/burnup.svg)
 
-*Abbildung 7: Burn-up über Sprint 1 und 2: erledigte Story Points nach dem Datum, an dem die Stories geschlossen wurden. Die flache Strecke ist die Pause*
+*Abbildung 7: Burn-up über Sprint 1 und 2: erledigte Story Points nach dem Datum, an dem die Stories geschlossen wurden. Die flache Strecke ist die Pause, offen bleibt PM-9*
 
 ### 4.5 Kommunikation mit den Experten
 
-Nach jedem Sprint und vor jeder Besprechung poste ich den Stand im Teams-Kanal, mit Links in diese Doku. Protokolle und Action Items stehen unter [Besprechungen](besprechungen/index.md).
+Nach jedem Sprint und vor jeder Besprechung poste ich den Stand im Teams-Kanal, mit Links in diese Doku. Während der Pause in Sprint 2 habe ich das versäumt, die Lücke ist in der Grafik sichtbar. Protokolle und Action Items stehen unter [Besprechungen](besprechungen/index.md).
 
 ![Abstimmungen mit den Experten](assets/diagrams/kommunikation.svg)
 

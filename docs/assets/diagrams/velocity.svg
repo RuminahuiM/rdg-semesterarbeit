@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="rgd" viewBox="0 0 760 290" width="760" height="290" role="img" aria-labelledby="velocity__t velocity__d">
 <title id="velocity__t">Story Points pro Sprint</title>
-<desc id="velocity__d">Balken pro Sprint: geplant und erledigt. Sprint 1: 25 geplant, 25 erledigt. Sprint 2: 60 geplant, 48 erledigt (Stand 14.12.2026).</desc>
+<desc id="velocity__d">Balken pro Sprint: geplant und erledigt. Sprint 1: 25 geplant, 25 erledigt. Sprint 2: 60 geplant, 59 erledigt (Stand 14.12.2026).</desc>
 <style>
 .rgd text{font-family:var(--md-text-font-family,Roboto),"Segoe UI",Helvetica,Arial,sans-serif}
 .rgd .t{font-size:14px;font-weight:600}
@@ -47,8 +47,8 @@
 <text x="220.0" y="270.0" class="t ink" text-anchor="middle" dominant-baseline="central">Sprint 1</text>
 <rect x="424" y="78.6" width="90" height="171.4" rx="6" fill="var(--d-line,#d9d5cb)"/>
 <text x="469.0" y="64.6" class="t ink" text-anchor="middle" dominant-baseline="central">60</text>
-<rect x="526" y="112.9" width="90" height="137.1" rx="6" fill="var(--d-gold,#e3a400)"/>
-<text x="571.0" y="98.9" class="t ink" text-anchor="middle" dominant-baseline="central">48</text>
+<rect x="526" y="81.4" width="90" height="168.6" rx="6" fill="var(--d-gold,#e3a400)"/>
+<text x="571.0" y="67.4" class="t ink" text-anchor="middle" dominant-baseline="central">59</text>
 <text x="520.0" y="270.0" class="t ink" text-anchor="middle" dominant-baseline="central">Sprint 2</text>
 <rect x="560" y="8" width="16" height="16" rx="4" fill="var(--d-line,#d9d5cb)"/>
 <text x="584.0" y="16.0" class="s ink" text-anchor="start" dominant-baseline="central">geplant</text>

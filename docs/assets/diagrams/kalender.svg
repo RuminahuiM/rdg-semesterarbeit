@@ -90,7 +90,6 @@
 <rect x="268" y="237" width="28" height="28" rx="6" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)" stroke-width="2.2"><title>12.12.2026</title></rect>
 <rect x="268" y="270" width="28" height="28" rx="6" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)" stroke-width="2.2"><title>13.12.2026</title></rect>
 <rect x="301" y="72" width="28" height="28" rx="6" fill="var(--d-gold,#e3a400)" stroke="var(--d-gold,#e3a400)" stroke-width="1"><title>14.12.2026</title></rect>
-<circle cx="315.0" cy="86.0" r="6" fill="var(--d-plum-soft,#f3e8fa)" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>
 <rect x="298" y="69" width="34" height="34" rx="8" fill="none" stroke="var(--d-plum,#6a2c91)" stroke-width="2"/>
 <rect x="301" y="105" width="28" height="28" rx="6" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-line,#d9d5cb)" stroke-width="1"><title>15.12.2026</title></rect>
 <rect x="301" y="138" width="28" height="28" rx="6" fill="var(--d-zone,#f6f4ef)" stroke="var(--d-gold,#e3a400)" stroke-width="2.2"><title>16.12.2026</title></rect>

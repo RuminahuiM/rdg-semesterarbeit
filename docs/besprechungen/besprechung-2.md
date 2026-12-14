@@ -1,10 +1,11 @@
 # Besprechung 2
 
-**Datum:** 14.12.2026  
+**Datum:** geplant um den 14.12.2026, Termin noch offen  
 **Kontext:** Ende Sprint 2  
 **Teilnehmende:** Dodoe Rumiñahui Mannale, Corrado Parisi (Experte Projektmanagement), Thanam Pangri (Experte DevOps)
 
 !!! info "Vorbereitung vom 12.12.2026, Protokoll nach dem Termin (PM-9)"
+    Am 14.12.2026 war noch kein Termin festgelegt. Ich vereinbare ihn mit Thanam Pangri, die Vorbereitung habe ich am 14.12. im Teams-Kanal geteilt. PM-9 läuft darum in Sprint 3 weiter.
 
 ## 1. Vorbereitung
 

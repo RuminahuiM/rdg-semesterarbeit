@@ -1,21 +1,18 @@
 # Sprint 2: Review
 
-**Datum:** 14.12.2026 (Entwurf vom 12.12.2026)  
+**Datum:** 14.12.2026  
 **Sprint-Zeitraum:** 12.11.2026 bis 14.12.2026  
 **Release:** MLP  
 **Board:** [Milestone Sprint 2](https://github.com/RuminahuiM/rdg-semesterarbeit/milestone/2)
 
-<div class="rg-glance" data-done="48" data-total="60" markdown>
+<div class="rg-glance" data-done="59" data-total="60" markdown>
 
-**Auf einen Blick:** Sprint-Ziel erreicht, 48 von 60 Story Points erledigt (Stand 14.12.2026), Release MLP. Jeder Merge landet automatisch in der Testumgebung, `v0.1.0` gab es nur nach Freigabe, der KI-Agent hat ein erstes Issue gelöst.
+**Auf einen Blick:** Sprint-Ziel erreicht, 59 von 60 Story Points erledigt, Release MLP. Jeder Merge landet automatisch in der Testumgebung, `v0.1.0` gab es nur nach Freigabe, der KI-Agent hat ein erstes Issue gelöst.
 
 </div>
 
-!!! warning "Entwurf"
-    Stand 14.12.2026. Offen sind die Zeiten, das Feedback aus Besprechung 2 und die Retro.
-
 !!! note "Unterbruch"
-    Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01 eingetreten). Die offenen Stories habe ich am 11. und 12.12. umgesetzt. Die Anpassungen stehen im [Planning, Abschnitt 8](planning.md#8-anpassungen-nach-dem-planning).
+    Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länger als die eingeplanten Ferien (R-S01 eingetreten), und die Experten in dieser Zeit nicht informiert. Die offenen Stories habe ich vom 11. bis 14.12. umgesetzt. Die Anpassungen stehen im [Planning, Abschnitt 8](planning.md#8-anpassungen-nach-dem-planning).
 
 ## 1. Erreichung des Sprint-Ziels
 
@@ -50,14 +47,15 @@
 | [SEC-2](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/26) Rechte und Grenzen | Wenige Rechte und Werkzeuge, Limits, ein Lauf gleichzeitig; Push auf `main` in zwei Schichten abgewiesen | RDG-PR [#27](https://github.com/RuminahuiM/rdg/pull/27), T-08, T-02 |
 | [AI-1](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/28) Erster Durchstich | Issue bis Testumgebung in 42 Minuten, eigener Aufwand ca. 4 Stunden | RDG-PR [#36](https://github.com/RuminahuiM/rdg/pull/36), [KI-Auswertung](../../nachweise/ki-auswertung.md) |
 | [CI-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/49) Sicherheitsfunktionen | CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts; erster Scan gesichtet (F-009) | RDG-PRs [#26](https://github.com/RuminahuiM/rdg/pull/26), [#28](https://github.com/RuminahuiM/rdg/pull/28) |
+| [DOC-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/54) Dokumentation visueller (8 SP, am 14.12. in den Sprint geholt) | Projektdokumentation halb so lang mit "Kurz gesagt", 20 eigene Grafiken statt Mermaid, klickbare Architektur, Startseite "RDG in 60 Sekunden", Details auf eigener Seite | [Projektdokumentation](../../projektdokumentation.md), [Umsetzung im Detail](../../nachweise/umsetzung-details.md) |
+| [PM-14](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/52) Protokoll Besprechung 1 | Protokoll mit Action Items, als Issues im Backlog, am 14.12. im Teams-Kanal geteilt (verspätet) | [Besprechung 1](../../besprechungen/besprechung-1.md) |
+| [PM-10](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/33) Review und Retrospektive | Dieses Review und die [Retro](retro.md), Teams-Post am 14.12. | Abschnitt 8 |
 
 ## 3. Nicht abgeschlossene Stories
 
 | Story | Anteil fertig | Was passiert damit |
 | --- | --- | --- |
-| [PM-14](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/52) Protokoll Besprechung 1 | Protokoll und Action Items, Teams-Post fehlt | Teams-Post |
-| [PM-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/32), [PM-10](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/33) | Vorbereitung Besprechung 2, dieser Entwurf | 14.12. |
-| [DOC-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/54) Dokumentation visueller | am 14.12. in den Sprint geholt und umgesetzt | wartet auf mein OK |
+| [PM-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/32) Besprechung 2 (1 SP) | Vorbereitung fertig und am 14.12. geteilt; Besprechung 2 hat noch keinen Termin | Sprint 3: Termin mit Thanam Pangri vereinbaren, Protokoll nach dem Termin |
 | Neu: [DEP-7](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/53) Installation abschliessen | aus DEP-2 herausgelöst | Sprint 3 |
 
 ## 4. Demo
@@ -93,7 +91,20 @@ Screenshots zur Demo:
 
 | Geplante SP | Erledigte SP | Geschätzte Stunden | Tatsächliche Stunden |
 | --- | --- | --- | --- |
-| 60 (im Planning 54, davon 2 SP als DEP-7 nach Sprint 3; am 14.12. plus 8 für DOC-6) | 48 (Stand 14.12.) | folgt | folgt (aus dem Daily Journal) |
+| 60 (im Planning 54, davon 2 SP als DEP-7 nach Sprint 3; am 14.12. plus 8 für DOC-6) | 59 | 75 (Richtwert ohne KI für die erledigten Stories) | ca. 14 |
+
+Das Daily Journal hat nach dem 12.11. keine Einträge (Retro). Die 14 Stunden sind meine Schätzung im Nachhinein, die Aufteilung auf die Tage folgt den Zeiten der Commits:
+
+| Tag | Stunden | Schwerpunkt |
+| --- | --- | --- |
+| 12.11.2026 | 1.0 | Planning (aus dem Daily Journal) |
+| 13.11.2026 | 2.5 | Testumgebung, Installation Stufe 1 |
+| 11.12.2026 | 0.5 | Wiedereinstieg, Planung der offenen Stories |
+| 12.12.2026 | 3.0 | Deployment, OIDC, erste Läufe |
+| 13.12.2026 | 4.0 | Release `v0.1.0`, KI-Agent, Sicherheitsrahmen, erster Durchlauf |
+| 14.12.2026 | 3.0 | Tests T-02 bis T-08, Doku (DOC-6), Review und Retro |
+
+Die tatsächliche Zeit lag bei ca. 19 Prozent der Schätzung ohne KI (Sprint 1: ca. 60 Prozent). Mit 59 SP in ca. 14 Stunden ist die Velocity in Stunden kaum noch ein brauchbarer Massstab, für Sprint 3 plane ich mit Story Points pro Sprint und mit ganzen Arbeitstagen (Retro).
 
 ## 7. Erkenntnisse für den Backlog
 
@@ -104,4 +115,4 @@ Screenshots zur Demo:
 
 ## 8. Kommunikation
 
-Post im Teams-Kanal am: folgt
+Post im Teams-Kanal am: 14.12.2026, mit Link auf dieses Review, die Retro, das Protokoll von Besprechung 1 und die Vorbereitung von Besprechung 2. Beide Experten markiert.
