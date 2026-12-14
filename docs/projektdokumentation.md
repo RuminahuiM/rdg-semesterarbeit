@@ -388,11 +388,16 @@ Die tatsächliche Zeit lag in Sprint 1 bei ca. 60 Prozent der Schätzung. Die St
 ```mermaid
 ---
 config:
+  xyChart:
+    height: 320
   themeVariables:
     xyChart:
+      backgroundColor: "transparent"
       plotColorPalette: "#d9d4c7, #e3a400"
   themeCSS: |
     text { fill: var(--md-default-fg-color) !important; font-family: var(--md-text-font-family, sans-serif); }
+    .background { fill: transparent !important; }
+    .left-axis path, .bottom-axis path, .left-axis line, .bottom-axis line { stroke: var(--md-default-fg-color--light) !important; }
 ---
 xychart-beta
     title "Story Points pro Sprint"
@@ -407,11 +412,16 @@ xychart-beta
 ```mermaid
 ---
 config:
+  xyChart:
+    height: 320
   themeVariables:
     xyChart:
+      backgroundColor: "transparent"
       plotColorPalette: "#6a2c91, #e3a400"
   themeCSS: |
     text { fill: var(--md-default-fg-color) !important; font-family: var(--md-text-font-family, sans-serif); }
+    .background { fill: transparent !important; }
+    .left-axis path, .bottom-axis path, .left-axis line, .bottom-axis line { stroke: var(--md-default-fg-color--light) !important; }
 ---
 xychart-beta
     title "Burn-up über Sprint 1 und 2"
@@ -441,18 +451,43 @@ xychart-beta
 config:
   themeCSS: |
     .mermaid-main-font, text { font-family: var(--md-text-font-family, sans-serif); }
+    .titleText { fill: var(--md-default-fg-color); font-size: 17px; font-weight: 700; }
+    .sectionTitle { fill: var(--md-default-fg-color--light); font-weight: 700; }
+    .section, .section1, .section3 { opacity: 1; }
+    .section0, .section2 { fill: var(--md-default-fg-color--lightest); }
+    .section1, .section3 { fill: transparent; }
+    .grid .tick { opacity: 1; }
+    .grid .tick line { stroke: var(--md-default-fg-color--lighter); stroke-opacity: .5; }
+    .grid .tick text { fill: var(--md-default-fg-color--light); stroke: none; font-size: 12px; }
+    .today { stroke: var(--gantt-today, #6a2c91); stroke-width: 2px; stroke-dasharray: 6 4; }
+    .task0, .task1, .task2, .task3 { fill: var(--gantt-task, #e3a400); stroke: var(--gantt-task, #e3a400); }
+    .taskText0, .taskText1, .taskText2, .taskText3 { fill: #1a1a1a; font-weight: 600; }
+    .taskTextOutsideLeft, .taskTextOutsideRight, .taskTextOutside0, .taskTextOutside1, .taskTextOutside2, .taskTextOutside3 { fill: var(--md-default-fg-color); }
+    .milestone { fill: var(--gantt-milestone, #6a2c91); stroke: var(--gantt-milestone, #6a2c91); }
+    .milestoneText { font-style: normal; }
+    .done0, .done1, .done2, .done3 { fill: var(--md-default-fg-color--lightest); stroke: var(--md-default-fg-color--light); stroke-width: 1; }
+    .doneText0, .doneText1, .doneText2, .doneText3, .doneText0.taskTextOutsideRight, .doneText1.taskTextOutsideRight, .doneText2.taskTextOutsideRight, .doneText3.taskTextOutsideRight { fill: var(--md-default-fg-color) !important; }
+    .crit0, .crit1, .crit2, .crit3 { fill: var(--gantt-crit, #c8382f); stroke: var(--gantt-crit, #c8382f); }
+    .critText0, .critText1, .critText2, .critText3 { fill: var(--md-default-fg-color) !important; font-weight: 600; }
 ---
-timeline
+gantt
     title Abstimmungen mit den Experten
-    21.10.2026 : Kubernetes-Vorgabe : Ausnahme für diese Arbeit
-    07.11.2026 : Feedback zum Formular : Version 2 gesendet
-    08.11.2026 : Zwischenstand mit Links
-    09.11.2026 : Formular freigegeben : Fachexperte zugeteilt
-    12.11.2026 : Sprint 1 Review gepostet
-    16.11.2026 : Besprechung 1 : Doku gut, mehr visuell
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d.%m.
+    tickInterval 1week
+    weekday monday
+    todayMarker off
+    section Teams und Mail
+    Kubernetes-Vorgabe           :milestone, 2026-10-21, 0d
+    Formular Version 2           :milestone, 2026-11-07, 0d
+    Formular freigegeben         :milestone, 2026-11-09, 0d
+    Sprint 1 Review gepostet     :milestone, 2026-11-12, 0d
+    section Besprechungen
+    Besprechung 1                :milestone, 2026-11-16, 0d
+    Besprechung 2                :milestone, 2026-12-14, 0d
 ```
 
-*Abbildung 6: Abstimmungen mit den Experten als Zeitleiste*
+*Abbildung 6: Abstimmungen mit den Experten im Kalender*
 
 Weitere Details unter [Besprechungen](besprechungen/index.md).
 
@@ -910,8 +945,20 @@ Der zweite Lauf war der gewollte Abbruch: Der Wechsel der Pipeline-Identität er
 ```mermaid
 ---
 config:
+  themeVariables:
+    cScale0: "#c8382f"
+    cScaleLabel0: "#ffffff"
+    cScale1: "#e3a400"
+    cScaleLabel1: "#1a1a1a"
+    cScale2: "#c8382f"
+    cScaleLabel2: "#ffffff"
+    cScale3: "#e3a400"
+    cScaleLabel3: "#1a1a1a"
+    cScale4: "#2f7a46"
+    cScaleLabel4: "#ffffff"
   themeCSS: |
     .mermaid-main-font, text { font-family: var(--md-text-font-family, sans-serif); }
+    .titleText, text.titleText { fill: var(--md-default-fg-color) !important; }
 ---
 timeline
     title Fünf Anläufe bis zum ersten grünen Deployment am 12.12.2026
@@ -922,7 +969,7 @@ timeline
     Lauf 5 : alles grün (T-03)
 ```
 
-*Abbildung 13: Fünf Anläufe bis zum ersten grünen Deployment*
+*Abbildung 13: Fünf Anläufe bis zum ersten grünen Deployment: rot ein Fehler, gelb der gewollte Stopp durch den Schutz, grün erfolgreich*
 
 Das erste Release [`v0.1.0`](https://github.com/RuminahuiM/rdg/releases/tag/v0.1.0) lief am 13.12. komplett durch: Tag gepusht, CI, Paket gebaut, in die Testumgebung deployt (Smoke-Test grün), dann wartete der Workflow auf meine Freigabe (T-04). Nach der Freigabe hat er genau dieses Paket mit Prüfsumme und Build-Provenance-Attestierung veröffentlicht. Der erste CI-Versuch scheiterte an einem wackligen Unit-Test; ich habe den Lauf neu gestartet und den Test repariert ([RDG-PR #35](https://github.com/RuminahuiM/rdg/pull/35)).
 
@@ -1151,7 +1198,7 @@ Siehe [Glossar](anhang/glossar.md).
 | 3 | Geplante und tatsächliche Arbeitstage | [3.4](#34-kapazitat-und-sprint-kalender) |
 | 4 | Story Points pro Sprint, geplant und erledigt | [4.4](#44-fortschritt-velocity-und-burn-up) |
 | 5 | Burn-up über Sprint 1 und 2 | [4.4](#44-fortschritt-velocity-und-burn-up) |
-| 6 | Abstimmungen mit den Experten als Zeitleiste | [4.5](#45-kommunikation-mit-den-experten) |
+| 6 | Abstimmungen mit den Experten im Kalender | [4.5](#45-kommunikation-mit-den-experten) |
 | 7 | RDG im Prinzip | [7.1](#71-rdg-kurz-erklart) |
 | 8 | Komponenten von RDG (vereinfacht) | [9.1](#91-ausgangslage-architektur-von-rdg) |
 | 9 | Ablauf vom Issue bis zum Release | [9.2](#92-ablauf-von-der-anderung-bis-zum-release) |
