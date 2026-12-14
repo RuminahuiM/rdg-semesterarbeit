@@ -20,6 +20,8 @@ How the pages are merged:
     - Footnote labels get a per-page prefix so they cannot collide.
     - Content between <!-- export:skip --> and <!-- /export:skip --> is left
       out (e.g. the download buttons themselves).
+    - The download drops the <div class="rg-..." markdown> wrappers of the
+      visual elements and keeps their Markdown content (list or table).
 """
 
 from __future__ import annotations
@@ -226,8 +228,17 @@ def on_files(files, config, **kwargs):
     return files
 
 
+# Hüllen der visuellen Elemente (<div class="rg-..." markdown> oder "grid cards"): Auf der
+# Website und im PDF geben sie Farbe und Form, im Markdown-Download wären sie nur Rauschen.
+WRAPPER = re.compile(r'^<div class="(?:rg-[a-z]+|grid cards)"[^>]*\bmarkdown>\n\n?(.*?)\n?\n</div>$', re.M | re.S)
+
+
+def _without_wrappers(text: str) -> str:
+    return WRAPPER.sub(lambda m: m.group(1), text)
+
+
 def on_post_build(config, **kwargs):
     out = os.path.join(config.site_dir, DOWNLOAD_URI)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as fh:
-        fh.write(_combined)
+        fh.write(_without_wrappers(_combined))

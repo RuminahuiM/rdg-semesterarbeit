@@ -57,6 +57,7 @@
 | --- | --- | --- |
 | [PM-14](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/52) Protokoll Besprechung 1 | Protokoll und Action Items, Teams-Post fehlt | Teams-Post |
 | [PM-9](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/32), [PM-10](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/33) | Vorbereitung Besprechung 2, dieser Entwurf | 14.12. |
+| [DOC-6](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/54) Dokumentation visueller | am 14.12. in den Sprint geholt und umgesetzt | wartet auf mein OK |
 | Neu: [DEP-7](https://github.com/RuminahuiM/rdg-semesterarbeit/issues/53) Installation abschliessen | aus DEP-2 herausgelöst | Sprint 3 |
 
 ## 4. Demo

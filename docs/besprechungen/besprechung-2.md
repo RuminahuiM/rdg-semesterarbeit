@@ -21,7 +21,7 @@ Offen vorweg: Vom 14.11. bis 10.12. habe ich nicht am Projekt gearbeitet, länge
 - **T-05:** 6 automatische Deployments, die letzten nach den ersten Security-Updates von Renovate (seit 13.12. aktiv).
 - **Doku von RDG als Website:** [ruminahuim.github.io/rdg](https://ruminahuim.github.io/rdg/), verlinkt von hier und vom Portfolio.
 - **Sicherheitsfunktionen:** CodeQL, Secret Scanning, Push Protection, Dependabot-Alerts (erster Scan: 44 Alerts, die 4 im Laufzeitcode behoben).
-- **Feedback aus Besprechung 1:** vier neue Diagramme in Kapitel 10, Protokoll nachgetragen.
+- **Feedback aus Besprechung 1, Doku visueller (DOC-6):** Startseite mit Zielkarten und Klick-Ablauf, acht neue Abbildungen im Bericht (Scrum-Zyklus, Arbeitstage, Velocity, Burn-up, Fünf Anläufe, erster Lauf des Agenten, fünf Schleusen und weitere), Risiko-Matrix, Kacheln im Testprotokoll, Erklärung der Fachbegriffe beim Darüberfahren. PDF und Markdown funktionieren weiter. Protokoll von Besprechung 1 nachgetragen.
 
 ### 1.2 Was läuft gerade?
 
