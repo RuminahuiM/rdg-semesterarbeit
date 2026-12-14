@@ -27,7 +27,7 @@
 .rg-steps .rg-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 .8rem; }
 .rg-steps .rg-nav button {
   min-height: 2.6rem; padding: .3rem .8rem; border-radius: .4rem; cursor: pointer;
-  border: 1px solid var(--rg-line); background: var(--md-default-bg-color);
+  border: 1px solid var(--rg-line); background: var(--md-code-bg-color);
   color: var(--md-default-fg-color); font: inherit; font-size: .7rem; font-weight: 600;
 }
 .rg-steps .rg-nav button[aria-current="step"] { background: var(--brand-yellow, #e3a400); border-color: var(--brand-yellow, #e3a400); color: #1a1a1a; }
@@ -59,6 +59,7 @@
 .rg-tilebox a.rg-open { background: transparent; color: var(--rg-open); border: 1px dashed var(--rg-open); }
 .rg-tilebox .rg-legend { grid-column: 1 / -1; font-size: .65rem; color: var(--md-default-fg-color--light); }
 tr.rg-flash td { background: var(--rg-mid); }
+[data-md-color-scheme="slate"] .rg-tilebox a:not(.rg-open) { color: #10241a; }
 
 /* Fortschrittsbalken (Sprint-Seiten) */
 .rg-glance { border-left: .25rem solid var(--brand-yellow, #e3a400); background: var(--md-code-bg-color); padding: .6rem 1rem; border-radius: .4rem; margin: 1rem 0; }
@@ -95,7 +96,7 @@ tr.rg-flash td { background: var(--rg-mid); }
 .rg-chip.rg-open { color: var(--rg-open); }
 .rg-chip.rg-wip { color: var(--rg-wip); }
 
-/* Karten ohne Icons: Status-Zeile in der Akzentfarbe */
-.grid.cards strong.rg-status, .grid.cards em { font-style: normal; }
+/* Karten ohne Icons: das erste fett gedruckte Wort der Status-Zeile wird zum Chip (visual.js) */
+.grid.cards .rg-chip { font-size: .62rem; margin-right: .3rem; }
 
 /* Mermaid-Diagramme werden von Material in einem Shadow DOM gezeichnet: ihre Farben stehen im Kopf des Diagramms (themeCSS), nicht hier. */

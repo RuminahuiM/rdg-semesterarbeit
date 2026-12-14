@@ -141,7 +141,20 @@
     });
   }
 
+  // Karten (Startseite): "Erreicht" und "Läuft:" am Anfang einer Zeile als farbiger Chip
+  function cards(box) {
+    Array.prototype.forEach.call(box.querySelectorAll("p > strong:first-child"), function (st) {
+      if (st.classList.contains("rg-chip")) return;
+      var t = st.textContent.trim();
+      if (/^Erreicht/.test(t)) st.className = "rg-chip rg-ok";
+      else if (/^Läuft/.test(t)) st.className = "rg-chip rg-wip";
+      else return;
+      st.textContent = t.replace(/:$/, "");
+    });
+  }
+
   function run() {
+    document.querySelectorAll(".grid.cards").forEach(cards);
     document.querySelectorAll(".rg-steps").forEach(steps);
     document.querySelectorAll(".rg-tiles").forEach(tiles);
     document.querySelectorAll(".rg-glance").forEach(glance);
